@@ -260,3 +260,120 @@ function cert(sign){
 }
 console.log(cert(1), cert(-1));
 ```
+
+## Certified saddles at the three experimental row rates
+
+At column rate 1.90, the [band](sinkhorn-band-merging.md) and
+[phase-slip](sinkhorn-phase-slip-marker.md) experiments use the following
+row rates. At each rate an interval calculation certifies a least-period-four
+orbit near the listed center in the reproducer, with the return map
+multipliers enclosed as follows.
+
+| Row rate | Real multiplier | Modulus of complex conjugate pair |
+| ---: | ---: | ---: |
+| 2.019 | [0.75052, 0.75056] | [1.00806, 1.00810] |
+| 2.0195 | [0.75310, 0.75313] | [1.00832, 1.00835] |
+| 2.020 | [0.75567, 0.75571] | [1.00857, 1.00861] |
+
+These are separate existence certificates at three parameter values, not a
+certificate of a continuous connection to the local branch at α = 2.
+In each case there is one contracting direction and a two-dimensional
+expanding subspace. At the intermediate rate the orbit's local stable
+manifold is a curve in three-dimensional state space; the curve alone
+cannot be a local separating surface. This does not rule out more complicated
+global invariant geometry or establish what causes the phase slips.
+
+For each decimal center p, use the residual R = F⁴ − I and a rational
+approximate inverse B of its derivative. On the infinity-norm box of radius
+10⁻⁸, the infinity norm of I − B DR is below 0.00473, so B is nonsingular.
+In each case the map x ↦ x − B R(x) sends the concentric box of radius
+1.1 × 10⁻¹³ strictly into itself and is a contraction. This gives a unique
+zero in the small box. The x component of F²(x)−x is bounded away from zero,
+which excludes periods one and two. For the spectrum, the characteristic
+polynomial of DF⁴ has opposite signs at the two real bracket endpoints.
+Factoring out a root in that bracket leaves a quadratic with negative
+discriminant; the product of its roots is the exact determinant divided by
+the real root. This gives the complex modulus bounds.
+
+### Reproduce the finite-rate certificates
+
+This Node.js script checks the inequalities using integer interval bounds.
+As above, the log series tail is below one scale unit; for the exponential
+at |x| ≤ 1 the tail after degree 48 is also below one scale unit. The
+approximate inverse is allowed to be rounded using floating point: it is
+then treated as an exact rational matrix and all acceptance tests use
+outward-rounded enclosures.
+
+```js
+const S=10n**20n;
+function fl(n,d){if(d<0n)return fl(-n,-d);return n/d-(n%d<0n?1n:0n);}
+const ce=(n,d)=>-fl(-n,d);
+const n=x=>[BigInt(x)*S,BigInt(x)*S];
+const rat=(a,b)=>[fl(BigInt(a)*S,BigInt(b)),ce(BigInt(a)*S,BigInt(b))];
+const add=(a,b)=>[a[0]+b[0],a[1]+b[1]];
+const neg=a=>[-a[1],-a[0]], sub=(a,b)=>add(a,neg(b));
+const min=a=>a.reduce((x,y)=>x<y?x:y),max=a=>a.reduce((x,y)=>x>y?x:y);
+const mul=(a,b)=>{const p=a.flatMap(x=>b.map(y=>x*y));return [fl(min(p),S),ce(max(p),S)];};
+const div=(a,b)=>{if(b[0]<=0n&&b[1]>=0n)throw Error('zero interval');return mul(a,[fl(S*S,b[1]),ce(S*S,b[0])]);};
+const c=(a,x)=>mul(a,n(x)), sq=a=>mul(a,a);
+function isqrt(k){if(k<0n)throw Error('negative sqrt'); if(k<2n)return k;let x=k,y=(x+1n)/2n;while(y<x){x=y;y=(x+k/x)/2n;}return x;}
+function sqrt(a){return [isqrt(a[0]*S),isqrt(a[1]*S)+1n];}
+function log(a){
+ const z=div(sub(a,n(1)),add(a,n(1)));
+ if(max(z.map(x=>x<0n?-x:x))*2n>=S)throw Error('series range');
+ const z2=sq(z);let term=z,sum=z;
+ for(let j=1;j<=49;j++){term=mul(term,z2);sum=add(sum,div(term,n(2*j+1)));}
+ const out=c(sum,2);return [out[0]-1n,out[1]+1n];
+}
+const dot=(a,b)=>a.reduce((s,x,i)=>add(s,mul(x,b[i])),n(0)),mv=(M,w)=>M.map(r=>dot(r,w)), cross=([a,b,c],[d,e,f])=>[sub(mul(b,f),mul(c,e)),sub(mul(c,d),mul(a,f)),sub(mul(a,e),mul(b,d))],tr=M=>M[0].map((_,i)=>M.map(r=>r[i]));
+const mm=(M,N)=>M.map(r=>mv(tr(N),r)), vadd=(a,b)=>a.map((x,i)=>add(x,b[i]));
+
+function certify([an,ad,center,rb,mb]){
+const beta=rat(19,10), alpha=rat(an,ad), rho=rat(1,100000000);
+function exp(a){
+ if(max(a.map(x=>x<0n?-x:x))>S)throw Error('exp range');
+ let t=n(1),y=t;for(let j=1;j<=48;j++){t=div(mul(t,a),n(j));y=add(y,t);}
+ return [y[0]-1n,y[1]+1n];
+}
+const p=center.map(x=>rat(x,100000000000000n));
+const hull=(x,r)=>[x[0]-r[1],x[1]+r[1]];
+const I=()=>[[n(1),n(0),n(0)],[n(0),n(1),n(0)],[n(0),n(0),n(1)]];
+function step([x,z,y]){
+ const E=exp(y), H=log(div(add(n(2),c(E,4)),n(6))), q=div(c(E,4),add(n(2),c(E,4))), r=sub(n(1),alpha);
+ const h1=mul(alpha,q),h2=mul(alpha,sub(q,n(1)));
+ const X=add(mul(r,x),mul(alpha,H)), Z=add(mul(r,z),mul(alpha,sub(H,y)));
+ const U=c(exp(X),3), V=c(exp(Z),3),A=add(n(2),U), B=add(n(4),V);
+ const g=mul(beta,div(U,A)), j=neg(mul(beta,div(V,B)));
+ const Y=add(mul(sub(n(1),beta),y),mul(beta,log(div(c(A,7),c(B,5)))));
+ const M=[[r,n(0),h1],[n(0),r,h2],[mul(g,r),mul(j,r),add(sub(n(1),beta),add(mul(g,h1),mul(j,h2)))]];
+ return [[X,Z,Y],M];
+}
+function iter(p,i){let M=I();for(let j=0;j<i;j++){const [q,B]=step(p);p=q;M=mm(B,M);}return [p,M];}
+const [pp, Mp]=iter(p,4), box=p.map(x=>hull(x,rho)),[,M]=iter(box,4);
+const show=x=>x.map(m=>Number(m)/Number(S)), mid=x=>show(x).reduce((a,b)=>a+b)/2;
+const subI=m=>m.map((r,i)=>r.map((v,j)=>sub(v,n(+(i===j)))));
+const adj=tr([cross(subI(Mp)[1],subI(Mp)[2]),cross(subI(Mp)[2],subI(Mp)[0]),cross(subI(Mp)[0],subI(Mp)[1])]);
+const det=dot(subI(Mp)[0],tr(adj)[0]);
+const B=adj.map(r=>r.map(x=>rat(Math.round(mid(div(x,det))*1e9),1e9)));
+const C=subI(mm(B,subI(M)));
+const norm=a=>max(a.map(x=>max([x[1],-x[0]])));
+const row=C.map(r=>r.reduce((s,x)=>s+norm([x]),0n));
+const F=pp.map((v,j)=>sub(v,p[j])),shift=norm(mv(B,F)), contraction=max(row);
+const [,Msmall]=iter(p.map(x=>hull(x,rat(11,100000000000000n))),4);
+const trace=m=>m.reduce((s,r,i)=>add(s,r[i]),n(0)),T=trace(Msmall),Q=div(sub(sq(T),trace(mm(Msmall,Msmall))),n(2));
+const d=mul(sub(n(1),beta),sq(sub(n(1),alpha))),D=sq(sq(d));
+const poly=x=>sub(mul(x,add(mul(x,sub(x,T)),Q)),D);
+const lo=rat(rb[0],100000),hi=rat(rb[1],100000), eig=[lo[0],hi[1]];
+const pairprod=div(D,eig),disc=sub(sq(sub(T,eig)),c(pairprod,4));
+const [lag2]=iter(box,2);const gap=lag2.map((x,j)=>sub(x,box[j]));
+const small=rat(11,100000000000000n);
+const mod=sqrt(pairprod), absX=gap[0][0]>0n?gap[0][0]:-gap[0][1];
+if(contraction>=S || shift+ce(contraction*small[1],S)>=small[0])throw Error('root containment');
+if(poly(lo)[1]>=0n || poly(hi)[0]<=0n || disc[1]>=0n)throw Error('spectrum');
+if(absX<=rat(5469,10000)[1])throw Error('least period');
+if(mod[0]<rat(mb[0],100000)[0] || mod[1]>rat(mb[1],100000)[1])throw Error('modulus');
+return {alpha:an/ad, shift: Number(shift)/Number(S), contraction:Number(contraction)/Number(S), real:[rb[0]/100000,rb[1]/100000], complex:show(mod), xGap:show(gap[0])};
+}
+const cases=[[2019,1000,[-44748931866683,-10388205207639,-15643799643572],[75052,75056],[100806,100810]],[4039,2000,[-45182105934655,-10144645210605,-15913173519358],[75310,75313],[100832,100835]],[101,50,[-45615381152691,-9901634154993,-16183273615970],[75567,75571],[100857,100861]]];
+console.log(cases.map(certify));
+```
