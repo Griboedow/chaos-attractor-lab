@@ -25,9 +25,9 @@ The identity for k follows by multiplying its difference and sum forms and using
 
 ## Numerical period-four continuation at column rate 1.90
 
-Differentiating along the curve gives a tangent multiplier +1 for the second iterate. Its determinant is 0.81 from the exact per-step determinant (1−α)²(1−β). If its trace is −0.81, its two other multipliers are −1 and −0.81. Numerically the trace plus 0.81 changes sign between t = 0.180 and 0.181, with a zero near 0.1806121617. The neutral +1 is present throughout the curve, so this is not the standard isolated period-doubling setting.
+Differentiating along the curve gives a tangent multiplier +1 for the second iterate. Its determinant is 0.81 from the exact per-step determinant (1−α)²(1−β). If its trace is −0.81, its two other multipliers are −1 and −0.81. The trace plus 0.81 has a unique simple zero near t = 0.1806121617; the exact sign test is proved below. The neutral +1 is present throughout the curve, so this is not the standard isolated period-doubling setting.
 
-Damped Newton on the fourth iterate, using analytic derivatives, gives a nearby exact-closure candidate at each sampled positive row-rate offset. The table shows the Euclidean separation from its second iterate in the same coordinates. These are numerical roots, not validated enclosures.
+Damped Newton on the fourth iterate, using analytic derivatives, gives a numerical root at each sampled positive row-rate offset. The table shows the Euclidean separation from its second iterate in the same coordinates. These are numerical roots, not validated enclosures.
 
 | Row rate minus 2 | Distance after 2 steps | Distance divided by sqrt(offset) |
 | ---: | ---: | ---: |
@@ -98,3 +98,46 @@ for(let d of [...new Set(ds.concat(targets))].sort((a,b)=>b-a)){const a=2+d;p=ro
 return {t,pair,endpointSigns:[scalar(.18),scalar(.181)],closure,samples};
 })(), null, 2));
 ```
+
+## Extension to all positive kernels of the same sparsity
+
+Let the rows be (A,B), (C,0), (0,D) with A, B, C, D > 0, and use the kernel's own marginals.
+At α = 2 and any β > 0, put a = C(B+D), b = D(A+C), and take t ≥ 0. The complete finite family is (H ± t,J ± s,y), where
+
+```math
+s=\operatorname{arsinh}((a/b)\sinh t),\quad
+k=\frac{a^2-b^2}{a\cosh t+b\cosh s},\quad
+E=\frac{A(B+D)(A+B+k)}{B(A+C)(A+B)-Bk}.
+```
+
+Here y = log E, H = log((A+B E)/(A+B)), and J = H−y. Indeed, the row swap argument above still applies. The two column equations become
+```math
+a e^{\pm t}-b e^{\pm s}
+=\frac{B(A+C)E-A(B+D)}{e^H}.
+```
+Their difference fixes s, and their sum gives k = a cosh t−b cosh s and the displayed expression for E. The denominator of k is at least a+b, so k lies between 0 and a−b. At these endpoints the numerator and denominator of E are positive: at k = 0 this is immediate; at k = a−b = BC−AD they both equal AB(A+B+C+D). They are affine in k. Thus E is positive throughout. This also covers a = b without taking a limit. The pair at t = 0 is the origin; at every t > 0 it has least period two.
+
+For **0 < α < 2 and 0 < β ≤ 2** there is no distinct finite two-cycle for any kernel in this family. If the two y values differ, label them so δ = y₁−y₀ > 0. The row differences are x₁−x₀ = α(H(y₁)−H(y₀))/(α−2) < 0 and z₁−z₀ = α(J(y₁)−J(y₀))/(α−2) > 0, since H increases and J decreases. The column log ratio G increases in x and decreases in z, so G₁−G₀ < 0, contradicting (2−β)δ = β(G₁−G₀). If the two y values are equal, subtracting the row equations at α ≠ 2 forces the states to coincide. Combined with the [above-2 exclusion](sinkhorn-phase-slip-marker.md#exact-exclusion-of-a-distinct-period-two-orbit), this shows that for the integer example at β = 1.90, α = 2 is the only positive row rate with distinct finite two-cycles.
+
+## The transverse crossing is unique and simple in the integer example
+
+For β = 19/10, the sign test for the trace can be established exactly in the variable k of the integer example:
+
+```math
+\operatorname{tr}(DF^2)+0.81=\frac{28Q(k)}{44100 L(k)},\quad
+Q(k)=361k^5+6498k^4-542898k^3-1290384k^2+325146312k-1763596800,
+```
+
+where L = 311040+51120k−240k²−20k³. To derive it, put h = exp(H) = 24/(30−k), q = H′ = (42+k)/72, and S± = 2+3h exp(±t). The row derivative with respect to y is the vector v = (2q,2(q−1)). The scaled column gradient at each member is g± = β(1−2/S±,−1+20E/(7S±)), using G = y there. The Jacobian of one full iterate uses g at its image, with blocks (−I,v; −g,1−β+g·v). Multiplying these two matrices gives
+
+```math
+\operatorname{tr}(DF^2)=3-2\beta+\beta^2
+\left(1-\frac{2C_0}{S_+}\right)\left(1-\frac{2C_0}{S_-}\right),
+\quad C_0=2q+(1-q)20E/7=(42+k)/21 .
+```
+
+Using cosh t = (k+216/k)/42 gives S₊S₋ = L/D₀ and S₊+S₋ = M/D₀, with D₀ = 7k(30−k)² and M = 155520+20016k−960k²+4k³. Expanding yields Q above; L is positive because S₊S₋ and D₀ are positive.
+
+At k = 0 and 6, Q has opposite signs: −1763596800 and 34789824. On [0,6], dropping the positive higher terms in Q′ and bounding the negative terms at 6 gives Q′ ≥ 251028720. Exact integer evaluation brackets the unique root between 5.866277838448 and 5.866277838449. The denominator in the formula for k strictly increases with a nonzero derivative for t > 0, so the trace crossing is unique and simple along t > 0. The tangent multiplier stays +1. At the crossing, the distinct transverse multipliers are −1 and −0.81. Since their product is 0.81, the derivative of their trace with respect to the multiplier at −1 is 1−0.81 ≠ 0, proving that it crosses −1 with nonzero speed.
+
+This is a linear statement along the exact curve, not a proof of the nonlinear period-four unfolding or a link to the phase slips.
