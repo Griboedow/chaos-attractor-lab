@@ -111,3 +111,85 @@ But subtracting the two column equations gives
 strict inequality. ∎
 
 At row rate exactly 2, the conclusion changes: [there is a complete curve of two-cycles](sinkhorn-period-two-boundary.md), with a numerical period-four branch approaching one pair on it.
+
+## Two short numerical replays of a phase slip
+
+At the same rates (2.0195, 1.90), two near-return segments give compact
+examples of a paired phase change and its geometric marker. The starts
+are included in the JavaScript below. The segments came from numerical
+root searches for Fⁿ(p)−p near close returns of a long trajectory.
+This is not a certified existence result for either periodic orbit.
+
+| Segment length | Parity 0, parity 1 change index | Flag index | Lag-four distance at flag | Lead after the four-step look-ahead |
+| ---: | --- | ---: | ---: | ---: |
+| 138 | 12, 15 | 128 of the previous segment | 0.04281508518 | 18 |
+| 278 | 136, 135 | 118 | 0.04359066389 | 14 |
+
+A single segment evaluated without wrapping returns to its start with
+residual below 6e−12 in the implementation below, and below 3e−13
+with the alternate log1p/expm1 evaluation. The closest tested proper
+divisor is lag 2 in both cases, with distances about 0.0279 and 0.1541
+from their respective supplied starts. The diagnostic then replays
+the sampled states across the seam without accumulating additional
+roundoff from repeated integration. The marker may use samples across
+that seam, but the near-return residual itself is measured without wrapping.
+
+Both lengths are 2 mod 4, so a replay changes the residue-based phase
+assigned to a confidently labeled state when the segment repeats. The
+mere existence of an apparent reversal in such a replay is not
+independent evidence. The informative observation is that each parity
+changes within a few steps of the other, and the same fixed geometric
+marker fires in its advance window. This does not identify a crisis
+or show that either candidate mediates the observed band transition.
+
+### Replay with Node.js
+
+```js
+const alpha=2.0195,beta=1.9;
+const starts=[
+ [138,[0.355208060102801,0.536474690616847,-0.038411804207109844]],
+ [278,[0.479837492762523,0.6675195202507255,-0.002284540858523192]],
+];
+const directions=[[9.5321383451,-6.8051391366,-12.5212672795],[-6.2900956803,5.7301053976,1.1515290807]];
+const hi=[.4765420257,-.1640339899],lo=[-.0518565981,-.6720895127];
+const dot=(a,b)=>a.reduce((s,v,i)=>s+v*b[i],0);
+const dist=(a,b)=>Math.hypot(...a.map((v,i)=>v-b[i]));
+const stepA=([x,z,y])=>{
+ const h=Math.log((2+4*Math.exp(y))/6);
+ const X=(1-alpha)*x+alpha*h,Z=(1-alpha)*z+alpha*(h-y);
+ return [X,Z,(1-beta)*y+beta*Math.log(7*(2+3*Math.exp(X))/(5*(4+3*Math.exp(Z))))];
+};
+const stepB=([x,z,y])=>{
+ const h=Math.log1p(2/3*Math.expm1(y));
+ const X=x+alpha*(h-x),Z=z+alpha*(h-y-z);
+ const Y=y+beta*(Math.log1p(.6*Math.expm1(X))-Math.log1p(3/7*Math.expm1(Z))-y);
+ return [X,Z,Y];
+};
+function diagnose([period,start],step){
+ const states=[];let p=start;
+ for(let i=0;i<period;i++){states.push(p);p=step(p);}
+ const at=i=>states[(i%period+period)%period];
+ let vote=0;
+ for(let i=0;i<1000;i++){
+   const pred=dot(at(i),[9.0413057113,16.6581047648,-.7839534600])>=1.7239426096?0:1;
+   vote+=pred===i%2?1:-1;
+ }
+ const flips=[[],[]],mark=[];
+ const prev=[-1,-1];
+ for(let i=-period;i<2*period;i++){
+   const x=at(i),j=((i%2+2)%2)^(vote<0),v=dot(x,directions[j]);
+   const label=v>=hi[j]?0:v<=lo[j]?1:-1;
+   if(label>=0){
+    const phase=label^(Math.floor(i/2)&1);
+    if(prev[j]>=0&&prev[j]!==phase&&i>=0&&i<period)flips[j].push(i);
+    prev[j]=phase;
+   }
+   const [q,z,y]=x,d=dist(x,at(i+4));
+   if(q>=.308&&q<=.327&&z>=.400&&z<=.444&&y>=-.030&&y<=-.021&&d<=.0452&&i>=0&&i<period)mark.push({index:i,d,x});
+ }
+ const divisor=Array.from({length:period-1},(_,i)=>i+1).filter(d=>period%d===0).map(d=>[d,dist(start,at(d))]).sort((a,b)=>a[1]-b[1])[0];
+ const leads=flips[0].flatMap(f=>mark.map(m=>(f-m.index+period)%period-4).filter(l=>l>=4&&l<=36));
+ return {period,vote,closure:dist(start,p),divisor,flips,mark,leads};
+}
+console.log(JSON.stringify({standard:starts.map(s=>diagnose(s,stepA)),alternative:starts.map(s=>diagnose(s,stepB))},null,2));
+```
