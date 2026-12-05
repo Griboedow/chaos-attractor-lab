@@ -46,3 +46,7 @@ The useful next question is whether specific unstable periodic orbits mediate th
 - [Sparse endpoint run log](../research/sinkhorn-band-merging/sparse-pair.txt)
 - [Row-rate sweep](../research/sinkhorn-band-merging/sparse-rates.csv)
 - [Original-to-rounded log-kernel sweep](../research/sinkhorn-band-merging/phase-transition.csv)
+
+## Follow-up
+
+[Short returns as a marker for phase slips](sinkhorn-phase-slip-marker.md) tests an intermediate rate and reports which changes a fixed geometric rule can and cannot predict.
