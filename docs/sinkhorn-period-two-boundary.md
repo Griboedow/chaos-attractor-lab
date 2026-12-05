@@ -37,7 +37,7 @@ Damped Newton on the fourth iterate, using analytic derivatives, gives a numeric
 | 0.000001 | 0.00438917 | 4.38917 |
 | 0.00000001 | 0.00043891 | 4.38915 |
 
-At the listed offsets all measured four-step residuals are below 4e−15, while the two-step distances are nonzero and far larger. The points approach the boundary pair numerically. The distance ratios are consistent with square-root splitting; neither a local unfolding nor a causal link to the observed phase slips is proved.
+At the listed offsets all measured four-step residuals are below 4e−15, while the two-step distances are nonzero and far larger. The points approach the boundary pair numerically. The distance ratios are consistent with square-root splitting; the local theorem below proves the leading square-root law, but a causal link to the observed phase slips is not established.
 
 ## Reproduce
 
@@ -140,4 +140,123 @@ Using cosh t = (k+216/k)/42 gives S₊S₋ = L/D₀ and S₊+S₋ = M/D₀, with
 
 At k = 0 and 6, Q has opposite signs: −1763596800 and 34789824. On [0,6], dropping the positive higher terms in Q′ and bounding the negative terms at 6 gives Q′ ≥ 251028720. Exact integer evaluation brackets the unique root between 5.866277838448 and 5.866277838449. The denominator in the formula for k strictly increases with a nonzero derivative for t > 0, so the trace crossing is unique and simple along t > 0. The tangent multiplier stays +1. At the crossing, the distinct transverse multipliers are −1 and −0.81. Since their product is 0.81, the derivative of their trace with respect to the multiplier at −1 is 1−0.81 ≠ 0, proving that it crosses −1 with nonzero speed.
 
-This is a linear statement along the exact curve, not a proof of the nonlinear period-four unfolding or a link to the phase slips.
+This is a linear statement along the exact curve, not by itself a proof of a nonlinear unfolding or of a link to the phase slips.
+
+## A local period-four theorem
+
+For the integer kernel at column rate 1.90, a least-period-four orbit exists
+for every sufficiently small μ = α−2 > 0. Its two-step distance is
+C sqrt(μ) + O(μ^(3/2)), where C lies in [4.38914532, 4.38914534] near
+the negative-x member and [3.61449377, 3.61449379] near the positive-x member.
+These are two local descriptions of the same orbit. The theorem does not give
+an explicit neighborhood size or certify continuation to α = 2.0195.
+
+Let G_μ = F² and let p be one of the special boundary points. The matrix
+M = DG₀(p) has distinct eigenvalues 1, −1 and −0.81. Write v for a right
+−1 eigenvector and ℓ for a left +1 eigenvector, each normalized to have
+first coordinate 1 (the certificate below checks that this is possible).
+To find two states exchanged by G_μ, write them as m ± εu and solve
+
+```math
+\begin{aligned}
+A(m,u,\mu,\varepsilon)&=\tfrac12[G_\mu(m+\varepsilon u)+G_\mu(m-\varepsilon u)]-m=0,\\
+B(m,u,\mu,\varepsilon)&=\frac{G_\mu(m+\varepsilon u)-G_\mu(m-\varepsilon u)}{2\varepsilon}+u=0,\qquad u_1=1 .
+\end{aligned}
+```
+
+Both equations extend analytically in ρ = ε² near zero, since the even
+Taylor terms survive in A and the odd terms divided by ε survive in B.
+At ρ = 0 they hold at (m,u,μ) = (p,v,0). In the homogeneous linearized
+system at that point, applying ℓ to dA = 0 gives δμ = 0, since
+ℓ·∂_μG_μ(p) at zero is nonzero by the certificate. Then (M−I)δm = 0,
+so δm is tangent to the boundary curve. Project dB = 0 onto a left
+−1 eigenvector. The coefficient of this tangent displacement is, up to
+a nonzero left–right eigenvector pairing and a choice of curve parameter,
+the derivative of the simple eigenvalue −1 along the curve. It is
+nonzero by the transverse crossing above, so δm = 0. Now
+(M+I)δu = 0 and δu₁ = 0 give δu = 0. Thus the square linearization in
+(m,u,μ) is invertible.
+
+Apply the implicit function theorem with parameter ρ, and project the
+first-order term of A onto ℓ. This gives μ = cρ + O(ρ²), with
+
+```math
+c=-\frac{\ell\cdot D^2G_0(p)[v,v]}{2\,\ell\cdot\partial_\mu G_\mu(p)|_{\mu=0}}.
+```
+
+The certified coefficient c is positive at both members. Inverting μ(ρ)
+gives ρ > 0 for small μ > 0. The distance between the exchanged points is
+2 sqrt(ρ) ||u||, so C = 2||v||/sqrt(c). Because F² exchanges distinct
+points, each has least period four under F. Applying F to either pair
+gives the other local description: the image pair again solves the same
+exchange equations after using its nonzero first-coordinate split as ε,
+and the implicit function theorem gives uniqueness near the other member.
+The two coefficients can differ because F need not preserve distances.
+
+### Reproduce the sign and coefficient bounds
+
+This Node.js certificate starts with the exact bracket for k proved above.
+It evaluates the normalization denominators, the parameter derivative
+pairing, and the Hessian pairing by the chain rule on the two iterates.
+Intervals use outward rounding at scale 10²⁰. For the logarithm,
+z = (a−1)/(a+1) satisfies |z| < 1/2; the tail after 50 terms of the
+atanh series for log(a) is less than 10⁻²⁰. The assertions use integer
+interval endpoints, not the floating-point display.
+
+```js
+const S=10n**20n;
+function fl(n,d){if(d<0n)return fl(-n,-d);return n/d-(n%d<0n?1n:0n);}
+const ce=(n,d)=>-fl(-n,d);
+const n=x=>[BigInt(x)*S,BigInt(x)*S];
+const rat=(a,b)=>[fl(BigInt(a)*S,BigInt(b)),ce(BigInt(a)*S,BigInt(b))];
+const add=(a,b)=>[a[0]+b[0],a[1]+b[1]];
+const neg=a=>[-a[1],-a[0]], sub=(a,b)=>add(a,neg(b));
+const min=a=>a.reduce((x,y)=>x<y?x:y),max=a=>a.reduce((x,y)=>x>y?x:y);
+const mul=(a,b)=>{const p=a.flatMap(x=>b.map(y=>x*y));return [fl(min(p),S),ce(max(p),S)];};
+const div=(a,b)=>{if(b[0]<=0n&&b[1]>=0n)throw Error('zero interval');return mul(a,[fl(S*S,b[1]),ce(S*S,b[0])]);};
+const c=(a,x)=>mul(a,n(x)), sq=a=>mul(a,a);
+function isqrt(k){if(k<0n)throw Error('negative sqrt'); if(k<2n)return k;let x=k,y=(x+1n)/2n;while(y<x){x=y;y=(x+k/x)/2n;}return x;}
+function sqrt(a){return [isqrt(a[0]*S),isqrt(a[1]*S)+1n];}
+function log(a){
+ const z=div(sub(a,n(1)),add(a,n(1)));
+ if(max(z.map(x=>x<0n?-x:x))*2n>=S)throw Error('series range');
+ const z2=sq(z);let term=z,sum=z;
+ for(let j=1;j<=49;j++){term=mul(term,z2);sum=add(sum,div(term,n(2*j+1)));}
+ const out=c(sum,2);return [out[0]-1n,out[1]+1n];
+}
+const dot=(a,b)=>a.reduce((s,x,i)=>add(s,mul(x,b[i])),n(0)),mv=(M,w)=>M.map(r=>dot(r,w)), cross=([a,b,c],[d,e,f])=>[sub(mul(b,f),mul(c,e)),sub(mul(c,d),mul(a,f)),sub(mul(a,e),mul(b,d))],tr=M=>M[0].map((_,i)=>M.map(r=>r[i]));
+const mm=(M,N)=>M.map(r=>mv(tr(N),r)), vadd=(a,b)=>a.map((x,i)=>add(x,b[i]));
+const k=[5866277838448n*(S/10n**12n),5866277838449n*(S/10n**12n)];
+const beta=rat(19,10), E=div(add(n(84),c(k,2)),sub(n(120),c(k,4))), h=div(n(24),sub(n(30),k));
+const ch=div(add(k,div(n(216),k)),n(42)), sh=sqrt(sub(sq(ch),n(1))), et=add(ch,sh);
+const ss=mul(rat(7,5),sh), es=add(ss,sqrt(add(n(1),sq(ss))));
+const t=log(et),s=log(es), q=div(add(n(42),k),n(72)), qm=sub(q,n(1));
+function make(et,sig){
+ const U=add(n(2),c(mul(h,et),3)),gx=sub(n(1),div(n(2),U)),gz=sub(n(1),div(c(E,20),c(U,7)));
+ const Bx=mul(beta,gx),Bz=mul(beta,gz),last=add(sub(n(1),beta),c(sub(mul(Bx,q),mul(Bz,qm)),2));
+ const J=[[n(-1),n(0),c(q,2)],[n(0),n(-1),c(qm,2)],[neg(Bx),Bz,last]];
+ const A=[c(t,sig),c(s,sig),c(sub(mul(Bx,t),mul(Bz,s)),sig)];
+ function D2(v){
+   const [dx,dz]=mv(J,v),r=c(mul(mul(q,sub(n(1),q)),sq(v[2])),2);
+   const rz=add(sub(mul(mul(Bx,sub(n(1),gx)),sq(dx)),mul(mul(Bz,sub(n(1),gz)),sq(dz))),mul(sub(Bx,Bz),r));
+   return [r,r,rz];
+ }
+ return {J,A,D2};
+}
+function cert(sign){
+ const F=sign===1?make(div(n(1),et),-1):make(et,1),G=sign===1?make(et,1):make(div(n(1),et),-1);
+ const M=mm(G.J,F.J);
+ const shifted=sg=>M.map((r,i)=>r.map((v,j)=>add(v,n(i===j?sg:0))));
+ const plus=shifted(1),minusT=tr(shifted(-1));
+ const vv=cross(plus[0],plus[1]), ll=cross(minusT[0],minusT[1]),v=vv.map(x=>div(x,vv[0])),l=ll.map(x=>div(x,ll[0]));
+ const da=vadd(mv(G.J,F.A),G.A),d2=vadd(mv(G.J,F.D2(v)),G.D2(mv(F.J,v)));
+ const den=dot(l,da),num=dot(l,d2),coef=div(neg(num),c(den,2));
+ const gap=div(c(sqrt(dot(v,v)),2),sqrt(coef));
+ const bounds = sign === 1 ? [361449377n,361449379n] : [438914532n,438914534n];
+ if (coef[0] <= 0n || (sign === 1 ? den[0] <= 0n || num[1] >= 0n : den[1] >= 0n || num[0] <= 0n)) throw Error('uncertified signs');
+ if (gap[0] < bounds[0]*(S/10n**8n) || gap[1] > bounds[1]*(S/10n**8n)) throw Error('uncertified gap bound');
+ const show=x=>x.map(m=>Number(m)/Number(S));
+ return {sign,v:v.map(show),l:l.map(show),vv0:show(vv[0]),ll0:show(ll[0]),den:show(den),num:show(num),coef:show(coef),gap:show(gap)};
+}
+console.log(cert(1), cert(-1));
+```
