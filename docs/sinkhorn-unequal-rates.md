@@ -256,3 +256,7 @@ establish historical uniqueness. The smooth invertible map is not excluded
 from equivalence to a known invertible chaotic map; curved bands and two
 positive finite rates cannot decide that question. A trapping certificate,
 an invariant-set analysis and a stronger equivalence audit remain necessary.
+
+## Follow-up: sparse integer kernel
+
+[A four-to-two band transition in overrelaxed Sinkhorn matrix scaling](sinkhorn-band-merging.md) compares the original Case 987 phase pattern with a sparse integer kernel and isolates the change to one relaxation rate.

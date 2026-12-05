@@ -749,6 +749,8 @@ All three anchored log coordinates; rigid PCA rotation with equal units and no r
 
 [Map, complete screen and prior art](docs/sinkhorn-unequal-rates.md) · [Evidence and reproduction](results/sinkhorn-unequal-rates/README.md)
 
+**Sparse integer follow-up.** A single change in row relaxation turns four cyclic phase bands into two at fixed column relaxation, with two positive finite-time exponents at both tested rates. [Four-to-two band transition in overrelaxed Sinkhorn matrix scaling](docs/sinkhorn-band-merging.md).
+
 ### Two rotating cycles in a balanced matrix
 
 Overrelaxed Sinkhorn has three certified attractors on one symmetric 3 × 3 input. Put 8 on the diagonal and 1 elsewhere, target every row and column sum at 10, and use relaxation 9/5 for both updates. Navy starts recover the balanced matrix. On either colored cycle one row carries 69.28% of the mass. Its label advances in opposite directions on the two cycles. [Equations, start coordinates and interval proof](results/sinkhorn-route/)
