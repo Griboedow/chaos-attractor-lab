@@ -109,3 +109,5 @@ G(x_1,z_1)-G(x_0,z_0)
 But subtracting the two column equations gives
 (2−β)δ = β[G(x₁,z₁)−G(x₀,z₀)]. Dividing by βδ contradicts the stated
 strict inequality. ∎
+
+At row rate exactly 2, the conclusion changes: [there is a complete curve of two-cycles](sinkhorn-period-two-boundary.md), with a numerical period-four branch approaching one pair on it.
