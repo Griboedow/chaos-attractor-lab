@@ -108,3 +108,56 @@ the mantissa width of each run, since extended precision varies by platform.
 The [saved runs](../research/ikeda-memory/results/) retain exact starts in the
 runner, precisions, exponents, ranges, and determinant checks. Floating-point
 trajectories need not match point by point across software versions.
+
+## When the cloud becomes six dots
+
+Keep the braided-ring field parameters fixed (b = 0.96, θ = 2.7, c = 27),
+but lower memory from r = 0.68 to r = 0.105. From the origin, the orbit
+draws the left panel during steps 20,001–120,000. After about
+1.38 million steps in the illustrated run it settles onto a six-cycle.
+The first three 100,000-step tangent growth rates are +0.7721, +0.7852,
+and +0.7672; the final six windows give about −0.00614 per step.
+The two panels show the same trajectory, projected onto (x, y cos 28° +
+u sin 28°) at the same scale. Only the time changes, not the parameters.
+
+![The origin orbit at r=0.105 draws a layered loop before settling onto six points in the same projection.](assets/ikeda-cloud-six.webp)
+
+The repeat criterion is a sup-norm difference below 10⁻⁸ between states
+six steps apart for 600 consecutive comparisons. At r = 0.105, 11 of
+12 runs meet this criterion and end on the same six positions up to cyclic
+relabeling (six starts, binary64 and a 64-bit mantissa, two million steps
+each). First sustained closure ranges from 27,659 to 1,411,420 steps in
+this build; the two runs from the origin take 1,384,691 and 1,402,412.
+Different arithmetic or operation ordering can change individual lifetimes
+substantially. The twelfth run is censored at two million steps, not counted
+as a different attractor. At r = 0.120, none of 12 million-step runs meet
+the six-closure criterion during the allotted time; this does not establish
+asymptotic chaos at that control value.
+
+A 70-digit Newton calculation closes the numerical six-cycle to below
+3×10⁻⁷⁰. Its derivative over one circuit has a real multiplier near
+8.84×10⁻⁷ and a pair near −0.26992 ± 0.92529i (modulus about 0.96385),
+consistent with attraction and the late tangent measurements. The sampled
+six positions have minimum pairwise sup-norm separation 2.63. This is
+numerical evidence, not an interval certificate, and a long positive
+finite-time exponent alone neither identifies a chaotic saddle nor proves
+the global basin. The result is separate from the r = 0.68 braided-ring
+portrait. For related delayed-intensity optical feedback in continuous time,
+see [Erneux et al., *Ikeda Hopf bifurcation revisited* (2004)](https://www.sciencedirect.com/science/article/abs/pii/S0167278904000673).
+
+To reproduce the transient experiment, enter
+[research/ikeda-memory/transient](../research/ikeda-memory/transient/)
+from the repository root:
+
+```sh
+mkdir -p r105 r120
+g++ -std=c++17 -O3 -ffp-contract=off transient.cpp -o transient
+./transient .105 2000000 r105 > r105/summary.csv
+./transient .120 1000000 r120 > r120/summary.csv
+python cycle.py
+python render_six.py r105/0-53-points.csv ikeda-cloud-six.webp
+```
+
+The Python cycle refinement uses mpmath. The output directories contain
+summaries and the tangent and lag-six data for each 100,000-step window.
+The runner also regenerates the point samples used for the illustration.
