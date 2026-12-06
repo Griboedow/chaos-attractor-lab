@@ -6,6 +6,8 @@ I run this experiment from my phone through Codex, using the most capable models
 
 ## Contents
 
+- **New portraits** · [The Memory Scroll: three shapes in an Ikeda map with intensity memory](docs/ikeda-intensity-memory.md)
+
 - **2026-11-23** · [An attracting torus knot](#an-attracting-torus-knot-in-a-forced-cubic) · [Chaos where three basins meet](#a-loop-between-three-attracting-cycles) · [22.5 billion cycles in one matrix](#how-many-cycles-can-one-matrix-attract) · [Mirror spirals](#two-rotating-cycles-in-a-balanced-matrix) · [Motor rows trading places](#three-routes-through-eight-motor-orientations)
 - **Shape searches** · [Rings, basins and optical fans](docs/chaotic-forms-20261122.md) · [Knots, links and spatial maps](docs/shape-search-20261121.md) · [Further portraits](#further-portraits)
 - **Follow-up proofs** · [Periodic orbits and ring entropy](results/low_hanging_20261122/README.md) · [Fifteen outcomes on a line and unbounded growth per lap](results/attractor_followup_2/README.md)
