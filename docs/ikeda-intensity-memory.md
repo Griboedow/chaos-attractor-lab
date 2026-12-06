@@ -161,3 +161,37 @@ python render_six.py r105/0-53-points.csv ikeda-cloud-six.webp
 The Python cycle refinement uses mpmath. The output directories contain
 summaries and the tangent and lag-six data for each 100,000-step window.
 The runner also regenerates the point samples used for the illustration.
+
+## Where the six-cycle loses attraction
+
+The same six-cycle **still exists** at the control r = 0.120, but the
+complex pair of multipliers of the six-step return map has modulus
+1.008829 there. Numerical continuation finds the stability crossing at
+r = 0.117724783885689. The pair crosses outward (derivative of its modulus
+with respect to r ≈ +3.57060), the remaining multiplier is ≈ 1.6310×10⁻⁶,
+and the pair is not at a resonance of order 1 through 4.
+
+For the six-step map, the first Lyapunov coefficient in the radial
+normal form is **+0.06570328** with the right eigenvector normalized to
+Euclidean length 1 as described by [Kuznetsov and Sacker](https://www.scholarpedia.org/article/Neimark-Sacker_bifurcation).
+The crossing, its slope and the positive cubic coefficient together
+numerically indicate a subcritical Neimark–Sacker bifurcation: a small
+repelling invariant curve of the return map is expected on the locally
+attracting side of the six-cycle. The calculation agrees at 45 and 75
+decimal digits, but is not an interval proof and does not establish a
+global basin boundary.
+
+![Trajectories started along the positive x direction either return or leave the vicinity of the cycle near the stability crossing.](assets/ikeda-six-cycle-local.webp)
+
+The plot moves a single phase of the orbit along positive x, at fixed y
+and u. A probe stops when the distance to that phase is below 10⁻⁸, above
+0.5, or after 400,000 six-step returns. At r = 0.11740, an offset of
+0.032148 returned while 0.039292 left. At r = 0.11772, 0.0055341 left;
+0.0045279 kept contracting but had not reached the return threshold by the
+cap. Just above the crossing, a perturbation as small as 0.001 left too.
+These are one-dimensional probes; they do not prove global escape or the
+existence of a second attractor.
+
+Reproduce from the same directory with `python normal.py 75`, then
+`python local_probe.py > local-probe.csv` and
+`python render_local.py local-probe.csv ikeda-six-cycle-local.webp`.
