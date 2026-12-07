@@ -162,6 +162,52 @@ The Python cycle refinement uses mpmath. The output directories contain
 summaries and the tangent and lag-six data for each 100,000-step window.
 The runner also regenerates the point samples used for the illustration.
 
+## How long does the cloud last?
+
+At r = 0.105, the exact waiting time is fragile even though the ensemble
+gives a consistent order of magnitude. For one near-origin start, moving
+the factor b inside the rotation products changed the measured waiting
+time from **3,694,268** to **357,658** iterations. Both use a 53-bit
+significand and represent the same map in exact arithmetic. Across the
+128 paired starts, the median absolute difference was 352,909 steps.
+
+![Survival curves for five ensembles and a paired scatter plot. In the scatter plot, one initial state takes 3.69 million steps with one arithmetic ordering and 0.36 million with the other.](assets/ikeda-six-cycle-survival.webp)
+
+Each row below has 128 runs. The near and wide sets use two distinct
+pseudorandom seeds to sample x and y in [−s,s) and u in [0,s), with
+s = 0.001 and 1, respectively. All variants of a set reuse its initial
+coordinates. A run counts as captured at the first of 101 consecutive
+visits, six steps apart, within 10⁻⁸ in sup norm of one known cycle phase.
+
+| Starts | Significand / expression | Mean steps | Still outside after 1,000,000 |
+| --- | --- | ---: | ---: |
+| Near | 53-bit, ordinary | 492,795 | 16 / 128 |
+| Near | 53-bit, reordered | 523,292 | 18 / 128 |
+| Wide | 53-bit, ordinary | 561,852 | 21 / 128 |
+| Near | 64-bit, ordinary | 398,499 | 10 / 128 |
+| Wide | 64-bit, ordinary | 471,980 | 14 / 128 |
+
+All 640 runs, covering 256 distinct initial states, passed the capture
+test within four million steps in this C++ experiment. About 8–16% per
+group lasted past one million steps; the extended-precision groups were
+shorter-lived in these samples. This is a finite-sample measurement, not
+evidence that the distribution is precision-independent, an exponential
+law, proof of a chaotic saddle, or a claim about all initial states.
+
+The [raw timings](../research/ikeda-memory/transient/survival.csv) and
+[source](../research/ikeda-memory/transient/survival.cpp) are included.
+From `research/ikeda-memory/transient`:
+
+```sh
+g++ -std=c++17 -O3 -ffp-contract=off survival.cpp -o survival
+./survival > timings.csv
+python render_survival.py timings.csv ikeda-six-cycle-survival.webp
+```
+
+Check the output's `bits` column: on some platforms `long double` has
+only 53 significand bits. Exact waiting times can vary across platforms
+and math libraries. The figure script uses NumPy and Matplotlib.
+
 ## Where the six-cycle loses attraction
 
 The same six-cycle **still exists** at the control r = 0.120, but the
