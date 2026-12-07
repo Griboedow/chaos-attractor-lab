@@ -8,6 +8,10 @@ the same field parameters converged to a fixed point in six tested runs;
 with memory enabled, that fixed point is numerically unstable and the
 sampled orbits form the ring.
 
+At a separate setting, an [interval certificate](#interval-certificate-six-and-288-coexist)
+verifies that attracting cycles of minimal periods 6 and 288 coexist
+for the same exact parameters.
+
 ![Memory Scroll: a big loop folds into several layered ribbons. At right, the same sample viewed from another angle.](assets/ikeda-memory-scroll.webp)
 
 ![The Memory Scroll, a loop and fan, and a braided ring at three parameter sets.](assets/ikeda-memory-triptych.webp)
@@ -334,3 +338,56 @@ existence of a second attractor.
 Reproduce from the same directory with `python normal.py 75`, then
 `python local_probe.py > local-probe.csv` and
 `python render_local.py local-probe.csv ikeda-six-cycle-local.webp`.
+
+## Interval certificate: six and 288 coexist
+
+For the **exact** parameters b = 0.96, θ = 2.7, c = 27 and
+r = 0.095346, the map has two distinct locally attracting periodic
+orbits of **minimal periods 6 and 288**. Every phase of one is at
+sup-norm distance greater than 0.2426 from every phase of the other.
+At r = 0.100 the same test verifies coexisting attracting cycles of
+minimal periods 6 and 18, separated by more than 0.1862. The certificate
+also verifies attracting cycles at the three intermediate sample settings.
+
+| Exact r | Minimal period N | Initial radius h | Upper bound on image radius | Power k | Upper bound on ‖(DFⁿ)ᵏ‖∞ |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 0.100 | 6 | 10⁻⁴² | 4.27 × 10⁻⁵⁹ | 42 | 0.8533 |
+| 0.100 | 18 | 10⁻⁴² | 4.63 × 10⁻⁶⁰ | 20 | 0.4513 |
+| 0.09616 | 36 | 10⁻¹⁰⁰ | 3.14 × 10⁻¹⁶⁶ | 33 | 0.9804 |
+| 0.0954 | 72 | 10⁻¹³⁰ | 7.53 × 10⁻¹⁹² | 9 | 0.2589 |
+| 0.095355 | 144 | 10⁻²¹⁵ | 1.85 × 10⁻³⁰⁷ | 3 | 0.6006 |
+| 0.095346 | 6 | 10⁻¹⁰⁰ | 1.25 × 10⁻¹⁴⁶ | 36 | 0.9889 |
+| 0.095346 | 288 | 10⁻³⁰⁵ | 2.15 × 10⁻³²⁶ | 12 | 0.9740 |
+
+**How the certificate works.** Let H = Fⁿ − I, where n = N, and let X
+be the closed box of radius h around the candidate p. The verifier
+evaluates H(p) and encloses DH(X) with directed rounding. It chooses
+a rational preconditioner B near the inverse of DH(p) and proves
+that ‖I − B DH(X)‖∞ is below 1. In particular B is nonsingular.
+For T(x) = x − BH(x), the bound on ‖BH(p)‖∞ plus h times the bound
+on ‖DT(X)‖∞ is strictly below h. Thus T maps X into itself and is a
+contraction, with a unique fixed point there giving Fⁿ(x) = x.
+The verifier encloses each of its n phases in pairwise separated
+boxes, establishing minimal period. Finally it bounds the k-th
+power of the derivative of the return map below 1 at the fixed point.
+By continuity the corresponding iterate is locally contracting, so
+the orbit attracts a neighborhood.
+
+All acceptance tests in the [standalone verifier](../research/ikeda-memory/certificate/verify-intervals.js)
+use integer comparisons. Polynomial sine and cosine bounds are evaluated
+after reducing the midpoint angle by a factor of 32; Taylor remainders
+are added before five double-angle steps. The uncertainty of the input
+angle is enclosed using the Lipschitz bound 1 for both trigonometric
+functions. Multiplication and division round outward to a 10⁻⁶⁵⁰ grid.
+Newton's method only proposes centers; the interval inequalities establish
+the conclusions independently of its convergence. Run from the repo root:
+
+```sh
+node research/ikeda-memory/certificate/verify-intervals.js
+```
+
+See also the [reference output](../research/ikeda-memory/certificate/certificate.jsonl).
+Its scientific strings are truncated for orientation; the table uses
+conservative displayed bounds. This is a fixed-parameter, computer-assisted
+proof. The bifurcation locations, long transient, and the geometry or
+sizes of the basins are not certified by it.
