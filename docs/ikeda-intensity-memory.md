@@ -251,6 +251,56 @@ g++ -std=c++17 -O3 -ffp-contract=off coexist-slice.cpp -o coexist-slice
 python render_coexist.py coexist-phases.csv coexist-grid-compact.csv ikeda-six-eighteen.webp
 ```
 
+## Four doublings on the eighteen-cycle branch
+
+The 18-cycle has two different local endpoints. As memory r decreases,
+the attracting branch gives way to **36, 72, 144 and 288 points**.
+Increasing r instead brings it to an unstable 18-cycle at a fold;
+this happens without either cycle merging with the period-six orbit.
+
+![Three views of the period-doubling windows with progressively tighter horizontal scales, and a fourth panel showing the attracting and unstable period-18 branches meeting at a fold.](assets/ikeda-18-doublings.webp)
+
+At 60 decimal digits we solved the n-step return equation together
+with det(D Fⁿ + I) = 0. At each root one real multiplier passes −1,
+with positive slope as r increases, and the other two are inside the
+unit circle. Locally seeded simulations recover attracting orbits of
+double the period below the crossings. Separate Newton refinements
+resolve all their phases and confirm attraction at the sample values:
+
+| Period change | r at the −1 crossing (approx.) | Child sample r | Child maximum multiplier modulus |
+| --- | ---: | ---: | ---: |
+| 18 → 36 | 0.0961715122984283 | 0.09616 | 0.838446 |
+| 36 → 72 | 0.0954565222779777 | 0.09540 | 0.557784 |
+| 72 → 144 | 0.0953604117870481 | 0.095355 | 0.310622 |
+| 144 → 288 | 0.0953464336188307 | 0.095346 | 0.677885 |
+
+At the 288-cycle sample the minimum sup-norm phase separation is
+4.58 × 10⁻⁵. The six-cycle remains locally attracting at all four
+child samples. The figure shows selected phase neighborhoods from
+locally seeded runs, not a global basin scan; gaps do not imply
+absence of the branch. Four numerical doublings do not establish an
+infinite cascade, universal scaling, or chaos beyond these windows.
+
+At the upper fold r ≈ **0.1006964515600**, the 18-step return has a
++1 multiplier, and solving the return with phase x as the continuation
+coordinate gives a local maximum of r. At r = 0.10069582 the two
+locally continued 18-cycles have largest modulus 0.945116 and 1.037612,
+respectively. This is numerical evidence of a saddle-node of period-18
+cycles, not an interval certificate or a statement about global branches.
+
+Reproduce from [research/ikeda-memory/doublings](../research/ikeda-memory/doublings/):
+
+```sh
+python continue_cycles.py > continuation.csv
+g++ -std=c++17 -O3 -ffp-contract=off sample_windows.cpp -o sample_windows
+./sample_windows > window-samples.csv
+python render_windows.py continuation.csv window-samples.csv ikeda-18-doublings.webp
+```
+
+The continuation requires mpmath; the plot requires Matplotlib. The
+root solver also reports return residuals, minimum phase gaps and spectra
+to stderr.
+
 ## Where the six-cycle loses attraction
 
 The same six-cycle **still exists** at the control r = 0.120, but the
