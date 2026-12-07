@@ -208,6 +208,49 @@ Check the output's `bits` column: on some platforms `long double` has
 only 53 significand bits. Exact waiting times can vary across platforms
 and math libraries. The figure script uses NumPy and Matplotlib.
 
+## One map, two destinations: six and eighteen
+
+At **r = 0.100**, with the other parameters unchanged, the transient
+does not always have the same destination. It can settle onto six points
+or onto **18 distinct points arranged in six nearby triplets** in the xy
+projection. The blue diamonds and orange dots show the two cycles at the
+same scale. A screen that looks for period six alone misses the orange
+orbit and can mistake an already settled trajectory for a long transient.
+
+![Two cycles in the xy plane, with the six orange triplets near the six blue phases. Two speckled outcome grids show the same starting states in 53-bit and 64-bit arithmetic.](assets/ikeda-six-eighteen.webp)
+
+At 75 decimal digits, Newton refinement gives return residuals below
+2 × 10⁻⁷⁴ and maximum return-multiplier moduli of 0.9523608011 and
+0.8756641839 for the six- and 18-cycle respectively. The 18 phases have
+minimum pairwise sup-norm separation 0.1827508841, and the two orbits
+are separated by at least 0.1862175487 in the same norm on the refined
+points. This is numerical evidence of two distinct, locally attracting
+cycles, not an interval certificate or evidence of how the 18-cycle arose.
+
+The two grids use the **same 61 × 61 starts** in
+−0.001 ≤ x,y ≤ 0.001 at initial u = 0.0005. The color records which
+reference phase was revisited 41 consecutive times at the corresponding
+period, within 10⁻⁸ and by step 200,000. All starts met one of those tests.
+The 18-cycle got 2,625 of 3,721 starts in 53-bit arithmetic and 2,673
+in 64-bit arithmetic, but **1,528 individual starts (41%) switched
+color** between the runs. Here 53 and 64 count significand bits.
+The similar proportions are descriptive of this grid, not estimates of
+the global basin volumes; the speckled plots are not a determination of
+the exact basin boundary or a proof that it is fractal.
+
+Reproduce from [research/ikeda-memory/coexistence](../research/ikeda-memory/coexistence/).
+The directory includes refined phases and compact destination grids
+(1 = period six, 2 = period 18, 0 = unresolved). The reference plot uses an
+x86-style extended-precision `long double`; check the reported precision
+on other platforms. Python requires mpmath, NumPy and Matplotlib.
+
+```sh
+python coexist.py > coexist-phases.csv
+g++ -std=c++17 -O3 -ffp-contract=off coexist-slice.cpp -o coexist-slice
+./coexist-slice 61 | python compact_grid.py > coexist-grid-compact.csv
+python render_coexist.py coexist-phases.csv coexist-grid-compact.csv ikeda-six-eighteen.webp
+```
+
 ## Where the six-cycle loses attraction
 
 The same six-cycle **still exists** at the control r = 0.120, but the
