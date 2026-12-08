@@ -11,7 +11,10 @@ sampled orbits form the ring.
 At a separate setting, an [interval certificate](#interval-certificate-six-and-288-coexist)
 verifies that attracting cycles of minimal periods 6 and 288 coexist
 for the same exact parameters. A [numerical extension](#five-more-numerical-doublings-to-9216)
-tracks the longer branch to period 9,216 at a nearby setting.
+tracks the longer branch to period 9,216 at a nearby setting. A separate
+[analytical result](#when-memory-changes-stability-and-when-it-rules-out-cycles)
+explains how filtered memory can change stability, and gives a regime
+where only fixed points recur.
 
 ![Memory Scroll: a big loop folds into several layered ribbons. At right, the same sample viewed from another angle.](assets/ikeda-memory-scroll.webp)
 
@@ -93,6 +96,117 @@ Jacobian evaluated at the numerical fixed point. Thus the memory switch
 changes local stability without moving the equilibrium. These observations
 do not classify the bifurcations between the two parameter values or exclude
 other basins.
+
+## When memory changes stability, and when it rules out cycles
+
+Memory does not move the equilibria. It can nonetheless make the **same**
+equilibrium attracting, then unstable, then attracting again as memory
+increases. There is also a different, nonlocal effect: in a class that
+includes the Ikeda map below, sufficiently slow scalar memory rules out
+*every* nonfixed recurrent orbit in a trapping region.
+
+### The fixed-point polynomial
+
+For a smooth map in any finite dimension, consider the update
+$u'=ru+(1-r)h(x)$ and $x'=f(x,u')$ with scalar memory and $0\le r<1$.
+At equilibrium $u=h(x)$, independent of $r$. At that equilibrium let
+$A=f_x$, $v=f_u$, and $\ell=Dh$. Write $Q=\det(\lambda I-A)$ for frozen
+memory and $P=\det(\lambda I-A-v\ell)$ for instantaneous feedback.
+The full characteristic polynomial is exactly
+  $p_r(\lambda)=(1-r)\lambda P(\lambda)+r(\lambda-1)Q(\lambda).$
+Indeed, in $\lambda I$ minus the full Jacobian, subtract $v$ times
+the bottom row from the top block. Its blocks are then
+$[\lambda I-A,-\lambda v]$ and $[-(1-r)\ell,\lambda-r]$.
+Expansion gives $(\lambda-r)Q-(1-r)\lambda\ell\,\mathrm{adj}(\lambda I-A)v$;
+the final scalar involving the adjugate is $Q-P$ by the rank-one
+determinant identity. This is a polynomial identity, including at the
+eigenvalues of $A$.
+
+Thus $p_r(1)=(1-r)P(1)$: if $P(1)\ne0$, varying $r<1$ cannot take a
+multiplier through $+1$. If $A$ is strictly Schur stable (all its eigenvalues
+lie inside the unit disk), then $Q(1)>0$ and the slow multiplier near $r=1$
+is
+  $1-(1-r)P(1)/Q(1)+O((1-r)^2).$
+The other multipliers stay strictly inside the disk. In particular,
+if $P(1)\ne0$, its sign predicts linear stability near $r=1$, not at
+intermediate settings. This is a discrete root locus in the sense of
+[Evans's root-locus method](https://bwang-ccny.github.io/files/ME41100/Root_Locus_Method.pdf).
+
+### An exact example with two stability windows
+
+For $z'=a+\beta e^{i\Phi(u')}z$ and $h(z)=H(|z|^2)$, put
+$d=\beta^2$, $s=2\beta\cos\Phi(u)$ and $g=\ell v$ at equilibrium,
+with $0<\beta<1$. Radial sensing gives $\ell A^{-1}v=0$: the gradient
+is parallel to $z$ and $A^{-1}v=i\Phi'(u)z$ is perpendicular to it.
+Thus $Q=\lambda^2-s\lambda+d$ and $P=\lambda^2-(s+g)\lambda+d$.
+Write $\tau=s+r+(1-r)g$, $\sigma=d+rs$, $\delta=rd$; then
+$p_r=\lambda^3-\tau\lambda^2+\sigma\lambda-\delta$.
+
+The cubic has all roots strictly inside the unit disk if and only if:
+  $\begin{aligned}
+  1-s+d-g&>0,\\
+  (1+r)(1+s+d)+(1-r)g&>0,\\
+  (1-d)(1-rs+r^2d)+rd(1-r)g&>0.
+  \end{aligned}$
+To see this, $\delta<1$ is automatic, so Schur reduction gives a quadratic
+with coefficients $1-\delta^2,-\tau+\delta\sigma,\sigma-\delta\tau$.
+Its two endpoint inequalities and the inequality that its constant term
+be less than the leading coefficient give the three displayed conditions.
+The first condition is independent of $r$. The second cuts out at most
+an initial interval, since at $r=1$ its value is positive. The third is
+automatic for $g\ge0$ (the term $1-rs+r^2d=|1-r\beta e^{i\Phi}|^2$
+is positive); for $g<0$ it is an upward quadratic in $r$. So there are
+at most two strict stability windows for each fixed point.
+
+Both windows really can occur. Set $a=1$, $\beta=9/10$, $H(y)=y$ and
+choose a phase with $\Phi(100/181)=\pi/2$ and $\Phi'(100/181)=181/120$;
+a linear phase already works. The equilibrium is
+$z=(100+90i)/181$, $u=100/181$, and $(d,s,g)=(81/100,0,-3/2)$.
+The first two inequalities always hold. The third becomes
+$(13689r^2-12150r+1900)/10000$: positive at $r=0$ and $9/10$,
+negative at $1/2$. This gives two local attraction windows separated
+by an interval of instability, not a claim about what replaces the
+fixed point there.
+
+### Very slow memory forces ordered recurrent dynamics
+
+Let $D=B\times I$ be a forward-invariant compact region, where $I$
+is a real interval. Suppose $h$ is $H_0$-Lipschitz on $B$, and on
+$B\times I$ the map $f$ is uniformly $\beta$-Lipschitz in $x$ and
+$L$-Lipschitz in memory, with $\beta<1$. Assume the intermediate memory
+update stays in $I$. If one can choose $K>L/(1-\beta)$ such that
+  $q=r-(1-r)H_0K\ \ge\ \frac{\beta K}{K-L},\qquad q>0,$
+then on the compact invariant core $S=\bigcap_{n\ge0}F_r^n(D)$,
+the state $x$ is a $K$-Lipschitz function of $u$ and the induced
+map of $u$ is strictly increasing on its compact domain. In particular,
+every recurrent point of $D$ is a fixed point.
+
+**Proof.** For two points write $X=\|x_1-x_2\|$ and $U=|u_1-u_2|$.
+If $X\le KU$, the difference in memory keeps its sign (unless both points
+coincide), and $U'\ge qU$. Then
+$X'\le\beta X+LU'\le KU'$, so this pairwise cone is forward invariant.
+Any pair outside the cone in $S$ would have paired prehistories in $S$
+that stay outside it: compactness and forward invariance imply $F_r(S)=S$.
+For every such step $U'<X'/K$, hence
+$X'\le [\beta/(1-L/K)]X$, with factor strictly below one.
+Iterating from bounded prehistories forces $X=0$, a contradiction.
+This proves the graph property, and sign preservation gives the order.
+A nonfixed point on that graph moves monotonically in $u$ away from its
+starting value, so it cannot recur. Every recurrent point in $D$ lies
+in $S$, because each nested image of $D$ is closed. This proof uses only
+uniform Lipschitz bounds, and the condition holds sufficiently close to
+$r=1$ for any allowed fixed $K$.
+
+In the intensity-memory Ikeda map, take $D=\{|z|\le26,\ 0\le u\le26^2\}$,
+$\beta=0.96$, $c=27$, $H_0=52$, and $L=\beta\,26\,c=673.92$.
+For $K=33696$ the inequality holds, conservatively, for
+$0<1-r\le10^{-8}$. This bound is deliberately not sharp; it proves
+a regime without any recurrent cycles or chaotic recurrence inside this
+region, not where the photographed shapes disappear. It does not explain
+the 6/288 coexistence at intermediate memory. The slow graph is related
+to [discrete fast–slow theory](https://doi.org/10.3934/dcds.2022142); the
+argument here uses global contraction of the frozen map to give a
+direct, quantitative conclusion on a trapping region.
 
 ## Reproduce
 
