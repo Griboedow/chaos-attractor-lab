@@ -14,7 +14,9 @@ for the same exact parameters. A [numerical extension](#five-more-numerical-doub
 tracks the longer branch to period 9,216 at a nearby setting. A separate
 [analytical result](#when-memory-changes-stability-and-when-it-rules-out-cycles)
 explains how filtered memory can change stability, and gives a regime
-where only fixed points recur.
+where every finite physical start settles to one of seven fixed points.
+The [complete equilibrium diagram](#all-seven-equilibria-and-their-stability-windows)
+shows that all seven are unstable at the certified 6/288 coexistence setting.
 
 ![Memory Scroll: a big loop folds into several layered ribbons. At right, the same sample viewed from another angle.](assets/ikeda-memory-scroll.webp)
 
@@ -113,7 +115,11 @@ At equilibrium $u=h(x)$, independent of $r$. At that equilibrium let
 $A=f_x$, $v=f_u$, and $\ell=Dh$. Write $Q=\det(\lambda I-A)$ for frozen
 memory and $P=\det(\lambda I-A-v\ell)$ for instantaneous feedback.
 The full characteristic polynomial is exactly
-  $p_r(\lambda)=(1-r)\lambda P(\lambda)+r(\lambda-1)Q(\lambda).$
+
+```math
+p_r(\lambda)=(1-r)\lambda P(\lambda)+r(\lambda-1)Q(\lambda).
+```
+
 Indeed, in $\lambda I$ minus the full Jacobian, subtract $v$ times
 the bottom row from the top block. Its blocks are then
 $[\lambda I-A,-\lambda v]$ and $[-(1-r)\ell,\lambda-r]$.
@@ -126,7 +132,11 @@ Thus $p_r(1)=(1-r)P(1)$: if $P(1)\ne0$, varying $r<1$ cannot take a
 multiplier through $+1$. If $A$ is strictly Schur stable (all its eigenvalues
 lie inside the unit disk), then $Q(1)>0$ and the slow multiplier near $r=1$
 is
-  $1-(1-r)P(1)/Q(1)+O((1-r)^2).$
+
+```math
+1-(1-r)P(1)/Q(1)+O((1-r)^2).
+```
+
 The other multipliers stay strictly inside the disk. In particular,
 if $P(1)\ne0$, its sign predicts linear stability near $r=1$, not at
 intermediate settings. This is a discrete root locus in the sense of
@@ -143,11 +153,15 @@ Write $\tau=s+r+(1-r)g$, $\sigma=d+rs$, $\delta=rd$; then
 $p_r=\lambda^3-\tau\lambda^2+\sigma\lambda-\delta$.
 
 The cubic has all roots strictly inside the unit disk if and only if:
-  $\begin{aligned}
-  1-s+d-g&>0,\\
-  (1+r)(1+s+d)+(1-r)g&>0,\\
-  (1-d)(1-rs+r^2d)+rd(1-r)g&>0.
-  \end{aligned}$
+
+```math
+\begin{aligned}
+1-s+d-g&>0,\\
+(1+r)(1+s+d)+(1-r)g&>0,\\
+(1-d)(1-rs+r^2d)+rd(1-r)g&>0.
+\end{aligned}
+```
+
 To see this, $\delta<1$ is automatic, so Schur reduction gives a quadratic
 with coefficients $1-\delta^2,-\tau+\delta\sigma,\sigma-\delta\tau$.
 Its two endpoint inequalities and the inequality that its constant term
@@ -175,7 +189,11 @@ is a real interval. Suppose $h$ is $H_0$-Lipschitz on $B$, and on
 $B\times I$ the map $f$ is uniformly $\beta$-Lipschitz in $x$ and
 $L$-Lipschitz in memory, with $\beta<1$. Assume the intermediate memory
 update stays in $I$. If one can choose $K>L/(1-\beta)$ such that
-  $q=r-(1-r)H_0K\ \ge\ \frac{\beta K}{K-L},\qquad q>0,$
+
+```math
+q=r-(1-r)H_0K\ \ge\ \frac{\beta K}{K-L},\qquad q>0,
+```
+
 then on the compact invariant core $S=\bigcap_{n\ge0}F_r^n(D)$,
 the state $x$ is a $K$-Lipschitz function of $u$ and the induced
 map of $u$ is strictly increasing on its compact domain. In particular,
@@ -207,6 +225,71 @@ the 6/288 coexistence at intermediate memory. The slow graph is related
 to [discrete fast–slow theory](https://doi.org/10.3934/dcds.2022142); the
 argument here uses global contraction of the frozen map to give a
 direct, quantitative conclusion on a trapping region.
+
+**Convergence corollary.** If the fixed points in $D$ are finite, every
+forward orbit in $D$ converges to one of them, even if it starts away
+from the core. Let $a<b$ be the liminf and limsup of its memory if they
+differ. For any $t$ strictly between them there are infinitely many
+upcrossings and downcrossings of $t$. Subsequence limits of the states
+before those crossings belong to $S$, because all the nested images
+are closed. If their memory coordinates are $u,v$, respectively, then
+$u\le t\le T(u)$ and $v\ge t\ge T(v)$ for the induced map $T$. Strict
+increase would make $T(u)<T(v)$ if $u<v$, so $u=v=t$ and $T(t)=t$.
+That would give an equilibrium at every $t$ between $a$ and $b$.
+Therefore the memory converges, and its limit can identify only one
+point of the graph $S$. Compactness then gives convergence of the
+full orbit to that fixed point.
+
+### All seven equilibria and their stability windows
+
+For the specific intensity-memory map with exact $\beta=0.96$,
+$\theta=2.7$, $c=27$, an equilibrium has
+$z=1/(1-\beta e^{i\Phi(u)})$, so $u=|z|^2\le625$. With
+$\Phi(u)=\theta-c/(1+u)$, the scalar equation is
+```math
+E(u)=u\,[1+\beta^2-2\beta\cos\Phi(u)]-1=0.
+```
+The [interval verifier](../research/ikeda-memory/certificate/verify-fixed-points.js)
+covers all of $[0,625]$ with a subdivision. It drops a box only when
+the interval evaluation excludes zero, or when the derivative has a
+strict sign and the endpoints have the same strict sign. It counts a
+unique root in each monotone box with opposite endpoint signs, then
+bisects the bracket. There are exactly seven. The first Schur expression
+is $E'(u)$; when negative it forces a real multiplier greater than one
+since $p_r(1)<0$ and $p_r(\lambda)\to+\infty$ as $\lambda\to+\infty$.
+For the positive-slope roots the verifier brackets every zero of the
+third Schur expression and checks its ordering relative to the zero
+of the second. Its [reference output](../research/ikeda-memory/certificate/fixed-points.json)
+gives the outward-rounded endpoints as decimal strings.
+
+| Equilibrium intensity (rounded) | Strict linear stability in r (boundaries rounded) |
+| ---: | --- |
+| 0.37807959 | (0.97644262, 1) |
+| 0.61898877 | None |
+| 0.90971989 | (0.99199216, 1) |
+| 1.76330460 | None |
+| 2.25644484 | (0.99463775, 1) |
+| 7.80925803 | None |
+| 10.32684294 | [0, 0.06220960) and (0.99361732, 1) |
+
+![Number of strictly stable equilibria, with a zoom near r = 1.](assets/ikeda-memory-equilibrium-windows.svg)
+
+Away from crossing settings the count of strictly stable equilibria is
+**1 → 0 → 1 → 2 → 3 → 4** as memory slows. None of the seven equilibria
+moves. At the certified coexistence of the 6- and 288-cycles
+($r=0.095346$), **all seven equilibria are unstable**. This rules out
+fixed points as competing attractors there, not other periodic or
+aperiodic attractors. Linear tests do not decide nonlinear stability
+at the crossing settings. Reproduce the classification with
+`node research/ikeda-memory/certificate/verify-fixed-points.js`.
+
+Combining the convergence corollary with the cone bound gives an
+explicit regime: for **$0<1-r\le10^{-8}$**, every finite initial state
+with $u\ge0$ converges to one of the seven equilibria. Indeed,
+$|z'|\le1+0.96|z|$ eventually makes $|z|\le25.5$; the memory recurrence
+then gives $\limsup u_n\le25.5^2<676$, so the orbit enters $D$.
+Four equilibria are locally exponentially attracting in this regime.
+The bound is sufficient, not the threshold where the last cycle vanishes.
 
 ## Reproduce
 
