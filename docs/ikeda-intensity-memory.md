@@ -10,7 +10,8 @@ sampled orbits form the ring.
 
 At a separate setting, an [interval certificate](#interval-certificate-six-and-288-coexist)
 verifies that attracting cycles of minimal periods 6 and 288 coexist
-for the same exact parameters.
+for the same exact parameters. A [numerical extension](#five-more-numerical-doublings-to-9216)
+tracks the longer branch to period 9,216 at a nearby setting.
 
 ![Memory Scroll: a big loop folds into several layered ribbons. At right, the same sample viewed from another angle.](assets/ikeda-memory-scroll.webp)
 
@@ -358,6 +359,7 @@ also verifies attracting cycles at the three intermediate sample settings.
 | 0.095355 | 144 | 10⁻²¹⁵ | 1.85 × 10⁻³⁰⁷ | 3 | 0.6006 |
 | 0.095346 | 6 | 10⁻¹⁰⁰ | 1.25 × 10⁻¹⁴⁶ | 36 | 0.9889 |
 | 0.095346 | 288 | 10⁻³⁰⁵ | 2.15 × 10⁻³²⁶ | 12 | 0.9740 |
+| 0.0953431326 | 6 | 10⁻¹⁰⁰ | 5.03 × 10⁻¹²⁵ | 36 | 0.98908 |
 
 **How the certificate works.** Let H = Fⁿ − I, where n = N, and let X
 be the closed box of radius h around the candidate p. The verifier
@@ -391,3 +393,46 @@ Its scientific strings are truncated for orientation; the table uses
 conservative displayed bounds. This is a fixed-parameter, computer-assisted
 proof. The bifurcation locations, long transient, and the geometry or
 sizes of the basins are not certified by it.
+
+## Five more numerical doublings to 9,216
+
+Decreasing r further, continuation of the longer branch gives numerical
+evidence for five additional period doublings:
+**288 → 576 → 1,152 → 2,304 → 4,608 → 9,216**. The brackets below come
+from a 48-decimal fixed-point Newton solve of the parent return equation
+and opposite signs of the numerical flip indicator
+det(I + D Fᴺ) at the two endpoints. This brackets candidate crossings
+numerically; it is not an interval proof of the branch or bifurcations.
+
+| Parent period N | Lower r (negative) | Upper r (positive) |
+| ---: | ---: | ---: |
+| 288 | 0.09534383417331 | 0.09534383417337 |
+| 576 | 0.09534328245543 | 0.09534328245549 |
+| 1,152 | 0.09534316415954 | 0.09534316415960 |
+| 2,304 | 0.09534313880612 | 0.09534313880620 |
+| 4,608 | 0.09534313337511 | 0.09534313337518 |
+
+![Log plot of successive gaps between numerical period-doubling estimates, shrinking from 2.60e-6 to 5.43e-9.](assets/ikeda-memory-long-cascade.svg)
+
+The plot uses bracket midpoints and the preceding 144 → 288 crossing
+estimate. The last gap ratio is about 4.6683. Five finite steps do not
+establish an infinite cascade or a chaotic attractor.
+
+At exact r = **0.0953431326**, the 38- and 65-decimal calculations agree
+on 9,216 distinct numerical phases: the closest two are about 1.073 ×
+10⁻⁸ apart in sup norm, while the half-period return error is about
+1.336 × 10⁻⁶. The full return residual is about 1.11 × 10⁻⁵⁹ at 65
+decimal places. The dominant return multiplier is about −0.29805. An
+independent 85-decimal check using complex exponentiation and centered
+differences reproduces the phase gap and dominant multiplier. This is
+strong numerical evidence of a locally attracting 9,216-cycle, **not an
+interval certificate**. The six-cycle *is* independently interval-certified
+at this same r (see the table above).
+
+Reproduce from the repo root with [Node](../research/ikeda-memory/long-cascade/check.js)
+and optionally [Python with mpmath](../research/ikeda-memory/long-cascade/check_mpmath.py):
+
+```sh
+node research/ikeda-memory/long-cascade/check.js
+python research/ikeda-memory/long-cascade/check_mpmath.py
+```
