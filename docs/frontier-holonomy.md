@@ -6,6 +6,8 @@ Two connected attractors have **8,000 fixed points each**. Even recording the le
 
 These are explicit real analytic maps of open sets in $`\mathbb R^{24}`$. Each has just one nonempty compact invariant set attracting a neighborhood in that domain. Its dimension is nine, its entropy is $`9\log 3`$, and the dynamics on it are topologically exact. The two attracting manifolds are **not homeomorphic**. A fixed observation of 18 real quantities gives the same set of possible histories and the same law at all times. This comparison does not fix a correspondence between individual periodic points and observations.
 
+The [formal group proof](frontier-holonomy-lean.md) rules out embeddings in both directions. In fact [every continuous map between these two spaces has degree zero](frontier-degrees.md#from-matrices-to-dynamical-coverings). The [marked examples](frontier-marked.md) go further. They also agree on the precise record attached to each periodic orbit. [Compare joint tests](https://griboedow.github.io/research/chaos-attractor-lab/docs/frontier-marked.html#experiment) to see the distinction.
+
 ## The two gluing rules
 
 Use three base coordinates $`y`$ and six circle coordinates $`x`$, with $`x_i`$ taken modulo one. A matrix $`C`$ lists six columns in $`\mathbb F_2^3`$. Encode a column $`(u,v,w)`$ by $`u+2v+4w`$. Use

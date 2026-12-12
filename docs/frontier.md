@@ -2,6 +2,8 @@
 
 One signal can hide a whole branching pattern. One rounded number can hide 158 different parameter windows. Explore each example, then follow its proof to see exactly what attracts.
 
+**Can the reading and the exact period together identify a shape?** In [the joint loop experiment](https://griboedow.github.io/research/chaos-attractor-lab/docs/frontier-marked.html#experiment) every marked cycle agrees. Try adding a direction until the two counts separate. The [proof](frontier-marked.md) works for any threshold. The [covering degree formula](frontier-degrees.md) gives 64 for the first pair and 2^60 for the next. The [tracking theorem](frontier-tracking.md) explains how one bit stays hidden.
+
 ## What changes and what stays the same
 
 | Experiment | Proven result | Object in the picture |
@@ -41,6 +43,8 @@ Try the single-twist map. It consists of a translation, a uniform contraction, a
 For a fixed number of attracting sets the [planar polynomial family](frontier-polynomial.md) has only one adjustable parameter. At integer settings all coefficients are rational. One degree-ten example has **1, 2, 3, 7 and 23 components** in five different attracting sets. A different integer gives **3, 17, 42, 100 and 192** in the very same family. All have positive entropy. The [open parameter result in Lean](frontier-polynomial-lean.md) covers every finite list. Generate the second example with `python research/frontier/polynomial.py 3 17 42 100 192`.
 
 ## Earlier cases
+
+[What finite precision can decide](closures.md#what-finite-precision-can-decide) collects the results for all 19 unresolved groups. In one torus example, moving the initial state by less than 2^−815 reaches either a singularity or a prescribed infinite sequence of returns.
 
 Each link below distinguishes the stated attracting object from the finite orbit used to discover it. The [complete case register](attraction-audit.md#case-index) also records unresolved claims.
 

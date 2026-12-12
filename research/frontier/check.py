@@ -13,8 +13,9 @@ import time
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 SUITES = {
-    'quick': ['basins', 'twins', 'polynomial', 'polynomial_small', 'holonomy', 'rotor', 'volume', 'product_cables', 'flow_knots check',
+    'quick': ['basins', 'twins', 'polynomial', 'polynomial_small', 'holonomy', 'marked', 'cover_degrees', 'rotor', 'volume', 'product_cables', 'flow_knots check',
               'flow_framing', 'product_pair', 'cascade 5 64 192'],
+    'starts': ['site_horseshoes', 'site_periods', 'torus_starts', 'residual_tori', 'residual_products', 'discrete_yogi'],
     'windows': ['polynomial 3 17 42 100 192', 'islands', 'cascade', 'return_view', 'twist'],
     'geometry': ['projection_shells --diagnostics', 'product_rings', 'projection_spheres',
                  'projection_return', 'projection_gate', 'projection_starts', 'product_constellation', 'projection_scroll'],

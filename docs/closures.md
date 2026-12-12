@@ -33,6 +33,21 @@ The [earlier register](https://github.com/Griboedow/chaos-attractor-lab/blob/f58
 * [Smooth knotted cycles and bands](frontier-flow-bands.md) give three further identifications with the pictured motions. A separate [coexistence parameter](frontier-flow-eight.md) gives eight attractors at once.
 * [Four additional twists](frontier-twist.md) have positive entropy. A regular three-cycle coexists with the folded sail.
 
+### What finite precision can decide
+
+The 19 groups below are indexed by the **exact** archived starting point. For many of them even a whole binary128 rounding cell is too coarse to assign a unique fate. Distances below refer to real initial states. Each report specifies the norm and the exact binary inputs.
+
+| Initial condition | What can happen in the same cell |
+| --- | --- |
+| [Six finite-site RAAR maps](frontier-sites.md) | Within 2^−256 of each start, an exceptional set of dimension above two approaches a hyperbolic saddle outside all regular attracting basins. For the center, one derivative grows by more than 2^300 over a certified finite interval. |
+| [Two spheres and three torus maps](frontier-torus-starts.md) | In Case 1291273, even a ball of radius 2^−815 contains permanently regular orbits realizing arbitrary itineraries and a set of dimension at least two reaching a singularity. |
+| [Four further tori](frontier-residual-tori.md) | Singular arcs and complete families of regular orbits outside every regular attracting basin occur together. All three finite-time singular values are large at two exact starts. |
+| [Three product maps](frontier-residual-products.md) | Change just one coordinate by less than 2^−631 in Case 7. The resulting orbits can realize any infinite sequence of two returns. |
+| [Five sign-Yogi maps](frontier-discrete-yogi.md) | Every cell contains a Cantor family outside every compact attracting basin. Two of the five saddle sets have two unstable directions. |
+| [Four adaptive controllers and two positive Sinkhorn maps](frontier-discrete-yogi.md#growth-and-convergence-in-other-starting-cells) | On certified families of nearby starts, every sufficiently long window has exactly one or two expanding directions respectively. |
+
+The two [optical relays in physical time](frontier-relay.md) give a different obstruction. The positive-F starts converging to the singular switch have Hausdorff dimension exactly four in a space of dimension six. This excludes global attraction by a compact invariant set under the binary rule. It leaves local basins possible.
+
 ### Negative and conditional results
 
 The remaining **19 groups** have an open local attraction question. Several admit definitive results about a different, precisely specified object.
@@ -48,7 +63,7 @@ The remaining **19 groups** have an open local attraction question. Several admi
 
 ## Reproduction
 
-The commands here replay the first set of proofs. For the later results, also run the [six shape lab suites](reproduction.md#verify-the-shape-lab).
+The commands here replay the first set of proofs. For the later results, also run the [seven shape lab suites](reproduction.md#verify-the-shape-lab).
 
 Use Python 3.12 and a C++20 compiler supporting IEEE binary64 with gradual underflow and round-to-nearest. The two grid programs are compiled automatically in temporary directories. Do not enable fast math. The following versions reproduce the interval and sample checks.
 

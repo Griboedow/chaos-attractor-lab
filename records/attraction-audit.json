@@ -125,10 +125,11 @@
             "1725"
           ],
           "attraction": "open",
-          "chaos": "open",
-          "result": "Every archived start avoids ties, axes and exact returns forever. No connected invariant compactum exists in the regular domain.",
-          "gap": "A regular attractor would have finitely many rational heights and periodic site codes. Disconnected attraction remains open.",
+          "chaos": "separate",
+          "result": "Every archived start avoids ties, axes and exact returns forever. No connected invariant compactum exists in the regular domain. Within 2^−256 of either start, a set of dimension above two approaches a hyperbolic saddle outside every regular attracting basin.",
+          "gap": "The exact start has finite derivative growth above 2^300. Eventual switching with a long periodic code is still possible.",
           "evidence": [
+            "docs/frontier-sites.md",
             "docs/projection-closures.md",
             "docs/raar-constellations.md"
           ]
@@ -182,9 +183,10 @@
           ],
           "attraction": "open",
           "chaos": "separate",
-          "result": "Two distinct attracting two-cycles exist in Case 155. In Case 251 at least three orbits of each least period from 27 exist. Both maps have expanding sets excluded from every regular attracting basin.",
+          "result": "Two distinct attracting two-cycles exist in Case 155. In Case 251 at least three orbits of each least period from 27 exist. Both maps have expanding sets excluded from every regular attracting basin. A single connected component must contain three saddle sets to attract the entire 2^−268 ball in Case 251.",
           "gap": "The irregular starts have no proved assignment to a local attractor.",
           "evidence": [
+            "docs/frontier-torus-starts.md",
             "docs/frontier-projection-spheres.md",
             "docs/projection-closures.md#what-remains-true-in-the-presence-of-singularities",
             "docs/soft-sphere/manuscript.md"
@@ -234,9 +236,10 @@
           ],
           "attraction": "open",
           "chaos": "separate",
-          "result": "Uniform expansion in three directions on coded orbits gives entropy above 0.2509.",
-          "gap": "Arbitrarily close singular escapes exclude those orbits from every regular attracting set. The plotted cloud may be elsewhere.",
+          "result": "Uniform expansion in three directions on coded orbits gives entropy above 0.2509. Changing just the first coordinate in the same binary128 cell realizes every itinerary of a second saddle graph.",
+          "gap": "Singular escapes exclude the expanding subsystem from every regular attracting set. Whether a larger attractor captures the saddle or the exact start is open.",
           "evidence": [
+            "docs/frontier-residual-products.md",
             "docs/product-closures.md#expanding-returns",
             "docs/product-closures.md#singular-escapes",
             "docs/product-alphabet/manuscript.md",
@@ -269,9 +272,10 @@
           ],
           "attraction": "open",
           "chaos": "separate",
-          "result": "Uniform expansion in three directions on coded orbits gives entropy above 0.0478.",
-          "gap": "Arbitrarily close singular escapes exclude those orbits from every regular attracting set. The plotted cloud may be elsewhere.",
+          "result": "Uniform expansion in three directions on coded orbits gives entropy above 0.0478. Changing just the first coordinate in the same binary128 cell realizes every itinerary of a second saddle graph.",
+          "gap": "Singular escapes exclude the expanding subsystem from every regular attracting set. Whether a larger attractor captures the saddle or the exact start is open.",
           "evidence": [
+            "docs/frontier-residual-products.md",
             "docs/product-closures.md#expanding-returns",
             "docs/product-closures.md#singular-escapes",
             "docs/product-alphabet/manuscript.md",
@@ -284,9 +288,10 @@
           ],
           "attraction": "open",
           "chaos": "separate",
-          "result": "Uniform expansion in three directions on coded orbits gives entropy above 0.0541. The sample leaves the enlarged plot bounds twice.",
-          "gap": "Arbitrarily close singular escapes exclude those orbits from every regular attracting set. The plotted cloud may be elsewhere.",
+          "result": "Uniform expansion in three directions on coded orbits gives entropy above 0.0541. The sample leaves the enlarged plot bounds twice. Changing just the first coordinate in the same binary128 cell realizes every itinerary of a second saddle graph.",
+          "gap": "Singular escapes exclude the expanding subsystem from every regular attracting set. Whether a larger attractor captures the saddle or the exact start is open.",
           "evidence": [
+            "docs/frontier-residual-products.md",
             "docs/product-closures.md#expanding-returns",
             "docs/product-closures.md#singular-escapes",
             "results/product-highorder/README.md",
@@ -305,10 +310,11 @@
             "896"
           ],
           "attraction": "open",
-          "chaos": "open",
-          "result": "Every archived start avoids ties, axes and exact returns forever. No connected invariant compactum exists in the regular domain.",
-          "gap": "A regular attractor would have finitely many rational heights and periodic site codes. Disconnected attraction remains open.",
+          "chaos": "separate",
+          "result": "Every archived start avoids ties, axes and exact returns forever. No connected invariant compactum exists in the regular domain. Within 2^−256 of either start, a set of dimension above two approaches a hyperbolic saddle outside every regular attracting basin.",
+          "gap": "The exact start has finite derivative growth above 2^300. Eventual switching with a long periodic code is still possible.",
           "evidence": [
+            "docs/frontier-sites.md",
             "docs/projection-closures.md",
             "docs/raar-constellations.md"
           ]
@@ -325,10 +331,11 @@
             "1873"
           ],
           "attraction": "open",
-          "chaos": "open",
-          "result": "Every archived start avoids ties, axes and exact returns forever. No connected invariant compactum exists in the regular domain.",
-          "gap": "A regular attractor would have finitely many rational heights and periodic site codes. Disconnected attraction remains open.",
+          "chaos": "separate",
+          "result": "Every archived start avoids ties, axes and exact returns forever. No connected invariant compactum exists in the regular domain. Within 2^−256 of either start, a set of dimension above two approaches a hyperbolic saddle outside every regular attracting basin.",
+          "gap": "The exact start has finite derivative growth above 2^300. Eventual switching with a long periodic code is still possible.",
           "evidence": [
+            "docs/frontier-sites.md",
             "docs/projection-closures.md",
             "docs/raar-constellations.md"
           ]
@@ -366,9 +373,10 @@
           ],
           "attraction": "open",
           "chaos": "separate",
-          "result": "No global deterministic attractor exists. Cantor sets with entropy above 0.00217214 and 0.00423527 are excluded from every compact attracting basin.",
+          "result": "No global deterministic attractor exists. Cantor sets with entropy above 0.00217214 and 0.00423527 are excluded from every compact attracting basin. One singular value expands in every sufficiently long window on the constructed trajectories inside each starting cell.",
           "gap": "No such basin includes an entire archived rounding cell. Local attraction at its exact center remains open.",
           "evidence": [
+            "docs/frontier-discrete-yogi.md#growth-and-convergence-in-other-starting-cells",
             "docs/frontier-steps-graphs.md",
             "docs/frontier-steps-rounding.md",
             "docs/step-closures.md#why-deterministic-equality-fails",
@@ -390,9 +398,10 @@
           ],
           "attraction": "open",
           "chaos": "separate",
-          "result": "No global deterministic attractor exists. Cantor sets with entropy above 0.01307675 and 0.01196979 are excluded from every compact attracting basin.",
+          "result": "No global deterministic attractor exists. Cantor sets with entropy above 0.01307675 and 0.01196979 are excluded from every compact attracting basin. One singular value expands in every sufficiently long window on the constructed trajectories inside each starting cell.",
           "gap": "No such basin includes an entire archived rounding cell. Local attraction at its exact center remains open.",
           "evidence": [
+            "docs/frontier-discrete-yogi.md#growth-and-convergence-in-other-starting-cells",
             "docs/frontier-steps-graphs.md",
             "docs/frontier-steps-rounding.md",
             "docs/step-closures.md#why-deterministic-equality-fails",
@@ -451,9 +460,10 @@
           ],
           "attraction": "open",
           "chaos": "separate",
-          "result": "Each map has a hyperbolic set with four phases and two unstable directions. Every periodic orbit in that set occurs as a limit set from the archived rounding cell. A continuous function separates all bounded orbits from escape.",
+          "result": "Each map has a hyperbolic set with four phases and two unstable directions. Every periodic orbit in that set occurs as a limit set from the archived rounding cell. A continuous function separates all bounded orbits from escape. Exactly two singular values expand on every sufficiently long window of the constructed orbits.",
           "gap": "These saddle sets cannot attract. The exact starting states have only finite-time expansion bounds.",
           "evidence": [
+            "docs/frontier-discrete-yogi.md#growth-and-convergence-in-other-starting-cells",
             "docs/frontier-steps-escape.md",
             "docs/frontier-steps-positive.md",
             "docs/frontier-steps-cells.md",
@@ -474,10 +484,11 @@
             "670"
           ],
           "attraction": "open",
-          "chaos": "open",
-          "result": "The exact trajectory avoids ties and repetitions at all times. A one-sided contact obstruction applies when position and momentum have like signs.",
+          "chaos": "separate",
+          "result": "The exact trajectory avoids ties and repetitions at all times. A one-sided contact obstruction applies when position and momentum have like signs. A backward link to such a contact excludes the saddle and a Cantor family within 2^−159 of the initial state from every compact attracting basin.",
           "gap": "Opposite signs leave a possible switch contact. A local attractor remains open.",
           "evidence": [
+            "docs/frontier-discrete-yogi.md",
             "docs/optimizer-closures.md#no-exact-state-repeats",
             "docs/optimizer-closures.md#switching-obstruction",
             "docs/attraction-audit.md#limits-and-obstructions",
@@ -498,9 +509,10 @@
           ],
           "attraction": "open",
           "chaos": "separate",
-          "result": "Both maps have a continuum of disjoint positive-entropy limit sets outside every compact attracting basin. Their starting sets have dimension above 2.17 and 2.09 respectively.",
+          "result": "Both maps have a continuum of disjoint positive-entropy limit sets outside every compact attracting basin. Their starting sets have dimension above 2.17 and 2.09 respectively. Additional excluded families occur within 2^−159 of the exact starts.",
           "gap": "The two specific archived starts avoid switch ties and repeats. Membership in these exceptional sets is unknown.",
           "evidence": [
+            "docs/frontier-discrete-yogi.md",
             "docs/frontier-optimizer-switch.md",
             "docs/optimizer-closures.md#switching-obstruction",
             "docs/optimizer-closures.md#no-exact-state-repeats",
@@ -521,10 +533,11 @@
             "125"
           ],
           "attraction": "open",
-          "chaos": "open",
-          "result": "No connected attractor or reflected pair of connected wings can attract. The exact starts never repeat or hit a switch tie.",
+          "chaos": "separate",
+          "result": "No connected attractor or reflected pair of connected wings can attract. The exact starts never repeat or hit a switch tie. Two expanding directions occur on both saddle sets. Starts within 2^−159 of either input lie outside every compact attracting basin.",
           "gap": "Attraction to a compact set requires eventual periodicity of the switch signs. A disconnected set is still possible.",
           "evidence": [
+            "docs/frontier-discrete-yogi.md",
             "docs/optimizer-closures.md#switching-obstruction",
             "docs/optimizer-closures.md#no-exact-state-repeats",
             "docs/attraction-audit.md#limits-and-obstructions",
@@ -777,9 +790,10 @@
           ],
           "attraction": "open",
           "chaos": "open",
-          "result": "A local change of clock preserves the two oriented portrait trajectories. Each modified flow has a compact zero-volume global attractor independent of clock radius.",
-          "gap": "The original physical-time equation admits singular continuation. Attraction for the original portraits remains open.",
+          "result": "In physical time the positive-F starts converging to the singular switch have Hausdorff dimension exactly four. No compact binary invariant set attracts all positive-F starts. A changed clock gives a separate global attractor.",
+          "gap": "Convergence to the switch has an exact exponential test. Local attraction of either original portrait is open.",
           "evidence": [
+            "docs/frontier-relay.md",
             "docs/frontier-flow-clock.md",
             "docs/flow-closures.md#coupled-optical-relays",
             "docs/coupled-operators-research.md"
@@ -1015,8 +1029,9 @@
           "attraction": "open",
           "chaos": "separate",
           "result": "Uniform expansion in three directions on coded orbits gives entropy above 0.1436. The map also has saddles of both indices.",
-          "gap": "Case 1291273 has a singular start within 2^−785 of the archived point, in the same binary128 rounding cell. Local attraction of the exact start is open.",
+          "gap": "Within 2^−815 of the exact start are both a set of dimension at least two reaching a singularity by step 1042 and permanently regular saddle itineraries. The center remains unclassified.",
           "evidence": [
+            "docs/frontier-torus-starts.md",
             "docs/frontier-projection-starts.md",
             "docs/product-closures.md#expanding-returns",
             "docs/product-closures.md#singular-escapes",
@@ -1179,9 +1194,10 @@
           ],
           "attraction": "open",
           "chaos": "separate",
-          "result": "Uniform expansion in three directions on coded orbits gives entropy above 0.0259 and 0.0279, respectively.",
+          "result": "Uniform expansion in three directions on coded orbits gives entropy above 0.0259 and 0.0279, respectively. Both binary128 input cells realize arbitrary returns on separate saddle graphs.",
           "gap": "Case 394727 has a singular start within 2^−133 of the archived point, in the same binary128 rounding cell. Local attraction of the exact start is open.",
           "evidence": [
+            "docs/frontier-torus-starts.md",
             "docs/frontier-projection-starts.md",
             "docs/product-closures.md#expanding-returns",
             "docs/product-closures.md#singular-escapes",
@@ -1242,9 +1258,10 @@
           ],
           "attraction": "open",
           "chaos": "separate",
-          "result": "Uniform expansion in three directions on coded orbits gives entropy above 0.0275 and 0.0264, respectively.",
-          "gap": "Arbitrarily close singular escapes exclude those orbits from every regular attracting set. The plotted cloud may be elsewhere.",
+          "result": "Uniform expansion in three directions on coded orbits gives entropy above 0.0275 and 0.0264, respectively. All three singular values at the exact starts exceed 2^104 and 2^109 after 7,677 and 7,363 updates respectively.",
+          "gap": "Each binary128 cell contains regular orbits outside every regular attracting basin as well as singular starts. The exact starting point could approach another set.",
           "evidence": [
+            "docs/frontier-residual-tori.md",
             "docs/product-closures.md#expanding-returns",
             "docs/product-closures.md#singular-escapes",
             "results/shape_search_20261121/projection/three/README.md",
@@ -1283,8 +1300,9 @@
           "attraction": "open",
           "chaos": "separate",
           "result": "Uniform expansion in three directions on coded orbits gives entropy above 0.00877.",
-          "gap": "Arbitrarily close singular escapes exclude those orbits from every regular attracting set. The plotted cloud may be elsewhere.",
+          "gap": "Each binary128 cell contains regular orbits outside every regular attracting basin as well as singular starts. The exact starting point could approach another set.",
           "evidence": [
+            "docs/frontier-residual-tori.md",
             "docs/product-closures.md#expanding-returns",
             "docs/product-closures.md#singular-escapes",
             "results/shape_search_20261121/extension/projection/README.md",
@@ -1298,8 +1316,9 @@
           "attraction": "open",
           "chaos": "separate",
           "result": "Every neighborhood of the expanding subsystem meets arcs of starts that reach a singularity. No regular attracting basin contains any point of that subsystem.",
-          "gap": "The archived orbit could approach a different, regular local set.",
+          "gap": "Each binary128 cell contains regular orbits outside every regular attracting basin as well as singular starts. The exact starting point could approach another set.",
           "evidence": [
+            "docs/frontier-residual-tori.md",
             "docs/frontier-projection-gate.md",
             "docs/product-closures.md#expanding-returns",
             "results/shape_search_20261121/frontiers/projection/README.md"
