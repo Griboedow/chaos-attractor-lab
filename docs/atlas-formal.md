@@ -77,4 +77,16 @@ python research/atlas/formal/verify.py ../mathlib4 --all
 
 This decodes every [trial table](../records/atlas-trials), uses the same three predicates as for the named examples, and checks family counts and unique case IDs. Run [the independent search replay](../research/atlas/check.py) to check that the tables are exactly the deduplicated output of the search.
 
-The verifier checks the Mathlib revision and requires an axiom report for every result. The only permitted dependencies are `propext`, `Classical.choice` and `Quot.sound`. All 72 selected cases are required exactly once.
+### Lower memory use
+
+To limit peak memory, split the same proof into sequential Lean processes. For example, the following command checks up to 128 cases at a time.
+
+```sh
+python research/atlas/formal/verify.py ../mathlib4 --all --batch-size 128
+```
+
+The batch size must be a positive integer. Omit `--all` to check only the 72 selected cases. Without `--batch-size`, one process checks the entire selection. Smaller batches repeat more work because each process checks the same nine general results. Every case is checked exactly once across all batches. After all checks pass, `--emit` writes the declarations together in one file with one copy of the general proof.
+
+The verifier checks the Mathlib revision and requires exactly one axiom report per theorem in each process. The only permitted dependencies are `propext`, `Classical.choice` and `Quot.sound`. A failed process or a missing, repeated or unexpected result prevents the final success report.
+
+Run `python research/atlas/formal/test_verify.py` for [lightweight tests](../research/atlas/formal/test_verify.py) of the partition, coverage and rejection checks. These tests simulate Lean output and require only Python.

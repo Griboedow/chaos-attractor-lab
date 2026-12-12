@@ -124,27 +124,27 @@ includes the Ikeda map below, sufficiently slow scalar memory rules out
 ### The fixed-point polynomial
 
 For a smooth map in any finite dimension, consider the update
-$u'=ru+(1-r)h(x)$ and $x'=f(x,u')$ with scalar memory and $0\le r<1$.
-At equilibrium $u=h(x)$, independent of $r$. At that equilibrium let
-$A=f_x$, $v=f_u$, and $\ell=Dh$. Write $Q=\det(\lambda I-A)$ for frozen
-memory and $P=\det(\lambda I-A-v\ell)$ for instantaneous feedback.
+$`u'=ru+(1-r)h(x)`$ and $`x'=f(x,u')`$ with scalar memory and $`0\le r<1`$.
+At equilibrium $`u=h(x)`$, independent of $`r`$. At that equilibrium let
+$`A=f_x`$, $`v=f_u`$, and $`\ell=Dh`$. Write $`Q=\det(\lambda I-A)`$ for frozen
+memory and $`P=\det(\lambda I-A-v\ell)`$ for instantaneous feedback.
 The full characteristic polynomial is exactly
 
 ```math
 p_r(\lambda)=(1-r)\lambda P(\lambda)+r(\lambda-1)Q(\lambda).
 ```
 
-Indeed, in $\lambda I$ minus the full Jacobian, subtract $v$ times
+Indeed, in $`\lambda I`$ minus the full Jacobian, subtract $`v`$ times
 the bottom row from the top block. Its blocks are then
-$[\lambda I-A,-\lambda v]$ and $[-(1-r)\ell,\lambda-r]$.
-Expansion gives $(\lambda-r)Q-(1-r)\lambda\ell\,\mathrm{adj}(\lambda I-A)v$;
-the final scalar involving the adjugate is $Q-P$ by the rank-one
+$`[\lambda I-A,-\lambda v]`$ and $`[-(1-r)\ell,\lambda-r]`$.
+Expansion gives $`(\lambda-r)Q-(1-r)\lambda\ell\,\mathrm{adj}(\lambda I-A)v`$;
+the final scalar involving the adjugate is $`Q-P`$ by the rank-one
 determinant identity. This is a polynomial identity, including at the
-eigenvalues of $A$.
+eigenvalues of $`A`$.
 
-Thus $p_r(1)=(1-r)P(1)$: if $P(1)\ne0$, varying $r<1$ cannot take a
-multiplier through $+1$. If $A$ is strictly Schur stable (all its eigenvalues
-lie inside the unit disk), then $Q(1)>0$ and the slow multiplier near $r=1$
+Thus $`p_r(1)=(1-r)P(1)`$: if $`P(1)\ne0`$, varying $`r<1`$ cannot take a
+multiplier through $`+1`$. If $`A`$ is strictly Schur stable (all its eigenvalues
+lie inside the unit disk), then $`Q(1)>0`$ and the slow multiplier near $`r=1`$
 is
 
 ```math
@@ -152,19 +152,19 @@ is
 ```
 
 The other multipliers stay strictly inside the disk. In particular,
-if $P(1)\ne0$, its sign predicts linear stability near $r=1$, not at
+if $`P(1)\ne0`$, its sign predicts linear stability near $`r=1`$, not at
 intermediate settings. This is a discrete root locus in the sense of
 [Evans's root-locus method](https://bwang-ccny.github.io/files/ME41100/Root_Locus_Method.pdf).
 
 ### An exact example with two stability windows
 
-For $z'=a+\beta e^{i\Phi(u')}z$ and $h(z)=H(|z|^2)$, put
-$d=\beta^2$, $s=2\beta\cos\Phi(u)$ and $g=\ell v$ at equilibrium,
-with $0<\beta<1$. Radial sensing gives $\ell A^{-1}v=0$: the gradient
-is parallel to $z$ and $A^{-1}v=i\Phi'(u)z$ is perpendicular to it.
-Thus $Q=\lambda^2-s\lambda+d$ and $P=\lambda^2-(s+g)\lambda+d$.
-Write $\tau=s+r+(1-r)g$, $\sigma=d+rs$, $\delta=rd$; then
-$p_r=\lambda^3-\tau\lambda^2+\sigma\lambda-\delta$.
+For $`z'=a+\beta e^{i\Phi(u')}z`$ and $`h(z)=H(|z|^2)`$, put
+$`d=\beta^2`$, $`s=2\beta\cos\Phi(u)`$ and $`g=\ell v`$ at equilibrium,
+with $`0<\beta<1`$. Radial sensing gives $`\ell A^{-1}v=0`$: the gradient
+is parallel to $`z`$ and $`A^{-1}v=i\Phi'(u)z`$ is perpendicular to it.
+Thus $`Q=\lambda^2-s\lambda+d`$ and $`P=\lambda^2-(s+g)\lambda+d`$.
+Write $`\tau=s+r+(1-r)g`$, $`\sigma=d+rs`$, $`\delta=rd`$; then
+$`p_r=\lambda^3-\tau\lambda^2+\sigma\lambda-\delta`$.
 
 The cubic has all roots strictly inside the unit disk if and only if:
 
@@ -176,63 +176,63 @@ The cubic has all roots strictly inside the unit disk if and only if:
 \end{aligned}
 ```
 
-To see this, $\delta<1$ is automatic, so Schur reduction gives a quadratic
-with coefficients $1-\delta^2,-\tau+\delta\sigma,\sigma-\delta\tau$.
+To see this, $`\delta<1`$ is automatic, so Schur reduction gives a quadratic
+with coefficients $`1-\delta^2,-\tau+\delta\sigma,\sigma-\delta\tau`$.
 Its two endpoint inequalities and the inequality that its constant term
 be less than the leading coefficient give the three displayed conditions.
-The first condition is independent of $r$. The second cuts out at most
-an initial interval, since at $r=1$ its value is positive. The third is
-automatic for $g\ge0$ (the term $1-rs+r^2d=|1-r\beta e^{i\Phi}|^2$
-is positive); for $g<0$ it is an upward quadratic in $r$. So there are
+The first condition is independent of $`r`$. The second cuts out at most
+an initial interval, since at $`r=1`$ its value is positive. The third is
+automatic for $`g\ge0`$ (the term $`1-rs+r^2d=|1-r\beta e^{i\Phi}|^2`$
+is positive); for $`g<0`$ it is an upward quadratic in $`r`$. So there are
 at most two strict stability windows for each fixed point.
 
-Both windows really can occur. Set $a=1$, $\beta=9/10$, $H(y)=y$ and
-choose a phase with $\Phi(100/181)=\pi/2$ and $\Phi'(100/181)=181/120$;
+Both windows really can occur. Set $`a=1`$, $`\beta=9/10`$, $`H(y)=y`$ and
+choose a phase with $`\Phi(100/181)=\pi/2`$ and $`\Phi'(100/181)=181/120`$;
 a linear phase already works. The equilibrium is
-$z=(100+90i)/181$, $u=100/181$, and $(d,s,g)=(81/100,0,-3/2)$.
+$`z=(100+90i)/181`$, $`u=100/181`$, and $`(d,s,g)=(81/100,0,-3/2)`$.
 The first two inequalities always hold. The third becomes
-$(13689r^2-12150r+1900)/10000$: positive at $r=0$ and $9/10$,
-negative at $1/2$. This gives two local attraction windows separated
+$`(13689r^2-12150r+1900)/10000`$: positive at $`r=0`$ and $`9/10`$,
+negative at $`1/2`$. This gives two local attraction windows separated
 by an interval of instability, not a claim about what replaces the
 fixed point there.
 
 ### Very slow memory forces ordered recurrent dynamics
 
-Let $D=B\times I$ be a forward-invariant compact region, where $I$
-is a real interval. Suppose $h$ is $H_0$-Lipschitz on $B$, and on
-$B\times I$ the map $f$ is uniformly $\beta$-Lipschitz in $x$ and
-$L$-Lipschitz in memory, with $\beta<1$. Assume the intermediate memory
-update stays in $I$. If one can choose $K>L/(1-\beta)$ such that
+Let $`D=B\times I`$ be a forward-invariant compact region, where $`I`$
+is a real interval. Suppose $`h`$ is $`H_0`$-Lipschitz on $`B`$, and on
+$`B\times I`$ the map $`f`$ is uniformly $`\beta`$-Lipschitz in $`x`$ and
+$`L`$-Lipschitz in memory, with $`\beta<1`$. Assume the intermediate memory
+update stays in $`I`$. If one can choose $`K>L/(1-\beta)`$ such that
 
 ```math
 q=r-(1-r)H_0K\ \ge\ \frac{\beta K}{K-L},\qquad q>0,
 ```
 
-then on the compact invariant core $S=\bigcap_{n\ge0}F_r^n(D)$,
-the state $x$ is a $K$-Lipschitz function of $u$ and the induced
-map of $u$ is strictly increasing on its compact domain. In particular,
-every recurrent point of $D$ is a fixed point.
+then on the compact invariant core $`S=\bigcap_{n\ge0}F_r^n(D)`$,
+the state $`x`$ is a $`K`$-Lipschitz function of $`u`$ and the induced
+map of $`u`$ is strictly increasing on its compact domain. In particular,
+every recurrent point of $`D`$ is a fixed point.
 
-**Proof.** For two points write $X=\|x_1-x_2\|$ and $U=|u_1-u_2|$.
-If $X\le KU$, the difference in memory keeps its sign (unless both points
-coincide), and $U'\ge qU$. Then
-$X'\le\beta X+LU'\le KU'$, so this pairwise cone is forward invariant.
-Any pair outside the cone in $S$ would have paired prehistories in $S$
-that stay outside it: compactness and forward invariance imply $F_r(S)=S$.
-For every such step $U'<X'/K$, hence
-$X'\le [\beta/(1-L/K)]X$, with factor strictly below one.
-Iterating from bounded prehistories forces $X=0$, a contradiction.
+**Proof.** For two points write $`X=\|x_1-x_2\|`$ and $`U=|u_1-u_2|`$.
+If $`X\le KU`$, the difference in memory keeps its sign (unless both points
+coincide), and $`U'\ge qU`$. Then
+$`X'\le\beta X+LU'\le KU'`$, so this pairwise cone is forward invariant.
+Any pair outside the cone in $`S`$ would have paired prehistories in $`S`$
+that stay outside it: compactness and forward invariance imply $`F_r(S)=S`$.
+For every such step $`U'<X'/K`$, hence
+$`X'\le [\beta/(1-L/K)]X`$, with factor strictly below one.
+Iterating from bounded prehistories forces $`X=0`$, a contradiction.
 This proves the graph property, and sign preservation gives the order.
-A nonfixed point on that graph moves monotonically in $u$ away from its
-starting value, so it cannot recur. Every recurrent point in $D$ lies
-in $S$, because each nested image of $D$ is closed. This proof uses only
+A nonfixed point on that graph moves monotonically in $`u`$ away from its
+starting value, so it cannot recur. Every recurrent point in $`D`$ lies
+in $`S`$, because each nested image of $`D`$ is closed. This proof uses only
 uniform Lipschitz bounds, and the condition holds sufficiently close to
-$r=1$ for any allowed fixed $K$.
+$`r=1`$ for any allowed fixed $`K`$.
 
-In the intensity-memory Ikeda map, take $D=\{|z|\le26,\ 0\le u\le26^2\}$,
-$\beta=0.96$, $c=27$, $H_0=52$, and $L=\beta\,26\,c=673.92$.
-For $K=33696$ the inequality holds, conservatively, for
-$0<1-r\le10^{-8}$. This bound is deliberately not sharp; it proves
+In the intensity-memory Ikeda map, take $`D=\{|z|\le26,\ 0\le u\le26^2\}`$,
+$`\beta=0.96`$, $`c=27`$, $`H_0=52`$, and $`L=\beta\,26\,c=673.92`$.
+For $`K=33696`$ the inequality holds, conservatively, for
+$`0<1-r\le10^{-8}`$. This bound is deliberately not sharp; it proves
 a regime without any recurrent cycles or chaotic recurrence inside this
 region, not where the photographed shapes disappear. It does not explain
 the 6/288 coexistence at intermediate memory. The slow graph is related
@@ -240,37 +240,37 @@ to [discrete fast–slow theory](https://doi.org/10.3934/dcds.2022142); the
 argument here uses global contraction of the frozen map to give a
 direct, quantitative conclusion on a trapping region.
 
-**Convergence corollary.** If the fixed points in $D$ are finite, every
-forward orbit in $D$ converges to one of them, even if it starts away
-from the core. Let $a<b$ be the liminf and limsup of its memory if they
-differ. For any $t$ strictly between them there are infinitely many
-upcrossings and downcrossings of $t$. Subsequence limits of the states
-before those crossings belong to $S$, because all the nested images
-are closed. If their memory coordinates are $u,v$, respectively, then
-$u\le t\le T(u)$ and $v\ge t\ge T(v)$ for the induced map $T$. Strict
-increase would make $T(u)<T(v)$ if $u<v$, so $u=v=t$ and $T(t)=t$.
-That would give an equilibrium at every $t$ between $a$ and $b$.
+**Convergence corollary.** If the fixed points in $`D`$ are finite, every
+forward orbit in $`D`$ converges to one of them, even if it starts away
+from the core. Let $`a<b`$ be the liminf and limsup of its memory if they
+differ. For any $`t`$ strictly between them there are infinitely many
+upcrossings and downcrossings of $`t`$. Subsequence limits of the states
+before those crossings belong to $`S`$, because all the nested images
+are closed. If their memory coordinates are $`u,v`$, respectively, then
+$`u\le t\le T(u)`$ and $`v\ge t\ge T(v)`$ for the induced map $`T`$. Strict
+increase would make $`T(u)<T(v)`$ if $`u<v`$, so $`u=v=t`$ and $`T(t)=t`$.
+That would give an equilibrium at every $`t`$ between $`a`$ and $`b`$.
 Therefore the memory converges, and its limit can identify only one
-point of the graph $S$. Compactness then gives convergence of the
+point of the graph $`S`$. Compactness then gives convergence of the
 full orbit to that fixed point.
 
 ### All seven equilibria and their stability windows
 
-For the specific intensity-memory map with exact $\beta=0.96$,
-$\theta=2.7$, $c=27$, an equilibrium has
-$z=1/(1-\beta e^{i\Phi(u)})$, so $u=|z|^2\le625$. With
-$\Phi(u)=\theta-c/(1+u)$, the scalar equation is
+For the specific intensity-memory map with exact $`\beta=0.96`$,
+$`\theta=2.7`$, $`c=27`$, an equilibrium has
+$`z=1/(1-\beta e^{i\Phi(u)})`$, so $`u=|z|^2\le625`$. With
+$`\Phi(u)=\theta-c/(1+u)`$, the scalar equation is
 ```math
 E(u)=u\,[1+\beta^2-2\beta\cos\Phi(u)]-1=0.
 ```
 The [interval verifier](../research/ikeda-memory/certificate/verify-fixed-points.js)
-covers all of $[0,625]$ with a subdivision. It drops a box only when
+covers all of $`[0,625]`$ with a subdivision. It drops a box only when
 the interval evaluation excludes zero, or when the derivative has a
 strict sign and the endpoints have the same strict sign. It counts a
 unique root in each monotone box with opposite endpoint signs, then
 bisects the bracket. There are exactly seven. The first Schur expression
-is $E'(u)$; when negative it forces a real multiplier greater than one
-since $p_r(1)<0$ and $p_r(\lambda)\to+\infty$ as $\lambda\to+\infty$.
+is $`E'(u)`$; when negative it forces a real multiplier greater than one
+since $`p_r(1)<0`$ and $`p_r(\lambda)\to+\infty`$ as $`\lambda\to+\infty`$.
 For the positive-slope roots the verifier brackets every zero of the
 third Schur expression and checks its ordering relative to the zero
 of the second. Its [reference output](../research/ikeda-memory/certificate/fixed-points.json)
@@ -291,17 +291,17 @@ gives the outward-rounded endpoints as decimal strings.
 Away from crossing settings the count of strictly stable equilibria is
 **1 → 0 → 1 → 2 → 3 → 4** as memory slows. None of the seven equilibria
 moves. At the certified coexistence of the 6- and 288-cycles
-($r=0.095346$), **all seven equilibria are unstable**. This rules out
+($`r=0.095346`$), **all seven equilibria are unstable**. This rules out
 fixed points as competing attractors there, not other periodic or
 aperiodic attractors. Linear tests do not decide nonlinear stability
 at the crossing settings. Reproduce the classification with
 `node research/ikeda-memory/certificate/verify-fixed-points.js`.
 
 Combining the convergence corollary with the cone bound gives an
-explicit regime: for **$0<1-r\le10^{-8}$**, every finite initial state
-with $u\ge0$ converges to one of the seven equilibria. Indeed,
-$|z'|\le1+0.96|z|$ eventually makes $|z|\le25.5$; the memory recurrence
-then gives $\limsup u_n\le25.5^2<676$, so the orbit enters $D$.
+explicit regime: for **$`0<1-r\le10^{-8}`$**, every finite initial state
+with $`u\ge0`$ converges to one of the seven equilibria. Indeed,
+$`|z'|\le1+0.96|z|`$ eventually makes $`|z|\le25.5`$; the memory recurrence
+then gives $`\limsup u_n\le25.5^2<676`$, so the orbit enters $`D`$.
 Four equilibria are locally exponentially attracting in this regime.
 The bound is sufficient, not the threshold where the last cycle vanishes.
 
