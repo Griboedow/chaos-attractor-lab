@@ -7,11 +7,12 @@ Run commands from the repository root. Each study records its own equations, par
 The [results guide](frontier.md) links each claim to its hypotheses, inputs and verifier. Use Python 3.12 on x86-64 Linux, GNU C++20 with binary128 and libquadmath, and the [scientific Python packages](closures.md#reproduction). Use the default floating-point environment and leave Python assertions enabled.
 
 ```sh
+python research/frontier/check.py --suite observations
 python research/frontier/check.py --suite quick
 python research/frontier/check.py
 ```
 
-The second command includes the first. The [runner](../research/frontier/check.py) accepts repeated `--suite` arguments. Its seven choices are `quick` for short certificates including both degree calculations, `starts` for six sets of checks on archived inputs, `windows` for the twist cases and all 188 intervals, `geometry` for the shell and projection examples, `optimizer` for Yogi and Adamax, `controllers` for adaptive steps and matrix scaling, and `flows` for the ODEs. Some interval checks run for several minutes. Large intermediate grids stay in temporary storage. The optional [67-million-point screen](frontier-islands.md) is unnecessary for verifying the selected cases.
+The third command includes the first two. The [runner](../research/frontier/check.py) accepts repeated `--suite` arguments. Its eight choices are `observations` for the [new covering experiments and schedules](frontier-priority.md), `quick` for short certificates including both degree calculations, `starts` for six sets of checks on archived inputs, `windows` for the twist cases and all 188 intervals, `geometry` for the shell and projection examples, `optimizer` for Yogi and Adamax, `controllers` for adaptive steps and matrix scaling, and `flows` for the ODEs. Some interval checks run for several minutes. Large intermediate grids stay in temporary storage. The optional [67-million-point screen](frontier-islands.md) is unnecessary for verifying the selected cases.
 
 Lean uses a separate toolchain. The [holonomy](frontier-holonomy-lean.md) and [marked cover](frontier-marked-lean.md) checks build nine modules with Mathlib 4.24.0. See the [dendrite](frontier-combs.md), [linked flow](frontier-flow-knots.md), [cable](frontier-product-cables.md), [polynomial theorem](frontier-polynomial-lean.md), [cyclic trap](frontier-cyclic.md) and [binary64 grid](frontier-grid.md) reports. The latter two name hypotheses supplied outside the proof assistant.
 
