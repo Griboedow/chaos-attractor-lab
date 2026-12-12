@@ -14,6 +14,7 @@ One signal can hide a whole branching pattern. One rounded number can hide 158 d
 | [The apparent tunnel](frontier-rotor.md) | No loop on a finite-twist attractor winds around the axis. The limit is a solid torus. The scale of the missing winding is proportional to the reciprocal twist. | A numerical orbit, with separate uniform bounds on the full attractor. |
 | [Basin switches](frontier-islands.md#one-rounding-cell-meets-two-basins) | Rounding a single initial coordinate moves a start from a fixed point to a 15-component set. | Distances to the fixed point, with rigorous error bounds for the first 550 updates. |
 | [Loop reversals](frontier-holonomy.md) | Identical period counts, derivative spectra and Laplace spectra in all degrees. The two spaces have different topology. | Transport of six circle directions along any of eight base circuits. |
+| [Integer maps](frontier-polynomial.md#small-integer-examples) | One degree-eight map has attracting sets with 1, 2, 3 and 4 components. A different integer reverses this order across the four centers. | Normalized returns at each center for 41 integer settings. |
 | [One rounding interval](frontier-cascade.md) | 158 disjoint windows round to the same binary64 number. Each contains a different proved component count. | A magnified first-return diagram, with a bound over the entire box. |
 
 For the loop example a single constant sensor record comes from **two fixed points in one space and one two-cycle in the other**. Matching the record to its period reveals the difference.

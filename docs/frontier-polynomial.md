@@ -103,6 +103,27 @@ Thus all $`d_j`$ at integer times are rational. No nontrivial integer product of
 
 For each nonzero integer frequency vector the mean of the corresponding Fourier character along the sequence of angle vectors at integer times tends to zero by the finite geometric series formula. Trigonometric polynomial approximation therefore gives uniform distribution on the angle torus. The preimage of our closed parameter rectangle under the coordinatewise cosine rule has positive measure and boundary of measure zero. A positive proportion of integers visit it. Discarding finitely many small integers does not change this density.
 
+## Small integer examples
+
+[Compare the return curves](https://griboedow.github.io/research/chaos-attractor-lab/docs/frontier.html?family=integers&case=574712355#viewer) · [41 integer certificates](../research/frontier/polynomial_small.py) · [Diagram data](../records/frontier-integers.json)
+
+Small counts can use much shorter parameters than those from lattice reduction. Keep the formula above, including the angles. The component counts below refer to **different attracting sets of one map**, in the order of the centers starting at zero.
+
+| Degree | Integer $`t`$ | Component counts |
+| ---: | ---: | --- |
+| 4 | 1,464 | 1, 2 |
+| 6 | 33,043 | 3, 2, 1 |
+| 6 | 100,237 | 2, 3, 1 |
+| 8 | 42,741,557 | 3, 4, 2, 1 |
+| 8 | 574,712,355 | 1, 2, 3, 4 |
+| 8 | 740,654,042 | 4, 3, 2, 1 |
+
+Run `python research/frontier/polynomial_small.py` to verify all 41 maps, including 36 of degree eight. Each pair in `INPUTS` gives a count $`k`$ and a positive integer $`h`$. Set $`H=h/10^8`$. The box is $`|x|\le m+1`$, $`|X|\le H`$, with $`X=(y-i)/\delta_i`$ as above. The checker expands the actual polynomial and substitutes the affine chart using 256-bit Arb arithmetic. In the normalized polynomial it groups all terms of degree at least two as $`X^2`$ times a polynomial evaluated by Horner's rule. Squaring uses the interval of absolute values.
+
+All steps satisfy $`|X|<4`$, so different centers never overlap. The first $`k-1`$ images miss the initial longitudinal interval. The $`k`$th image lies strictly inside the full box. On each of the strips $`H/30\le |X|\le 7H/10`$ the two longitudinal endpoint faces map to opposite sides of both strips after $`2k`$ updates. The tests include the entire transverse interval and both signs. The cyclic argument therefore gives the stated counts and entropy at least $`(\log2)/(2k)`$ per update.
+
+The site draws 129 samples of the return with $`x=i`$ and $`X/H`$ equally spaced from −1 to 1. Each stored normalized output is within one millionth of the real value. The strips and box bounds are verified independently of the samples. The numerical screen used the scalar parameters to select these integers. No claim is made that any integer is the first possible one.
+
 ## Reproduction
 
 Run from the root using `python-flint==0.9.0` and `mpmath==1.3.0`.
