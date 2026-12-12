@@ -1,0 +1,58 @@
+# What the archived starting points actually reach
+
+[Search the case register](https://griboedow.github.io/research/chaos-attractor-lab/docs/attraction-audit.html#case-index) · [Read all verdicts](attraction-audit.md#case-index) · [Replay](#reproduction) · [The 2,143 constructed maps in Lean](atlas-models.md)
+
+Consider one fixed Gaussian FastICA input. Of 64 starting directions, **10** enter a trap with positive entropy, **17** converge to fixed points, and **37** converge to a two-cycle. The distinction between a map, an invariant set and one orbit changes the answer to the question “is this an attractor?”
+
+## Which questions changed?
+
+The [earlier register](https://github.com/Griboedow/chaos-attractor-lab/blob/f58442d88a4f01e10bbc09196d9e36be844394cc/docs/attraction-audit.md#case-index) contains 88 groups, sometimes pairing two experiments. Of 31 groups that lacked an attraction result, **eight now have a proved attracting set whose basin includes the archived start**. Seven of the eight have positive entropy on that set. One group can contain more than one shape. In the following table the rates are strict lower bounds in nats per update unless stated otherwise.
+
+| Earlier experiment | New conclusion | What the proof uses |
+| --- | --- | --- |
+| [RAAR between circles, Case 1483](projection-closures.md) | A regular trap, entropy above 0.0158 and every least period from 816 | [Two loops of lengths 5 and 163](product-closures.md#circle-pair) in second-circle coordinates |
+| [Tetrahedral sphere, Case 163](projection-closures.md) | Every least period and entropy at least the logarithm of the golden ratio. No dense orbit in the full trap. | Reflecting symmetry, crossings in an invariant plane and off-plane saddles |
+| [Product alphabet, Case 489](product-closures.md#the-arches) | Entropy above 0.0603. Thirteen starts enter that trap and twenty reach a separate sink trap. | A regular box and two return paths |
+| [Smooth Yogi, Case 2850](optimizer-closures.md#the-folded-ribbons) | Entropy above 0.38, two alternating components. The same cold starts [converge to a fixed point with bias correction](optimizer-closures.md#switching-the-bias-correction). | A robust parameter box, coverings and a convergent tail estimate |
+| [Four synchronematic particles](flow-closures.md#four-synchronematic-oscillators) | A proper connected attracting set with a basin of full volume | A repelling region and an estimate of volume in reverse time |
+| [Elastomer slider](flow-closures.md#elastomer-slider) | A regular attracting set of positive entropy away from the singular switch | A barrier and five return boxes |
+| [Gaussian FastICA, Cases 204 and 351](return-blocks.md) | Entropy above 0.025 and 0.0263 respectively. All [128 additional starts](return-blocks.md#outcomes-of-the-other-starts) classified. | Two chart grids, antipodal lifts and contraction on sequences |
+| [Domed veil, Case 516308](product-closures.md#domed-veil) | Entropy above 0.0274 and a fixed sink inside the [same trap](projection-closures.md) | A saddle with two return loops and a separate sink |
+
+### When attraction was already known
+
+* [Four twist maps](return-blocks.md) retain their exact counts of four, five, fourteen and twelve components. Each now has infinitely many periodic points per component and a positive entropy bound.
+* In [Case 653](projection-closures.md) the folded cubic trap contains every least period from 5083. Its entropy exceeds 0.00261.
+* [All three-, four- and five-ring components](annular-interiors.md) contain open disks. A periodic source and a saddle can even have the same least period and the same winding displacement.
+* [Adamax](optimizer-closures.md#entropy-on-the-reset-sheets) has entropy above 0.3485 and 0.05089 on the two global sets. [Two different attracting 68-cycles](optimizer-closures.md#the-two-adamax-sinks) account for 432 of 436 exceptional starts in Case 4099.
+
+### Negative and conditional results
+
+The remaining **23 groups** have an open local attraction question. Several admit definitive results about a different, precisely specified object.
+
+| Question | Answer |
+| --- | --- |
+| Does uniform expansion of a subsystem certify an attractor? | [Twelve expanding subsystems](product-closures.md#expanding-returns) cannot attract. In eleven, arbitrarily close singular escapes also exclude membership in **any** regular attracting set. |
+| Can the whole pictured sheet be connected and regular? | For [six finite-site maps](projection-closures.md#finite-site-obstructions) there is no nonempty connected compact invariant set in the regular domain. Every archived start avoids ties and exact returns forever. |
+| Is the exact step controller attracted to an invariant compact core? | [RK23 and RK45](step-closures.md#why-deterministic-equality-fails) have a strict absorbing block. Allowing both threshold decisions gives an invariant core. Under the deterministic rule **no** compact set invariant with equality attracts all compact subsets of the punctured domain. Local attraction is a different question. |
+| Can both positive Sinkhorn matrices sustain two expanding directions? | [Both](step-closures.md#binary-shifts-in-both-positive-matrices) contain hyperbolic binary shifts with a two-dimensional unstable bundle. These subsystems do not attract. In the separate sparse matrix the [278-step phase slip](step-closures.md#the-278-step-phase-slip) has a certified least period. |
+| Does boundedness settle the switching problems? | [Sign Yogi](optimizer-closures.md#switching-obstruction) excludes connected attractors at four settings. All five starts avoid ties and repetitions. In the [optical relays](flow-closures.md#coupled-optical-relays) both recorded histories avoid the singular point forever. An attracting six-switch cycle is certified separately. |
+| Do two positive growth rates settle hyperchaos? | [Interval bounds](optimizer-closures.md#finite-expansion-after-warmup) certify the signs over 4,096 steps after 10,000 warm-up steps. This leaves the infinite-time rates open. |
+
+## Reproduction
+
+Use Python 3.12 and a C++20 compiler supporting IEEE binary64 with gradual underflow and round-to-nearest. The two grid programs are compiled automatically in temporary directories. Do not enable fast math. The following versions reproduce the interval and sample checks.
+
+```sh
+python -m pip install python-flint==0.9.0 mpmath==1.3.0 sympy==1.14.0 numpy==2.3.5 scipy==1.17.0
+python tools/attraction_audit.py
+python research/closures/check.py
+```
+
+The [runner](../research/closures/check.py) runs each verifier in a fresh process, stops at the first failure and keeps the large grids out of the repository. To inspect just the eight annular orbit certificates and the optimizer proofs, run
+
+```sh
+python research/closures/check.py --suite rings --suite optimizer
+```
+
+Other suites are `returns`, `projection`, `product`, `controllers`, `sinkhorn` and `flows`. Use both `product` and `projection` for the combined claims in Cases 1483 and 516308. The linked reports state earlier trapping proofs used as inputs. The scripts check explicit inequalities and data. Their mathematical consequences use the arguments in each report. The [Lean development](atlas-models.md) concerns the three separately constructed families.

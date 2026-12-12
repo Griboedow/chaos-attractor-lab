@@ -2,14 +2,14 @@
 
 Can two chaotic attractors agree on every periodic point count, have the same dimension and entropy, and still differ by infinitely many holes? [Moving a single cube](docs/atlas-lace.md#one-cube-is-enough) gives such a pair.
 
-[Explore the shapes in 3D](https://griboedow.github.io/research/chaos-attractor-lab/#explore) · [Check a proof](docs/atlas-formal.md) · [Look up an earlier portrait](docs/attraction-audit.md#case-index)
+[Explore the shapes in 3D](https://griboedow.github.io/research/chaos-attractor-lab/#explore) · [Check the maps in Lean](docs/atlas-models.md) · [Look up an earlier portrait](docs/attraction-audit.md#case-index)
 
 I hunt for unexpected shapes in dynamical systems. I run these experiments from my phone with Codex, using the most capable models available at the time of each commit. I do it for fun. The code and notes are [MIT-licensed](LICENSE).
 
 ## Contents
 
 - **Attractors with proofs** · [Three families and 72 selected examples](docs/atlas.md) · [Equal dimensions](#twenty-four-solenoids-of-the-same-dimension) · [Rough tori and fractal sections](#rough-tori-and-fractal-sections)
-- **Earlier results revisited** · [Which pictures really attract?](docs/attraction-audit.md) · [Three planar traps](docs/attraction-audit.md#three-planar-traps) · [Recruitment and angular flows](docs/attraction-extensions.md) · [Motor motion away from rest](docs/attraction-audit.md#motor-motion-away-from-rest)
+- **Earlier results revisited** · [Basin classifications, chaos and exclusions](docs/closures.md) · [Which pictures really attract?](docs/attraction-audit.md) · [Three planar traps](docs/attraction-audit.md#three-planar-traps) · [Recruitment and angular flows](docs/attraction-extensions.md) · [Motor motion away from rest](docs/attraction-audit.md#motor-motion-away-from-rest)
 - **Optical memory** · [The Memory Scroll and two related shapes](docs/ikeda-intensity-memory.md) · [Symbolic dynamics at all three settings](docs/attraction-extensions.md#ikeda-memory)
 - **2026-11-23** · [An attracting torus knot](#an-attracting-torus-knot-in-a-forced-cubic) · [Chaos where three basins meet](#a-loop-between-three-attracting-cycles) · [22.5 billion cycles in one matrix](#how-many-cycles-can-one-matrix-attract) · [Mirror spirals](#two-rotating-cycles-in-a-balanced-matrix) · [Motor rows trading places](#three-routes-through-eight-motor-orientations)
 - **Shape searches** · [Rings, basins and optical fans](docs/chaotic-forms-20261122.md) · [Knots, links and spatial maps](docs/shape-search-20261121.md) · [Further portraits](#further-portraits)
@@ -24,7 +24,7 @@ Each portrait gives its system, equation and parameters. A **Case** number ident
 
 ## Attractors with proofs
 
-[Three searches](docs/atlas.md) produced 2,143 distinct parameter sets. At least **471 geometries** remain distinct even under changes of coordinates with bounded distortion in both directions. All 72 selected examples are pairwise nonconjugate. [How to tell the shapes apart](docs/atlas.md#how-many-shapes-are-different) · [Recheck the results](docs/reproduction.md#verify-the-attractor-atlas)
+[Three searches](docs/atlas.md) produced 2,143 distinct parameter sets. At least **471 geometries** remain distinct even under changes of coordinates with bounded distortion in both directions. All 72 selected examples are pairwise nonconjugate. For **every** parameter set, [Lean verifies](docs/atlas-models.md) compact attraction, topological mixing, dense periodic points and positive entropy. [How to tell the shapes apart](docs/atlas.md#how-many-shapes-are-different) · [Recheck the results](docs/reproduction.md#verify-the-attractor-atlas)
 
 ### Twenty-four solenoids of the same dimension
 
@@ -131,7 +131,7 @@ Both panels show the full three-dimensional state.
 
 ### RAAR projection algorithm
 
-Relaxed reflections between two circles produce a folded set in space. In Case 1051 a trapping region contains a certified fold and periodic orbits of every least period 49, 56, 63, … . At period 700 alone there are at least 75,683,050 distinct orbits. [Counting proof and stronger entropy bound](results/low_hanging_20261122/algorithms/README.md) How much of this set the pictured orbit visits is open. Case 1483 is a numerical comparison.
+Relaxed reflections between two circles produce a folded set in space. In Case 1051 a trapping region contains a certified fold and periodic orbits of every least period 49, 56, 63, … . At period 700 alone there are at least 75,683,050 distinct orbits. [Counting proof and stronger entropy bound](results/low_hanging_20261122/algorithms/README.md) How much of this set the pictured orbit visits is open. In Case 1483 the [second-circle trap](docs/projection-closures.md) contains [every least period from 816](docs/product-closures.md#circle-pair) and has entropy above 0.0158.
 
 ![Spatial-circle RAAR, cases 1051 and 1483](docs/assets/portraits/raar.webp)
 
@@ -398,7 +398,7 @@ Native three-state iterates; rigid camera and equal spatial units within each pa
 
 ### Canonical posterior maps: ribbon and spatial folds
 
-Tetrahedral and cubic site configurations produce a ribbon and a folded sheet. In cubic Case 653, all 33 starts gave two positive finite-time growth rates. A separate proof for this map places two merging histories and a return to the same saddle inside a trapping box. Whether the orbit fills that attracting set is open.
+The [tetrahedral and cubic traps](docs/projection-closures.md) both have positive entropy. Tetrahedral Case 163 has every least period, yet no orbit is dense in the whole trapped set. Cubic Case 653 has every least period from 5083 on. The two positive rates measured in the cubic portrait remain numerical.
 
 ![Canonical posterior maps, Cases 163 and 653](docs/assets/portraits/canonical-sphere.webp)
 
@@ -473,7 +473,7 @@ Native three-state iterates; fixed data, rigid camera and equal spatial units wi
 
 ### Product alphabets: folded wings and layered arches
 
-Two levels per coordinate give four folded wings (Case 988). Four levels give layered arches (Case 489). Both showed expansion over 100 million steps. Case 988 has a certified positive-entropy core containing a period-92 orbit with an orientation-reversing return. The core is unstable, and attraction of the larger four-wing shape remains open.
+Two levels per coordinate give four folded wings (Case 988). Four levels give layered arches (Case 489). Both showed expansion over 100 million steps. Case 988 has a certified positive-entropy core containing a period-92 orbit with an orientation-reversing return. An [expanding subsystem](docs/product-closures.md#singular-escapes) lies outside every regular attracting set. Attraction of the four-wing shape remains open. In [Case 489](docs/product-closures.md#the-arches), 13 archived starts enter a connected trap of positive entropy and 20 enter a disjoint sink trap.
 
 ![Product-alphabet posterior maps, Cases 988 and 489](docs/assets/portraits/product-alphabet.webp)
 
@@ -667,7 +667,7 @@ Three-history state.
 
 ### Adaptive integration of a decaying oscillator
 
-The oscillator decays to rest. Near its error tolerance, the RK45 solver keeps changing its step size, tracing this irregular shape in position, velocity and proposed step. Five-million-step runs, higher precision and the original library reproduce the behavior.
+The oscillator decays to rest. Near its error tolerance, the RK45 solver keeps changing its step size, tracing this irregular shape in position, velocity and proposed step. [Full-state bounds](docs/step-closures.md) now cover the proposed step as well. A strict compact block absorbs every nonzero oscillator state with a positive proposal. At the [exact acceptance threshold](docs/step-closures.md#why-deterministic-equality-fails), neither deterministic controller can have a compact invariant set attracting all compact subsets of the punctured domain.
 
 ![RK45 controller states, cases 335 and 448](docs/assets/portraits/rk45.webp)
 
@@ -710,7 +710,7 @@ Position / atol, velocity / atol, proposed step.
 
 ### Optimizer memory on a scalar quadratic
 
-The tanh variant of Yogi produces two positive finite-time growth rates on a scalar quadratic objective. Five-million-step runs, higher precision and TensorFlow reproduce the effect in the optimizer’s internal state.
+For smooth Yogi Case 2850, the [two components exchange](docs/optimizer-closures.md#the-folded-ribbons) and entropy exceeds 0.38 per update. Turning on [bias correction](docs/optimizer-closures.md#switching-the-bias-correction) makes the same cold starts converge to a fixed point. Case 39 has two positive finite-time growth rates.
 
 ![Published smooth Yogi variant, cases 2850 and 39](docs/assets/portraits/yogi-tanh.webp)
 
@@ -753,7 +753,7 @@ Normalized optimizer state (x, m, v).
 
 ### Matrix scaling with unequal rates
 
-Unequal row and column update rates produce curved bands when scaling a 3 × 2 matrix. Cases 150 and 987 gave two positive finite-time rates after 106 million steps. Independent high-precision runs confirmed the leading rate. Some starts in Case 150 escape.
+Unequal row and column update rates produce curved bands when scaling a 3 × 2 matrix. Cases 150 and 987 gave two positive finite-time rates after 106 million steps. Independent high-precision runs confirmed the leading rate. Some starts in Case 150 escape. Both maps contain [hyperbolic binary shifts](docs/step-closures.md#binary-shifts-in-both-positive-matrices) with two unstable directions. These particular subsystems cannot attract a neighborhood.
 
 ![Unequal-rate matrix scaling, Cases 150 and 987](docs/assets/portraits/sinkhorn-balanced.webp)
 
@@ -2479,7 +2479,7 @@ Normalized optimizer states; archived preview cameras. Panels have separate scal
 
 #### Adamax memory
 
-Four-million-step, high-precision and PyTorch controls support the selected regimes. Case 4099 coexists with two reflected periodic orbits.
+Four-million-step, high-precision and PyTorch controls support the selected regimes. Case 4099 has [two attracting 68-cycles](docs/optimizer-closures.md#the-two-adamax-sinks) accounting for 432 of the 436 outliers.
 
 ![Adamax memory](docs/assets/portraits/adamax.png)
 
@@ -2546,7 +2546,7 @@ Normalized state (x, m, s); equal displayed coordinate units.
 
 #### Finite-sample FastICA
 
-Cases 204 and 351 retained positive leading growth over five million steps and at 70- and 100-digit precision. Other starts in Case 351 reached regular motion.
+In Cases 204 and 351 both archived starts enter [traps with positive entropy](docs/return-blocks.md) by step 19. Of 64 further starts in Case 351, ten enter the paired chart traps, seventeen converge to fixed points and thirty-seven converge to an antipodal cycle.
 
 ![Finite-sample FastICA](docs/assets/portraits/fastica.png)
 
@@ -2755,7 +2755,7 @@ Physical coordinates (h, Y, Z); final 2,000 saved time units.
 
 #### Synchronematic oscillators
 
-The plot follows three collective observables in a four-particle system with seven reduced angular coordinates.
+The plot follows three collective observables in a four-particle system with seven reduced angular coordinates. A [proper connected attracting set](docs/flow-closures.md#four-synchronematic-oscillators) has a basin of full volume that includes the archived start.
 
 ![Synchronematic oscillators](docs/assets/portraits/synchronematic.png)
 
@@ -2795,7 +2795,7 @@ Collective observables (Re Q, Im Q, C), not state coordinates.
 
 #### Light-driven elastomer slider
 
-The three-state slider model switches between two light responses. The linked study varies the switching width and measures transverse growth.
+The three-state slider model switches between two light responses. Both archived starts enter the basin of a [regular attracting set](docs/flow-closures.md#elastomer-slider) with positive entropy.
 
 ![Light-driven elastomer slider](docs/assets/portraits/lce-slider.png)
 
@@ -3143,7 +3143,7 @@ Native spatial states on one circuit of each periodic orbit. [Equations, control
 
 #### Attracting sets with four and five components
 
-Cases 2303801 and 2401313 each have a rigorously trapped local attracting set. Their component counts are four and five, respectively, so the two sets are topologically distinguishable.
+Cases 2303801 and 2401313 each have a rigorously trapped local attracting set. Their component counts are four and five. [Two return paths](docs/return-blocks.md) give entropy above 0.029 and 0.0119, respectively.
 
 ![Attracting sets with four and five components](docs/assets/portraits/shapes-20261121-components.png)
 
@@ -3249,7 +3249,7 @@ Native Cartesian positions at equal axis scales. Each panel combines 40,000 stat
 
 #### Fourteen and twelve connected components
 
-Cases 2000254 and 2302642 admit local attracting sets with exactly fourteen and twelve connected components. Each component contains at least two distinct points, as verified by an isolated orbit of twice the return period. The images show sampled trajectories at these parameters.
+Cases 2000254 and 2302642 admit local attracting sets with exactly fourteen and twelve connected components. Each component contains infinitely many periodic points. [Verified returns](docs/return-blocks.md) give entropy above 0.00284 and 0.00598, respectively. The images show sampled trajectories at these parameters.
 
 ![Fourteen and twelve connected components](docs/assets/portraits/shapes-20261121-extension-components.png)
 
@@ -3302,7 +3302,7 @@ Native three-axis twist coordinates, shown at equal axis scales with a principal
 
 #### Two and four nested rings from one orbit
 
-The seed for the Case 13745 portrait enters the interior of the attractor on step two. From then on, it switches rings at every step and never repeats a point. Two inverse branches in the outer component encode every binary sequence. In Case 5529 one orbit visits four bands in the order first, third, second, fourth. [Entry and nonrepetition](results/attractor_followup_2/annuli/README.md) · [Entropy proof](results/low_hanging_20261122/annuli/README.md)
+The seed for the Case 13745 portrait enters the interior of the attractor on step two. From then on, it switches rings at every step and never repeats a point. Two inverse branches in the outer component encode every binary sequence. In Case 5529 one orbit visits four bands in the order first, third, second, fourth. [Every band has planar interior](docs/annular-interiors.md). [Entry and nonrepetition](results/attractor_followup_2/annuli/README.md) · [Entropy proof](results/low_hanging_20261122/annuli/README.md)
 
 ![Two and four nested rings from one orbit](docs/assets/portraits/forms-20261122-nested-crowns.png)
 
@@ -3345,7 +3345,7 @@ Tracing where the map folds and iterating those curves draws the crown on the le
 
 #### Three and five nested rings force chaos in the gaps
 
-The two local attractors have exactly three and five connected components. The order in which the map visits the bands forces positive topological entropy on a separate invariant set in the gaps.
+The two local attractors have exactly three and five connected components. [Each contains an open disk](docs/annular-interiors.md). The order in which the map visits the bands forces positive topological entropy on a separate invariant set in the gaps.
 
 ![Three and five nested rings force chaos in the gaps](docs/assets/portraits/forms-20261122-odd-cycles.png)
 
@@ -3463,7 +3463,7 @@ Each dot moves toward its next recorded position. Halfway there, the rigid rotat
 
 ### Shape search reports
 
-[Proofs for three constructed families](docs/atlas.md) · [Earlier case register](docs/attraction-audit.md) · [New trapping and entropy results](docs/attraction-extensions.md) · [Verification commands](docs/reproduction.md#verify-the-attractor-atlas)
+[Archived parameter proofs](docs/closures.md) · [Proofs for three constructed families](docs/atlas.md) · [Earlier case register](docs/attraction-audit.md) · [New trapping and entropy results](docs/attraction-extensions.md) · [Verification commands](docs/reproduction.md#verify-the-attractor-atlas)
 
 | Study | Findings and evidence |
 | --- | --- |
@@ -3497,7 +3497,7 @@ Each dot moves toward its next recorded position. Halfway there, the rigid rotat
 | [Scalar acceleration memory](docs/anderson-memory.md) | Convergent plain iteration and irregular accelerated memory | [Search and controls](research/unexpected_search/README.md) |
 | [Overrelaxed Sinkhorn](docs/sinkhorn-screen.md) | 576-case screen; 11 persistent finite-growth cases and 21 periodic recurrences after long transients; no promoted portrait | [All-flag continuations, precision and exact bounds](results/sinkhorn-screen/README.md) |
 | [Unequal-rate matrix scaling](docs/sinkhorn-unequal-rates.md) | Two three-state numerical candidates after 106 million steps; 4,864-input campaign with escape and recurrence accounting | [Complete inputs, spectra, precision and controls](results/sinkhorn-unequal-rates/README.md) |
-| [Finite-sample FastICA](docs/fastica-dynamics.md) | Four numerical regimes; five-million-step spectra and independent precision controls; one rejected long transient | [Portrait and stopping-rule audit](docs/fastica-dynamics.md), [complete evidence](results/fastica/README.md), [reproduction](research/fastica/README.md) |
+| [Finite-sample FastICA](docs/fastica-dynamics.md) | [Two strict traps with entropy and all 128 basin outcomes](docs/return-blocks.md) | [Portrait and stopping-rule audit](docs/fastica-dynamics.md), [complete evidence](results/fastica/README.md), [reproduction](research/fastica/README.md) |
 | [Structured-data FastICA](docs/fastica-tripling.md) | Exact trapping and entropy interval; ambient local noninjectivity; an extra preimage excluded from the attracting set | [Entropy proof](docs/fastica-tripling.md#attracting-set-and-entropy), [ambient obstruction](docs/fastica-tripling-structure.md), [preimage rejection](docs/fastica-preimage-rejection.md), [reproduction](results/fastica-tripling/README.md) |
 | [RK45](docs/rk45-oscillator.md), [RK23](docs/rk23-oscillator.md) | Irregular adaptive-controller states for a decaying oscillator | [RK45 structure](docs/rk45-controller-structure.md), [RK23 structure](docs/rk23-controller-structure.md), [RK45 prior art](docs/rk45-priority.md), [RK23 prior art](docs/rk23-priority.md) |
 | [Smooth Yogi](docs/yogi-tanh.md) | Two positive finite growth rates in selected regimes | [Structure](docs/yogi-tanh-structure.md), [manuscript](docs/yogi-memory/manuscript.md) |
@@ -3522,7 +3522,7 @@ Each dot moves toward its next recorded position. Halfway there, the rigid rotat
 
 | System | Result and qualifications |
 | --- | --- |
-| [Synchronematic oscillators](docs/synchronematic-research.md) | Numerical collective motion; [bifurcations](docs/synchronematic-bifurcations.md), [source and priority audit](docs/synchronematic-priority-audit.md) |
+| [Synchronematic oscillators](docs/synchronematic-research.md) | [Full-volume basin](docs/flow-closures.md#four-synchronematic-oscillators) · [bifurcations](docs/synchronematic-bifurcations.md), [source and priority audit](docs/synchronematic-priority-audit.md) |
 | [Elastomer slider](docs/lce-slider-research.md) | Relay-model candidate; [switching-width controls](docs/lce-slider-switching.md), [relay limit](docs/lce-slider-relay-limit.md) |
 | [Two-strain epidemic model](docs/two-strain-research.md) | Numerical outbreak irregularity with extremely small prevalence |
 | [Coupled optical operators](docs/coupled-operators-research.md) | Irregular histories and periodic captures; [lifetime extension](docs/optical-lifetime-extension.md), [cycle branch](docs/optical-cycle-continuation.md), [arclength continuation](docs/optical-cycle-arclength.md), [saddle departure](docs/optical-saddle-departure.md) |

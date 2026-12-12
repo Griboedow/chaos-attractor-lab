@@ -10,8 +10,13 @@ is the strongest numerical candidate: its leading tangent growth rate is
 0.14919 per iteration over five million steps; all 64 fresh starts and all 64
 small input perturbations tested below retain positive finite-time growth.
 Independent library execution and 70- and 100-digit arithmetic recover the
-irregular regime. These observations do not certify an asymptotic attractor
-or establish historical priority.
+irregular regime.
+
+For **Cases 204 and 351** a [separate interval proof](return-blocks.md)
+establishes strict trapping and positive entropy at the exact stored inputs.
+It also [classifies all 128 additional starts](return-blocks.md#outcomes-of-the-other-starts).
+The numerical growth rates below concern particular trajectories. Their
+infinite-time values and historical priority remain unsettled.
 
 ![FastICA weight trajectories for Cases 204 and 351](assets/portraits/fastica.png)
 

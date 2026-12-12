@@ -118,7 +118,7 @@ At the same rates (2.0195, 1.90), two near-return segments give compact
 examples of a paired phase change and its geometric marker. The starts
 are included in the JavaScript below. The segments came from numerical
 root searches for Fⁿ(p)−p near close returns of a long trajectory.
-At this stage both segments were numerical candidates. A subsequent [interval proof certifies the 138-step orbit](sinkhorn-certified-138-orbit.md); the 278-step segment is still numerical.
+Both candidates now have interval certificates for their least periods and phase markers. See the [138-step orbit](sinkhorn-certified-138-orbit.md) and [278-step orbit](step-closures.md#the-278-step-phase-slip).
 
 | Segment length | Parity 0, parity 1 change index | Flag index | Lag-four distance at flag | Lead after the four-step look-ahead |
 | ---: | --- | ---: | ---: | ---: |

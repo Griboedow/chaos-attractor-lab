@@ -6,7 +6,9 @@ The [main page](../README.md) pairs each portrait with its equations and paramet
 | --- | --- |
 | [Attractors with proofs](atlas.md) | Compare three families, the exact parameters and their individual certificates. |
 | [Earlier case register](attraction-audit.md) | Check what attracts, where chaos is established and which identifications remain open. |
-| [Attraction and mixing in Lean](atlas-formal.md) | Replay the abstract proof and arithmetic checks. |
+| [Archived parameters](closures.md) | Find the basin classifications, entropy bounds, obstructions and replay commands. |
+| [Dynamics in Lean](atlas-models.md) | Check all 2,143 maps, from the exact formulas to attraction, mixing, dense periodic points and positive entropy. |
+| [General proof](atlas-formal.md) | Inspect the abstract argument and arithmetic certificates separately. |
 | [Four studies from 2026-11-22](chaotic-forms-20261122.md) | A point alternating between rings, a fan in an optical cavity, fifteen Newton basins with one boundary, and a straight orbit on a chaotic surface. |
 | [Spatial search from 2026-11-21](shape-search-20261121.md) | Knotted periodic orbits, linked attractors and maps with several connected components. |
 | [Reproduce a result](reproduction.md) | A first certificate to check, instructions for individual studies and the software used. |

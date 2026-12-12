@@ -4,7 +4,7 @@
 
 A finite plot cannot distinguish a long transient from a true attracting set. For the [three families](atlas.md), the decisive estimate compares two points **over the same base point**. Their trajectories remain in matching fibers forever. Even when the base stretches nearby points apart, the two matched states approach each other.
 
-Lean checks nine general results and an individual arithmetic certificate for each of the 72 named examples. The extended check includes all 2,143 distinct parameter sets. The family papers supply the analytic arguments connecting the two. The formalization does not encode the three trigonometric or piecewise maps in Lean, their dimension or topology calculations, or the renderer.
+The [concrete Lean development](atlas-models.md) applies these results to the actual updates in all 2,143 parameter sets. It proves compact attraction, mixing, dense periodic points, uniqueness of periodic lifts and positive topological entropy. The links below explain the common proof and the independent arithmetic checks. Exact entropy values, geometric distinctions, dimension formulas and the fidelity of a particular rendering need separate arguments.
 
 ## Which set attracts?
 
@@ -54,6 +54,8 @@ Use the product max metric in the model coordinates. In each row, $`D`$ bounds f
 In the last row $`q`$ denotes the rational upper bound in the registry. The fiber multiplier is bounded by $`k^{1/4}/m`$ and the translation by $`(m-1)/m`$ in the max norm. This explains the two strict tests and provides a direct trapping block. The displayed section alone has no such claim of invariance.
 
 ## Reproduction
+
+For the full proof including the trigonometric and piecewise maps, use the [model checker](atlas-models.md#reproduction). The commands here run the smaller abstract and arithmetic layer.
 
 Use Python 3.10 or later, Git, and Lean 4.24.0 with Lake. Prepare [Mathlib at the checked revision](https://github.com/leanprover-community/mathlib4/tree/f897ebcf72cd16f89ab4577d0c826cd14afaafc7) outside the research checkout. From the lab root run
 

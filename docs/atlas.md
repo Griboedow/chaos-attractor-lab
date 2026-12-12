@@ -40,7 +40,7 @@ In all three families the displayed parameters define a **nonempty compact invar
 3. Prove that the base dynamics pass to the entire set. A point on a periodic base orbit has a unique periodic lift of the same least period.
 4. Identify the geometry separately. The three proofs use inverse limits, Fourier coefficients and digit contacts, respectively.
 
-The [Lean development](atlas-formal.md) checks abstract theorems and arithmetic hypotheses. The analytic passage from each formula to those hypotheses and the dimension and topology proofs are mathematical arguments in the family reports. In particular a computer check of a contraction bound alone cannot identify a picture.
+For every one of the 2,143 parameter sets, [Lean checks the specific map](atlas-models.md) from its exact coefficients through the [common attraction argument](atlas-formal.md), mixing, dense periodic points and strictly positive topological entropy. Exact entropy values, dimension and topology use the separate family proofs. The renderer is tested independently.
 
 ## Solenoids
 
@@ -122,4 +122,4 @@ The [portrait input script](../research/atlas/figures.py) requires the [renderin
 
 ## Earlier examples
 
-The [FastICA proof](atlas-fastica.md) uses three branches of an invariant circle to obtain an entropy bound even where the earlier tube fails. The [case audit](attraction-audit.md) separates proofs about the pictured objects from trapping results for larger sets and from numerical evidence. For example, [delayed recruitment](attraction-extensions.md#recruitment) has a rigorous entropy bound at one of the original parameter sets. Identifying the statistical support of a particular orbit is a further question.
+The [earlier studies](closures.md) now include proofs at the original empirical FastICA data and in the four multicomponent twist maps. The [FastICA proof](atlas-fastica.md) uses three branches of an invariant circle to obtain an entropy bound even where the earlier tube fails. The [case audit](attraction-audit.md) separates proofs about the pictured objects from trapping results for larger sets and from numerical evidence. For example, [delayed recruitment](attraction-extensions.md#recruitment) has a rigorous entropy bound at one of the original parameter sets. Identifying the statistical support of a particular orbit is a further question.

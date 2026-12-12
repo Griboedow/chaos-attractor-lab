@@ -15,7 +15,15 @@ python tools/attraction_audit.py
 python tools/verify_planar_icons.py
 ```
 
-[Lean environment and proof](atlas-formal.md#reproduction) · [Earlier cases and scope](attraction-audit.md) · [Proofs at the archived parameters](attraction-extensions.md)
+[Concrete Lean proofs](atlas-models.md#reproduction) · [General theorems](atlas-formal.md#reproduction) · [Earlier cases and scope](attraction-audit.md) · [Proofs at the archived parameters](attraction-extensions.md)
+
+## Archived parameters
+
+Run the [new case verifiers](closures.md#reproduction) in sequence using Python 3.12 with the listed dependencies. These checks are independent of Lean. They include interval estimates, exact arithmetic and regeneration of the grid traps in temporary storage.
+
+```sh
+python research/closures/check.py
+```
 
 ## Check the two-ring attractor
 

@@ -60,8 +60,8 @@ def link(path, n):
     require(file.is_relative_to(ROOT) and file.is_file(), path)
     if anchor:
         text = file.read_text(encoding='utf-8')
-        require(any(line.strip().lower().replace(' ', '-') == '##-' + anchor
-                    for line in text.splitlines()), path)
+        require(any(heading.strip().lower().replace(' ', '-') == anchor
+                    for heading in re.findall(r'^#{2,6} (.+)$', text, re.M)), path)
     dest = '#' + anchor if file == DOC else '../' + path
     return f'[{n}]({dest})'
 
@@ -104,7 +104,11 @@ def render():
             require(all('|' not in s and '\n' not in s for s in cols), key)
             table.append('| ' + ' | '.join(cols) + ' |')
     print(f'{len(rows)} studies, {sum(stats.values())} case groups: {dict(stats)}')
-    out = ['', ' · '.join(f'[{name}](#{name.lower().replace(" ", "-")})'
+    summary = (f"Across {sum(stats.values())} groups, **{stats['proved']}** identify a particular attracting object "
+               f"(including one almost-everywhere result), **{stats['trapped']}** prove attraction to a set "
+               f"whose relationship to the sampled orbit remains incomplete, **{stats['open']}** leave local "
+               f"attraction open, **{stats['excluded']}** exclude it and **{stats['comparison']}** are comparisons.")
+    out = ['', summary, '', ' · '.join(f'[{name}](#{name.lower().replace(" ", "-")})'
                           for name in groups)]
     for name, table in groups.items():
         out += ['', '### ' + name, '', '| Study and panel | Attraction · Dynamics | Result and evidence | Scope |',

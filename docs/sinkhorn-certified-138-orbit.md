@@ -21,7 +21,7 @@ The return derivative has one real multiplier in [5.77×10⁻⁷, 5.79×10⁻⁷
 
 With index 0 at the certified point, the first confidently classified phase changes are at steps 12 and 15, one per parity. The fixed geometric marker fires at step 128 of the previous circuit, with lag-four distance about 0.04281508518. The earlier reversal is 22 steps later; the marker can be evaluated after its four-step look-ahead, leaving 18 steps of advance notice. The script certifies the labels and flag decisions over the orbit with interval bounds, not by classifying rounded displayed coordinates.
 
-Because 138 is 2 mod 4, the residue-based label changes sign after every circuit; this alone does not demonstrate a mechanism. What is certified is the observed proximity in time of the two confident changes and the independent geometric flag at the stated lead. The 278-step example remains a numerical candidate.
+Because 138 is 2 mod 4, the residue-based label changes sign after every circuit; this alone does not demonstrate a mechanism. What is certified is the observed proximity in time of the two confident changes and the independent geometric flag at the stated lead. The [278-step example](step-closures.md#the-278-step-phase-slip) has a separate certificate at these same rates.
 
 ## Reproduce
 
