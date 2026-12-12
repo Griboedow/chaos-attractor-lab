@@ -30,7 +30,7 @@ Let $`V=\mathbb F_p^k`$, let $`U`$ consist of upper triangular matrices of size 
 \end{aligned}
 ```
 
-The product is the semidirect product by shears. Substitution verifies the action, including the minus sign for odd primes. Each action is transitive, by taking $`v=0`$, of degree $`D=p^{s-1+k}`$. At $`(C,u)`$ the stabilizer is $`H_C=\{(v,Cv,0):v\in V\}`$. Use $`T_t=t e_1 e_1^\top`$ and $`H_t=H_{T_t}`$ for the distinguished stabilizers. This extends the [binary sheet model](frontier-marked.md). The degree is [optimal for transitive monodromy of class two with least prime divisor $`p`$](frontier-loop-cost.md).
+The product is the semidirect product by shears. Substitution verifies the action, including the minus sign for odd primes. Each action is transitive, by taking $`v=0`$, of degree $`D=p^{s-1+k}`$. At $`(C,u)`$ the stabilizer is $`H_C=\{(v,Cv,0):v\in V\}`$. Use $`T_t=t e_1 e_1^\top`$ and $`H_t=H_{T_t}`$ for the distinguished stabilizers. This extends the [binary sheet model](frontier-marked.md). The degree is [optimal](frontier-loop-cost.md) for transitive monodromy of class two with least prime divisor $`p`$.
 
 If the $`v`$ components in a test span a proper subspace, choose a nonzero row $`\lambda`$ killing them. Let $`i`$ be the first nonzero position. For types $`t,t'`$ the common change of labels is
 
