@@ -25,6 +25,12 @@ Each portrait gives its system, equation and parameters. A **Case** number ident
 
 ## Shapes and observations
 
+**Can noise reveal an entire velocity field?** Under [strict rotation and compact support](docs/frontier-noise-loops.md), the exact law of a single angular recording on any positive time interval with isotropic Brownian forcing determines the smooth three-dimensional drift up to scale, vertical translation and reflection in height. [One realized path](docs/frontier-noise.md) can still leave uncertainty even after infinite time.
+
+**One push can reveal the shape.** Fourteen possible states on two different hyperbolic attractors can produce the same scalar record forever. [Try one small push](https://griboedow.github.io/research/chaos-attractor-lab/docs/frontier-kick.html#experiment) to recover the state and the unknown displacement. A different [control field](docs/frontier-pulses.md) can require any prescribed number of interventions, even with unlimited observation between them.
+
+**How many shapes fit one signal?** [Arbitrarily many mixing hyperbolic attractors](docs/frontier-thin.md) in ordinary space can share a prescribed dimension between two and three, a prescribed positive entropy and all marked return data. Fix the observed hyperbolic system and its lift periods and [only finitely many connected finite covers](docs/frontier-finite.md) are possible. The [five studies](docs/frontier-hidden.md) include weak physical noise, a pair of cubic equations and three-component link complements.
+
 **Seven readings and two different worlds.** Two [thin hyperbolic attractors in three-space](docs/frontier-plykin.md) have exactly the same angle signals, periods and local returns. Their common Hausdorff dimension can be **any number between two and three**. One topological count gives **85 versus 517**. [Try two loops](https://griboedow.github.io/research/chaos-attractor-lab/docs/frontier-three.html#experiment) · [See the three results and prior work](docs/frontier-priority.md).
 
 **How much can remain hidden?** [Five-dimensional geodesic attractors](docs/frontier-five.md) hide arbitrarily many bits on a fixed observed space. [Twelve position readings](docs/frontier-twelve.md) recover its five coordinates, even with an unknown speed in a compact positive range, for sufficiently short windows. [Move a sample](https://griboedow.github.io/research/chaos-attractor-lab/docs/frontier-twelve.html#experiment) · [Arbitrarily many attracting domains in three-space](docs/frontier-many.md) · [Hyperbolic link complements with matching spectra](docs/frontier-links.md).
@@ -3656,7 +3662,7 @@ Each dot moves toward its next recorded position. Halfway there, the rigid rotat
 
 ## Research index
 
-[Signals, sensors and hidden topology](docs/frontier-priority.md) · [Shape lab and proof guide](docs/frontier.md) · [Exact counts for one twist](docs/frontier-islands.md) · [Proofs and obstructions for earlier cases](docs/frontier.md#earlier-cases)
+[Interventions and hidden topology](docs/frontier-hidden.md) · [Signals and sensors](docs/frontier-priority.md) · [Shape lab and proof guide](docs/frontier.md) · [Exact counts for one twist](docs/frontier-islands.md) · [Proofs and obstructions for earlier cases](docs/frontier.md#earlier-cases)
 
 [Shape searches](#shape-search-reports) · [Constructed flows and maps](#constructed-flows-and-maps) · [Algorithms](#numerical-algorithms-1) · [Molecular motors](#molecular-motors) · [Physical and biological models](#other-physical-and-biological-models) · [Negative and incomplete results](#negative-incomplete-and-excluded-searches)
 

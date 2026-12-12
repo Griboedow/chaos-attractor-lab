@@ -5,6 +5,7 @@ The [main page](../README.md) pairs each portrait with its equations and paramet
 | Start with | What you will find |
 | --- | --- |
 | [Signals and hidden topology](frontier-priority.md) | Five-dimensional flows, scalar sensors and nonhomeomorphic attractors in three-space. |
+| [Hidden topology](frontier-hidden.md) | Compare passive records with a physical push, state noise, periodic data and reflected waves. |
 | [Shape lab](frontier.md) | Explore hyperchaotic sections, knotted flows and measurements that hide topology or volume. |
 | [How many components?](frontier-islands.md) | Compare a one-parameter cascade, [two arbitrary counts](frontier-twins.md) and [any finite list](frontier-polynomial.md). |
 | [Attractors with proofs](atlas.md) | Compare three families, the exact parameters and their individual certificates. |

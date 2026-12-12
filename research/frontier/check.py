@@ -13,6 +13,8 @@ import time
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 SUITES = {
+    'interventions': ['kick', 'pulses', 'hidden_types', 'thin', 'noise', 'cubic',
+                      'four_links', 'scattering', 'few_links'],
     'observations': ['five', 'transplant', 'loop_cost', 'twelve', 'plykin', 'solid', 'paired', 'many'],
     'quick': ['basins', 'twins', 'polynomial', 'polynomial_small', 'holonomy', 'marked', 'cover_degrees', 'rotor', 'volume', 'product_cables', 'flow_knots check',
               'flow_framing', 'product_pair', 'cascade 5 64 192'],

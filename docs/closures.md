@@ -63,7 +63,7 @@ The remaining **19 groups** have an open local attraction question. Several admi
 
 ## Reproduction
 
-The commands here replay the first set of proofs. For the later results, also run the [eight shape lab suites](reproduction.md#verify-the-shape-lab).
+The commands here replay the first set of proofs. For the later results, also run the [nine shape lab suites](reproduction.md#verify-the-shape-lab).
 
 Use Python 3.12 and a C++20 compiler supporting IEEE binary64 with gradual underflow and round-to-nearest. The two grid programs are compiled automatically in temporary directories. Do not enable fast math. The following versions reproduce the interval and sample checks.
 
