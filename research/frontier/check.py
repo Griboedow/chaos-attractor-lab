@@ -13,6 +13,8 @@ import time
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 SUITES = {
+    'observability': ['normalization', 'one_path', 'grid_law', 'sampling',
+                      'information', 'symmetry', 'actuator'],
     'interventions': ['kick', 'pulses', 'hidden_types', 'thin', 'noise', 'cubic',
                       'four_links', 'scattering', 'few_links'],
     'observations': ['five', 'transplant', 'loop_cost', 'twelve', 'plykin', 'solid', 'paired', 'many'],

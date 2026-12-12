@@ -1,6 +1,6 @@
 # When one push tells you more than an infinite recording
 
-[Shape lab](frontier.md) · [Earlier observations](frontier-priority.md) · [Run the checks](reproduction.md#verify-the-shape-lab)
+[Shape lab](frontier.md) · [Field recovery and variable numbers of hidden states](frontier-observability.md) · [Earlier observations](frontier-priority.md) · [Run the checks](reproduction.md#verify-the-shape-lab)
 
 A particle moves in three dimensions. Seven consecutive angle readings determine its position in a common model, yet leave **fourteen** physical states possible. Seven lie on one hyperbolic attractor, seven on another of different topology. The whole past and future cannot settle the choice. A single horizontal displacement can, even if its size and sign are unknown.
 

@@ -25,6 +25,10 @@ Each portrait gives its system, equation and parameters. A **Case** number ident
 
 ## Shapes and observations
 
+**One recording or infinitely many experiments?** In a harmonic trap [one long angular trajectory](docs/frontier-one-path.md) almost surely identifies the entire compact perturbation up to scale and two reflections when horizontal curl is nonzero somewhere. In free space the [exact joint law at any frame rate](docs/frontier-grid-law.md) determines the continuous law. [Move a frame](https://griboedow.github.io/research/chaos-attractor-lab/docs/frontier-alias.html#experiment) to see why finite data can still hide an extra turn.
+
+**How many topologies can hide behind two states?** [Infinitely many](docs/frontier-normalization.md), even with a unique state for almost every recording and the same marked sets of periods. Local injectivity makes the classification finite in the stated hyperbolic class. [Five questions about observability](docs/frontier-observability.md) · [Count the bits](https://griboedow.github.io/research/chaos-attractor-lab/docs/frontier-information.html#experiment) · [Try a calibrated push](https://griboedow.github.io/research/chaos-attractor-lab/docs/frontier-actuator.html#experiment).
+
 **Can noise reveal an entire velocity field?** Under [strict rotation and compact support](docs/frontier-noise-loops.md), the exact law of a single angular recording on any positive time interval with isotropic Brownian forcing determines the smooth three-dimensional drift up to scale, vertical translation and reflection in height. [One realized path](docs/frontier-noise.md) can still leave uncertainty even after infinite time.
 
 **One push can reveal the shape.** Fourteen possible states on two different hyperbolic attractors can produce the same scalar record forever. [Try one small push](https://griboedow.github.io/research/chaos-attractor-lab/docs/frontier-kick.html#experiment) to recover the state and the unknown displacement. A different [control field](docs/frontier-pulses.md) can require any prescribed number of interventions, even with unlimited observation between them.
@@ -3662,7 +3666,7 @@ Each dot moves toward its next recorded position. Halfway there, the rigid rotat
 
 ## Research index
 
-[Interventions and hidden topology](docs/frontier-hidden.md) · [Signals and sensors](docs/frontier-priority.md) · [Shape lab and proof guide](docs/frontier.md) · [Exact counts for one twist](docs/frontier-islands.md) · [Proofs and obstructions for earlier cases](docs/frontier.md#earlier-cases)
+[Observability, sampling and information](docs/frontier-observability.md) · [Interventions and hidden topology](docs/frontier-hidden.md) · [Signals and sensors](docs/frontier-priority.md) · [Shape lab and proof guide](docs/frontier.md) · [Exact counts for one twist](docs/frontier-islands.md) · [Proofs and obstructions for earlier cases](docs/frontier.md#earlier-cases)
 
 [Shape searches](#shape-search-reports) · [Constructed flows and maps](#constructed-flows-and-maps) · [Algorithms](#numerical-algorithms-1) · [Molecular motors](#molecular-motors) · [Physical and biological models](#other-physical-and-biological-models) · [Negative and incomplete results](#negative-incomplete-and-excluded-searches)
 

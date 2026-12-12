@@ -2,6 +2,8 @@
 
 One signal can hide a whole branching pattern. One rounded number can hide 158 different parameter windows. Explore each example, then follow its proof to see exactly what attracts.
 
+**Can you reconstruct an entire field from one angle?** [Five questions about observability](frontier-observability.md) connect confinement, timing, topology, information and control. [Move one frame](https://griboedow.github.io/research/chaos-attractor-lab/docs/frontier-alias.html#experiment) and see two rotations separate.
+
 **What changes if you can move the state?** [One horizontal push](https://griboedow.github.io/research/chaos-attractor-lab/docs/frontier-kick.html#experiment) can distinguish fourteen possibilities. With a different actuator even a year of perfect data between pulses can leave all answers open. The [five studies](frontier-hidden.md) connect interventions, physical noise, fractal dimension, three-component links and cubic flows.
 
 **How much does one signal determine?** [Three results and their precedents](frontier-priority.md) connect [five-dimensional flows](frontier-five.md), [a position sensor](frontier-twelve.md) and [ordinary three-space](frontier-three.md). In the [seven-sheet experiment](https://griboedow.github.io/research/chaos-attractor-lab/docs/frontier-three.html#experiment), the same angle readings hide nonhomeomorphic hyperbolic attractors of any common Hausdorff dimension strictly between two and three.
