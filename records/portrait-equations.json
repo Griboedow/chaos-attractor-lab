@@ -574,6 +574,66 @@
       "sources": [
         "research/atlas/lace.py"
       ]
+    },
+    "frontier-shells": {
+      "system": "A sphere and a surface of genus 53",
+      "tex": "F(p,t)=(G(p),t/3),\\qquad G\\text{ has }81\\text{ inverse branches per face interior}.",
+      "text": "The material chart has 3,456 triangles. The piecewise linear rule folds each into 81 parts, redirects corners and contracts the signed transverse coordinate. The proof gives the chart and all vertex identifications.",
+      "parameters": "**Left · Case 1**, one aperture and genus zero. **Right · Case 54**, all apertures open and genus 53. Both stills sample the entire period-279,936 covering orbit. Each rotation uses 6,000 points.",
+      "source": "docs/frontier-projection-shells.md",
+      "sources": [
+        "research/frontier/projection_shells.py"
+      ]
+    },
+    "frontier-linked": {
+      "system": "Linked sections of coexisting attractors",
+      "tex": "F(H_i(\\theta,z))=H_i\\left(d\\theta,\\tfrac{13}{20}e^{\\mathrm i m_i\\theta}+\\tfrac1{2d}e^{\\mathrm i t_i\\theta}z\\right).",
+      "text": "This is the section return in tube coordinates. The flow construction specifies all eight derivatives and the spatial embedding of each tube. Each basin contributes equally to the rotation.",
+      "parameters": "**Left · Case 1**, twin trefoils with degrees 2 and 3. **Right · Case 7**, fourfold collar with degrees 2, 3, 5 and 7. Both use a clock period of one.",
+      "source": "docs/frontier-flow-knots.md",
+      "sources": [
+        "research/frontier/flow_knots.py"
+      ]
+    },
+    "frontier-cables": {
+      "system": "One cable and twenty-seven components",
+      "tex": "F_a(u,v,z)=\\left(2u,au+3v,\\tfrac78 e^{2\\pi i v}+\\tfrac1{10}e^{2\\pi i(u-v)}z\\right).",
+      "text": "The angles are taken modulo one. Each panel samples 400,000 points in the section at v = 0, with common spatial units within the panel.",
+      "parameters": "**Left · Case 5**, winding 5 and one component in the section. **Right · Case 27**, winding 27 and 27 components in the section.",
+      "source": "docs/frontier-product-cables.md",
+      "sources": [
+        "research/frontier/product_cables.py"
+      ]
+    },
+    "frontier-rotor": {
+      "system": "A tunnel at finite resolution",
+      "tex": "F(x,y,z)=\\left(z/4,\\mathrm{Re}\\,W,\\mathrm{Im}\\,W\\right),\\qquad W=e^{iBz}(3+x+i y)/4.",
+      "text": "The determinant is 1/64. Each panel shows a binary64 trajectory of 400,000 points after 2,000 discarded steps. Coverage of the full attracting set by that orbit is unknown.",
+      "parameters": "**Left · Case 32**, twist B = 32. **Right · Case 256**, B = 256. Phase zero and start (0.1, 0.2, 0.3) in both cases.",
+      "source": "docs/frontier-rotor.md",
+      "sources": [
+        "research/frontier/rotor.py"
+      ]
+    },
+    "frontier-volume": {
+      "system": "Positive volume and zero volume",
+      "tex": "F_q(t,w)=\\big(Tt,h(Tt)(\\phi_i(w_1/h(t)),\\phi_j(w_2/h(t)))\\big).",
+      "text": "The phase quadruples modulo one and h is the sine of the phase times π. The phase digit chooses a pair of prefix maps. At the pinch the new fiber is zero. The proof specifies the three-dimensional tube chart.",
+      "parameters": "**Left · Case 1**, q = 0. **Right · Case 2**, q = 1. Both use N = 2, seed 20261212, 320,000 points and 48 bits per address.",
+      "source": "docs/frontier-volume.md",
+      "sources": [
+        "research/frontier/volume.py"
+      ]
+    },
+    "frontier-combs": {
+      "system": "One signal and two branching patterns",
+      "tex": "F_b(x,y)=P_b(x+y)+\\tfrac14\\min\\{|y|,\\mathrm{dist}(x,E)\\}(1,-1).",
+      "text": "The set E contains the positive inverse powers of two starting at one half. The path P follows the teeth in the order specified by the binary code. Both panels sample the invariant measure at 300,000 deterministic phases.",
+      "parameters": "**Left · Case 1**, all junctions trivalent. **Right · Case 2**, all junctions four-way. Each total length is 2.",
+      "source": "docs/frontier-combs.md",
+      "sources": [
+        "research/frontier/portraits.py"
+      ]
     }
   }
 }

@@ -69,10 +69,11 @@
             "3254"
           ],
           "attraction": "trapped",
-          "chaos": "open",
-          "result": "Strict radial absorption and constant volume contraction give a compact global attractor of zero volume.",
-          "gap": "Case 1709 also shows regular motion. Neither expanding sample is isolated.",
+          "chaos": "entropy",
+          "result": "Entropy exceeds 0.00535 and 0.04199 respectively. In Case 1709 a local trap coexists with a three-cycle. Nine of 32 basin assignments change under real iteration.",
+          "gap": "The coded orbits need not describe the statistics of the pictured trajectories.",
           "evidence": [
+            "docs/frontier-twist.md",
             "docs/twist-geometry.md"
           ]
         }
@@ -142,14 +143,17 @@
           "panels": [
             "29"
           ],
-          "attraction": "open",
-          "chaos": "separate",
-          "result": "Uniform expansion in three directions on coded orbits gives entropy above 0.00946.",
-          "gap": "Arbitrarily close singular escapes exclude those orbits from every regular attracting set. The plotted cloud may be elsewhere.",
+          "attraction": "trapped",
+          "chaos": "entropy",
+          "result": "All 33 starts approach a set with exactly two components and entropy above 0.0058188. Its shortest period is 50.",
+          "gap": "The six-step expanding orbit is outside the trap. Density of the pictured trajectory inside it is open.",
           "evidence": [
+            "docs/frontier-projection-return.md",
+            "docs/frontier-product-constellation.md",
             "docs/product-closures.md#expanding-returns",
             "docs/product-closures.md#singular-escapes",
-            "docs/soft-constellations.md"
+            "docs/soft-constellations.md",
+            "docs/frontier-projection-gate.md"
           ]
         },
         {
@@ -177,10 +181,11 @@
             "251"
           ],
           "attraction": "open",
-          "chaos": "open",
-          "result": "Almost every start avoids the singularity forever. A least compact set attracts bounded families of regular orbits in distance.",
-          "gap": "Invariance with equality and avoidance of singular inputs in the limiting set remain open.",
+          "chaos": "separate",
+          "result": "Two distinct attracting two-cycles exist in Case 155. In Case 251 at least three orbits of each least period from 27 exist. Both maps have expanding sets excluded from every regular attracting basin.",
+          "gap": "The irregular starts have no proved assignment to a local attractor.",
           "evidence": [
+            "docs/frontier-projection-spheres.md",
             "docs/projection-closures.md#what-remains-true-in-the-presence-of-singularities",
             "docs/soft-sphere/manuscript.md"
           ]
@@ -235,7 +240,8 @@
             "docs/product-closures.md#expanding-returns",
             "docs/product-closures.md#singular-escapes",
             "docs/product-alphabet/manuscript.md",
-            "results/product-attractor-status/README.md"
+            "results/product-attractor-status/README.md",
+            "docs/frontier-projection-gate.md"
           ]
         },
         {
@@ -268,7 +274,8 @@
           "evidence": [
             "docs/product-closures.md#expanding-returns",
             "docs/product-closures.md#singular-escapes",
-            "docs/product-alphabet/manuscript.md"
+            "docs/product-alphabet/manuscript.md",
+            "docs/frontier-projection-gate.md"
           ]
         },
         {
@@ -282,7 +289,8 @@
           "evidence": [
             "docs/product-closures.md#expanding-returns",
             "docs/product-closures.md#singular-escapes",
-            "results/product-highorder/README.md"
+            "results/product-highorder/README.md",
+            "docs/frontier-projection-gate.md"
           ]
         }
       ]
@@ -357,10 +365,12 @@
             "448"
           ],
           "attraction": "open",
-          "chaos": "open",
-          "result": "Every nonzero state with positive step reaches a strict block. No compact invariant set with equality attracts all compact subsets under the deterministic threshold rule.",
-          "gap": "Equality holds for the closed relation. A smaller local attractor could exist for the plotted motion.",
+          "chaos": "separate",
+          "result": "No global deterministic attractor exists. Cantor sets with entropy above 0.00217214 and 0.00423527 are excluded from every compact attracting basin.",
+          "gap": "No such basin includes an entire archived rounding cell. Local attraction at its exact center remains open.",
           "evidence": [
+            "docs/frontier-steps-graphs.md",
+            "docs/frontier-steps-rounding.md",
             "docs/step-closures.md#why-deterministic-equality-fails",
             "docs/attraction-audit.md#limits-and-obstructions",
             "docs/rk45-controller/manuscript.md"
@@ -379,10 +389,12 @@
             "883"
           ],
           "attraction": "open",
-          "chaos": "open",
-          "result": "Every nonzero state with positive step reaches a strict block. No compact invariant set with equality attracts all compact subsets under the deterministic threshold rule.",
-          "gap": "Equality holds for the closed relation. A smaller local attractor could exist for the plotted motion.",
+          "chaos": "separate",
+          "result": "No global deterministic attractor exists. Cantor sets with entropy above 0.01307675 and 0.01196979 are excluded from every compact attracting basin.",
+          "gap": "No such basin includes an entire archived rounding cell. Local attraction at its exact center remains open.",
           "evidence": [
+            "docs/frontier-steps-graphs.md",
+            "docs/frontier-steps-rounding.md",
             "docs/step-closures.md#why-deterministic-equality-fails",
             "docs/attraction-audit.md#limits-and-obstructions",
             "docs/rk23-controller/manuscript.md"
@@ -414,11 +426,13 @@
           "panels": [
             "39"
           ],
-          "attraction": "open",
-          "chaos": "open",
-          "result": "Two positive singular growth rates over 4096 steps after a 10000-step warmup are certified. The exceptional start converges to the fixed line.",
-          "gap": "Finite expansion leaves asymptotic hyperchaos and local attraction open.",
+          "attraction": "trapped",
+          "chaos": "entropy",
+          "result": "A connected attracting set away from the fixed ray contains a neighborhood of the autonomous start. It contains a three-direction repeller. Entropy exceeds 0.077.",
+          "gap": "The exponents of the portrait orbit are unknown in the infinite-time limit.",
           "evidence": [
+            "docs/frontier-optimizer-peak.md",
+            "docs/frontier-optimizer-crescent.md",
             "docs/optimizer-closures.md#finite-expansion-after-warmup",
             "docs/attraction-audit.md#limits-and-obstructions",
             "docs/yogi-tanh.md"
@@ -437,13 +451,17 @@
           ],
           "attraction": "open",
           "chaos": "separate",
-          "result": "Iterates 2960 and 1520 carry hyperbolic binary shifts with two unstable directions. The unique two-cycle of each map lies outside all compact attractors.",
-          "gap": "The shifts do not attract. A larger local attractor containing the plotted bands remains possible.",
+          "result": "Each map has a hyperbolic set with four phases and two unstable directions. Every periodic orbit in that set occurs as a limit set from the archived rounding cell. A continuous function separates all bounded orbits from escape.",
+          "gap": "These saddle sets cannot attract. The exact starting states have only finite-time expansion bounds.",
           "evidence": [
+            "docs/frontier-steps-escape.md",
+            "docs/frontier-steps-positive.md",
+            "docs/frontier-steps-cells.md",
             "docs/step-closures.md#binary-shifts-in-both-positive-matrices",
             "docs/attraction-audit.md#limits-and-obstructions",
             "docs/sinkhorn-unequal-rates.md"
-          ]
+          ],
+          "attractionLabel": "Global excluded, local open"
         }
       ]
     },
@@ -479,10 +497,11 @@
             "7590"
           ],
           "attraction": "open",
-          "chaos": "open",
-          "result": "No connected attractor or reflected pair of connected wings can attract. The exact starts never repeat or hit a switch tie.",
-          "gap": "Attraction to a compact set requires eventual periodicity of the switch signs. A disconnected set is still possible.",
+          "chaos": "separate",
+          "result": "Both maps have a continuum of disjoint positive-entropy limit sets outside every compact attracting basin. Their starting sets have dimension above 2.17 and 2.09 respectively.",
+          "gap": "The two specific archived starts avoid switch ties and repeats. Membership in these exceptional sets is unknown.",
           "evidence": [
+            "docs/frontier-optimizer-switch.md",
             "docs/optimizer-closures.md#switching-obstruction",
             "docs/optimizer-closures.md#no-exact-state-repeats",
             "docs/attraction-audit.md#limits-and-obstructions",
@@ -526,9 +545,12 @@
           ],
           "attraction": "trapped",
           "chaos": "entropy",
-          "result": "Entropy on the global sets exceeds 0.3485 and 0.05089, respectively. In Case 4099 two attracting 68-cycles account for 432 of the 436 outliers.",
-          "gap": "Four outliers and the separate attraction of the expanding shapes remain open.",
+          "result": "Proper connected attractors have entropy above 0.3485 and 0.077. All 32,768 volume starts per map are classified. In Case 4099 the wings capture 32,333. The two 68-cycles capture 219 and 216.",
+          "gap": "The portrait orbits need not sample the full sets or their entropy.",
           "evidence": [
+            "docs/frontier-optimizer-crown.md",
+            "docs/frontier-optimizer-wing-basin.md",
+            "docs/frontier-optimizer-sheets.md",
             "docs/optimizer-closures.md#entropy-on-the-reset-sheets",
             "docs/optimizer-closures.md#the-two-adamax-sinks",
             "docs/attraction-audit.md#two-scalar-optimizers",
@@ -696,9 +718,10 @@
           ],
           "attraction": "trapped",
           "chaos": "open",
-          "result": "A proper connected attractor has a basin of full volume including the displayed start, with the printed third-harmonic sign.",
-          "gap": "The collective observables need not embed the attractor. Chaos on the sampled component remains open.",
+          "result": "Both coefficient conventions give a smaller connected zero-volume attractor with phase locking in one pair and persistent winding in another. Both registered starts enter by time one.",
+          "gap": "The larger trap cannot equal the recorded limit set. Entropy of the smaller set remains open.",
           "evidence": [
+            "docs/frontier-flow-oscillators.md",
             "docs/flow-closures.md#four-synchronematic-oscillators",
             "docs/synchronematic-research.md"
           ]
@@ -754,9 +777,10 @@
           ],
           "attraction": "open",
           "chaos": "open",
-          "result": "Both archived binary trajectories are globally defined. The closed relation has a zero-volume attractor. Case 1026 has a separate attracting six-switch cycle and 3054 has two four-switch saddles.",
-          "gap": "Invariance for the single binary law at the singular limit and attraction of the sampled bands remain open.",
+          "result": "A local change of clock preserves the two oriented portrait trajectories. Each modified flow has a compact zero-volume global attractor independent of clock radius.",
+          "gap": "The original physical-time equation admits singular continuation. Attraction for the original portraits remains open.",
           "evidence": [
+            "docs/frontier-flow-clock.md",
             "docs/flow-closures.md#coupled-optical-relays",
             "docs/coupled-operators-research.md"
           ]
@@ -876,11 +900,12 @@
           "panels": [
             "301027"
           ],
-          "attraction": "open",
-          "chaos": "separate",
-          "result": "A regular invariant subsystem has entropy above 0.01767. Every least period from 1031 occurs.",
-          "gap": "Whether a regular attracting set captures the sampled orbit remains open.",
+          "attraction": "trapped",
+          "chaos": "entropy",
+          "result": "A connected regular attracting set captures the archived start and its neighborhood. The shortest period is 10. Entropy exceeds 0.01767.",
+          "gap": "Whether the orbit fills the scrolls remains open.",
           "evidence": [
+            "docs/frontier-projection-scroll.md",
             "docs/product-closures.md#nested-scrolls",
             "docs/projection-closures.md",
             "results/shape_search_20261121/projection/README.md"
@@ -890,14 +915,17 @@
           "panels": [
             "370279"
           ],
-          "attraction": "open",
-          "chaos": "separate",
-          "result": "Uniform expansion in three directions on coded orbits gives entropy above 0.01144. A separate fixed sink exists.",
-          "gap": "Arbitrarily close singular escapes exclude those orbits from every regular attracting set. The plotted cloud may be elsewhere.",
+          "attraction": "trapped",
+          "chaos": "entropy",
+          "result": "The attracting set has two components, exactly the even least periods from 8 and entropy above 0.0410215. The start and a neighborhood enter its trap.",
+          "gap": "The earlier expanding subsystem lies outside. Density in the attracting set remains open.",
           "evidence": [
+            "docs/frontier-projection-scroll.md",
+            "docs/frontier-product-constellation.md",
             "docs/product-closures.md#expanding-returns",
             "docs/product-closures.md#singular-escapes",
-            "results/shape_search_20261121/projection/README.md"
+            "results/shape_search_20261121/projection/README.md",
+            "docs/frontier-projection-gate.md"
           ]
         }
       ]
@@ -912,10 +940,11 @@
             "3203938"
           ],
           "attraction": "trapped",
-          "chaos": "open",
-          "result": "Rotations preserve the radius after the affine contraction. A compact global attractor follows.",
-          "gap": "Three and four observed phases need not count the components of a local attractor.",
+          "chaos": "entropy",
+          "result": "The two global attracting sets have entropy above 0.03612 and 0.03141. Least periods include 63 plus any multiple of three, and 68 plus any multiple of four respectively.",
+          "gap": "The three and four observed phases need not count components of local attractors.",
           "evidence": [
+            "docs/frontier-twist.md",
             "docs/attraction-audit.md#limits-and-obstructions",
             "results/shape_search_20261121/maps/README.md"
           ]
@@ -986,11 +1015,13 @@
           "attraction": "open",
           "chaos": "separate",
           "result": "Uniform expansion in three directions on coded orbits gives entropy above 0.1436. The map also has saddles of both indices.",
-          "gap": "Arbitrarily close singular escapes exclude those orbits from every regular attracting set. The plotted cloud may be elsewhere.",
+          "gap": "Case 1291273 has a singular start within 2^−785 of the archived point, in the same binary128 rounding cell. Local attraction of the exact start is open.",
           "evidence": [
+            "docs/frontier-projection-starts.md",
             "docs/product-closures.md#expanding-returns",
             "docs/product-closures.md#singular-escapes",
-            "results/shape_search_20261121/projection/README.md"
+            "results/shape_search_20261121/projection/README.md",
+            "docs/frontier-projection-gate.md"
           ]
         }
       ]
@@ -1076,11 +1107,12 @@
           "panels": [
             "28756"
           ],
-          "attraction": "trapped",
-          "chaos": "open",
-          "result": "An axial sink and a global attracting set coexist with numerical evidence for a knotted cycle.",
-          "gap": "Stability and knot type of the smooth cycle are inferred from numerical data.",
+          "attraction": "proved",
+          "chaos": "regular",
+          "result": "The recorded start approaches a smooth exponentially attracting T(2,7) knot. An axial sink coexists.",
+          "gap": "Knot type is up to reflection. The basin boundary is not classified.",
           "evidence": [
+            "docs/frontier-flow-bands.md",
             "docs/attraction-extensions.md#angular-resonance",
             "results/shape_search_20261121/flows/README.md"
           ]
@@ -1090,10 +1122,12 @@
             "180844"
           ],
           "attraction": "trapped",
-          "chaos": "open",
-          "result": "An off-axis attractor contains the off-axis recurrent dynamics. Finite escape tests show long survival away from competing cycles.",
-          "gap": "An eighth distinct attractor for the irregular band remains open.",
+          "chaos": "entropy",
+          "result": "The archived start approaches a connected zero-volume band of entropy above 0.044 with a T(2,7) saddle. At the coexistence parameter a separate band and seven attracting cycles coexist.",
+          "gap": "Both bounds concern the time-one map. A positive exponent of the pictured orbit remains open.",
           "evidence": [
+            "docs/frontier-flow-bands.md",
+            "docs/frontier-flow-eight.md",
             "docs/attraction-extensions.md#angular-resonance",
             "results/shape_search_20261121/frontiers/flows/README.md"
           ]
@@ -1108,11 +1142,12 @@
           "panels": [
             "2479"
           ],
-          "attraction": "trapped",
-          "chaos": "open",
-          "result": "A global attractor exists. Three polygonal cycles have absolute pairwise linking number 30.",
-          "gap": "Smooth cycle existence, stability and link type require rigorous enclosures.",
+          "attraction": "proved",
+          "chaos": "regular",
+          "result": "Three smooth attracting knots are isotopic to the archived polygonal link and have absolute pairwise linking number 30. The recorded start approaches one of them.",
+          "gap": "This is a local result. Further attractors may coexist.",
           "evidence": [
+            "docs/frontier-flow-bands.md",
             "docs/attraction-extensions.md#bounded-flows-and-cavities",
             "results/shape_search_20261121/flows/README.md"
           ]
@@ -1121,11 +1156,12 @@
           "panels": [
             "26471"
           ],
-          "attraction": "trapped",
-          "chaos": "open",
-          "result": "An off-axis attractor exists. Four polygonal cycles have absolute pairwise linking number six.",
-          "gap": "The individual smooth cycles are still numerical.",
+          "attraction": "proved",
+          "chaos": "regular",
+          "result": "Four smooth exponentially attracting trefoils have absolute pairwise linking number 6. The recorded start approaches one of them.",
+          "gap": "The knot types are up to reflection. The proof does not exhaust the basins.",
           "evidence": [
+            "docs/frontier-flow-bands.md",
             "docs/attraction-extensions.md#angular-resonance",
             "results/shape_search_20261121/flows/README.md"
           ]
@@ -1144,11 +1180,13 @@
           "attraction": "open",
           "chaos": "separate",
           "result": "Uniform expansion in three directions on coded orbits gives entropy above 0.0259 and 0.0279, respectively.",
-          "gap": "Arbitrarily close singular escapes exclude those orbits from every regular attracting set. The plotted cloud may be elsewhere.",
+          "gap": "Case 394727 has a singular start within 2^−133 of the archived point, in the same binary128 rounding cell. Local attraction of the exact start is open.",
           "evidence": [
+            "docs/frontier-projection-starts.md",
             "docs/product-closures.md#expanding-returns",
             "docs/product-closures.md#singular-escapes",
-            "results/shape_search_20261121/projection/snapback/README.md"
+            "results/shape_search_20261121/projection/snapback/README.md",
+            "docs/frontier-projection-gate.md"
           ]
         }
       ]
@@ -1209,7 +1247,8 @@
           "evidence": [
             "docs/product-closures.md#expanding-returns",
             "docs/product-closures.md#singular-escapes",
-            "results/shape_search_20261121/projection/three/README.md"
+            "results/shape_search_20261121/projection/three/README.md",
+            "docs/frontier-projection-gate.md"
           ]
         }
       ]
@@ -1248,7 +1287,8 @@
           "evidence": [
             "docs/product-closures.md#expanding-returns",
             "docs/product-closures.md#singular-escapes",
-            "results/shape_search_20261121/extension/projection/README.md"
+            "results/shape_search_20261121/extension/projection/README.md",
+            "docs/frontier-projection-gate.md"
           ]
         },
         {
@@ -1257,9 +1297,10 @@
           ],
           "attraction": "open",
           "chaos": "separate",
-          "result": "A uniformly expanding subsystem has entropy above 0.00434. Strict alternation fails in longer simulations.",
-          "gap": "This subsystem cannot attract. Its membership in any larger attractor remains open.",
+          "result": "Every neighborhood of the expanding subsystem meets arcs of starts that reach a singularity. No regular attracting basin contains any point of that subsystem.",
+          "gap": "The archived orbit could approach a different, regular local set.",
           "evidence": [
+            "docs/frontier-projection-gate.md",
             "docs/product-closures.md#expanding-returns",
             "results/shape_search_20261121/frontiers/projection/README.md"
           ]
@@ -1426,10 +1467,11 @@
             "5529"
           ],
           "attraction": "trapped",
-          "chaos": "open",
-          "result": "All four components have planar interior. The trap contains sources of periods 416 and 2556 and a saddle of period 208.",
-          "gap": "The support and entropy of the four-ring set require further arguments.",
+          "chaos": "entropy",
+          "result": "Each of the four ring components contains an open disk. An expanding subsystem in the interior gives entropy above 0.0020780.",
+          "gap": "This subsystem alone cannot attract. Its statistics need not describe the portrait.",
           "evidence": [
+            "docs/frontier-product-rings.md",
             "docs/annular-interiors.md",
             "results/wow_search_20261122/symmetry/README.md"
           ]
@@ -1446,10 +1488,11 @@
             "202080"
           ],
           "attraction": "trapped",
-          "chaos": "separate",
-          "result": "All three and all five components have interior. Each trap contains periodic sources and saddles. The component permutations force entropy in the gaps.",
-          "gap": "Positive entropy on the bands themselves does not follow from the gap dynamics.",
+          "chaos": "entropy",
+          "result": "Three and five components, respectively, each with interior. Subsystems inside the traps have two expanding directions. Entropy exceeds 0.0130143 and 0.0013687.",
+          "gap": "The repellers between the rings are separate. The measure sampled by each portrait is not identified.",
           "evidence": [
+            "docs/frontier-product-rings.md",
             "docs/annular-interiors.md",
             "results/wow_search_20261122/symmetry/README.md"
           ]

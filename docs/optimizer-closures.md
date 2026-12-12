@@ -265,9 +265,7 @@ accumulation sets are exactly their respective cycles. Zero entries
 correspond to indices **8399, 18753, 28465, 29966**. For each of these,
 at every step from 1 through 16,384 the distance in maximum norm to
 each of the 136 true phases exceeds $`0.0005`$, and at step 2,048
-it exceeds $`0.05`$. This finite exclusion leaves their ultimate
-destinations undetermined. The two cycles alone do not classify the
-large wing-shaped portrait.
+it exceeds $`0.05`$. The [separate wing-basin proof](frontier-optimizer-wing-basin.md) now places all four of these starts in the third basin.
 
 ## Entropy on the reset sheets
 
@@ -557,8 +555,7 @@ $`v`$ inside the band and above its lower endpoint by more than
 $`72\rho^2/(1-q^2)`$. Interval matrix products contract by $`q`$ at
 length 18 and have norm below 2 for the shorter lengths. Thus the loss
 of $`v`$ in block $`j`$ is at most $`72\rho^2 q^{2j}`$. This proves
-convergence for the exception. Whether the [Case 39 portrait](yogi-tanh.md)
-approaches a compact attractor off the fixed ray remains open.
+convergence for the exception. A [separate trapping proof](frontier-optimizer-peak.md) places the Case 39 autonomous portrait inside a compact attracting set off the fixed ray.
 
 ## Reproduction
 

@@ -1,5 +1,7 @@
 # Geometry search in a dissipative three-axis twist map
 
+**Exact basin check.** In [the real recurrence](frontier-twist.md) nine labels for Case 1709 differ from the original floating-point survey below. Both maps have positive topological entropy.
+
 The question in this experiment is visual: can a small, explicitly defined dynamical system produce an intricate three-dimensional attracting shape? We constructed a family of smooth maps, searched its parameters, inspected dense trajectories, and then checked the selected forms. These are mathematical constructions, without a claimed physical realization. The names below describe appearances, not established attractor classes.
 
 ## Folded sail — candidate 1709

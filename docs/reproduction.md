@@ -2,6 +2,19 @@
 
 Run commands from the repository root. Each study records its own equations, parameters, initial states and software versions. Use an external output directory or a disposable checkout for scripts that write to fixed paths.
 
+## Verify the shape lab
+
+The [results guide](frontier.md) links each claim to its hypotheses, inputs and verifier. Use Python 3.12 on x86-64 Linux, GNU C++20 with binary128 and libquadmath, and the [scientific Python packages](closures.md#reproduction). Use the default floating-point environment and leave Python assertions enabled.
+
+```sh
+python research/frontier/check.py --suite quick
+python research/frontier/check.py
+```
+
+The second command includes the first. The [runner](../research/frontier/check.py) accepts repeated `--suite` arguments. Its six choices are `quick` for short certificates, `windows` for the twist cases and all 188 intervals, `geometry` for the shell and projection examples, `optimizer` for Yogi and Adamax, `controllers` for adaptive steps and matrix scaling, and `flows` for the ODEs. Some interval checks run for several minutes. Large intermediate grids stay in temporary storage. The optional [67-million-point screen](frontier-islands.md) is unnecessary for verifying the selected cases.
+
+Lean uses a separate toolchain. See the [dendrite](frontier-combs.md), [linked flow](frontier-flow-knots.md), [cable](frontier-product-cables.md), [polynomial theorem](frontier-polynomial-lean.md), [cyclic trap](frontier-cyclic.md) and [binary64 grid](frontier-grid.md) reports. The latter two name hypotheses supplied outside the proof assistant.
+
 ## Verify the attractor atlas
 
 The [parameter search](atlas.md#reproduction) and its certificate checks require no original trajectories. Use Python 3.12. The last command also requires NumPy and SciPy.

@@ -9,7 +9,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DOC = ROOT / 'docs/attraction-audit.md'
 MARKER = '<!-- audit-table -->'
-NEW = {'atlas-graph', 'atlas-lace', 'atlas-solenoid'}
+NEW = {'atlas-graph', 'atlas-lace', 'atlas-solenoid',
+       'frontier-shells', 'frontier-linked', 'frontier-cables',
+       'frontier-rotor', 'frontier-volume', 'frontier-combs'}
 EXTRA = {'ikeda-memory', 'sinkhorn-route', 'sinkhorn-choreography',
          'motor-symmetry-passages', 'cubic-material-lines'}
 ATTRACTION = {'proved', 'trapped', 'open', 'excluded', 'comparison'}

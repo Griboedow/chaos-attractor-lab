@@ -1,13 +1,14 @@
 # Chaos Attractor Lab
 
-Can two chaotic attractors agree on every periodic point count, have the same dimension and entropy, and still differ by infinitely many holes? [Moving a single cube](docs/atlas-lace.md#one-cube-is-enough) gives such a pair.
+How much can the shape of an attractor change without changing what we measure? Two systems can give [identical observations forever](docs/frontier-combs.md) and have different branching patterns. Even [every periodic count and multiplier](docs/frontier-volume.md) can miss a change from positive volume to zero.
 
-[Explore the shapes in 3D](https://griboedow.github.io/research/chaos-attractor-lab/#explore) · [Check the maps in Lean](docs/atlas-models.md) · [Look up an earlier portrait](docs/attraction-audit.md#case-index)
+[Explore the shape lab](https://griboedow.github.io/research/chaos-attractor-lab/docs/frontier.html#viewer) · [Browse 2,143 maps](https://griboedow.github.io/research/chaos-attractor-lab/#explore) · [Find a proof](docs/frontier.md) · [Check an earlier portrait](docs/attraction-audit.md#case-index)
 
 I hunt for unexpected shapes in dynamical systems. I run these experiments from my phone with Codex, using the most capable models available at the time of each commit. I do it for fun. The code and notes are [MIT-licensed](LICENSE).
 
 ## Contents
 
+- **Shape lab** · [Shells and linked flows](#shapes-and-observations) · [One to 192 components](docs/frontier-islands.md) · [Two arbitrary counts at once](docs/frontier-twins.md) · [Any finite list](docs/frontier-polynomial.md) · [Identical rounding](docs/frontier-cascade.md) · [New evidence for earlier cases](docs/frontier.md#earlier-cases)
 - **Attractors with proofs** · [Three families and 72 selected examples](docs/atlas.md) · [Equal dimensions](#twenty-four-solenoids-of-the-same-dimension) · [Rough tori and fractal sections](#rough-tori-and-fractal-sections)
 - **Earlier results revisited** · [Basin classifications, chaos and exclusions](docs/closures.md) · [Which pictures really attract?](docs/attraction-audit.md) · [Three planar traps](docs/attraction-audit.md#three-planar-traps) · [Recruitment and angular flows](docs/attraction-extensions.md) · [Motor motion away from rest](docs/attraction-audit.md#motor-motion-away-from-rest)
 - **Optical memory** · [The Memory Scroll and two related shapes](docs/ikeda-intensity-memory.md) · [Symbolic dynamics at all three settings](docs/attraction-extensions.md#ikeda-memory)
@@ -21,6 +22,82 @@ I hunt for unexpected shapes in dynamical systems. I run these experiments from 
 **What counts as an attractor?** An attracting set may include a chaotic subsystem, several cycles and other orbits. A finite orbit need not cover that entire set. The [case register](docs/attraction-audit.md#case-index) states what attracts, what has positive entropy and what remains open for each earlier study.
 
 Each portrait gives its system, equation and parameters. A **Case** number identifies a saved parameter set within its study. The [ring search](results/wow_search_20261122/symmetry/README.md#screening-and-independent-checks) shows how the parameter sets were sampled and shortlisted. Panels list their settings from left to right. Rotations show a fixed point cloud at constant scale. A **certificate** proves the stated property. Measured growth rates describe finite trajectories.
+
+## Shapes and observations
+
+**An observation with two explanations.** Two [nine-dimensional attractors](docs/frontier-holonomy.md) agree on the period and multiplier lists of every cycle, with 8,000 fixed points each. One constant sensor record describes two fixed points on one space and a two-cycle on the other. [Try the loop test](https://griboedow.github.io/research/chaos-attractor-lab/docs/frontier.html?family=loops&case=2#viewer).
+
+**An arbitrary number of components.** A single [degree-ten polynomial map](docs/frontier-polynomial.md) supports five disjoint attracting sets with 3, 17, 42, 100 and 192 components. The [general proof in Lean](docs/frontier-polynomial-lean.md) covers any finite list of positive integers, with degree twice the length of the list.
+
+The [shape lab](docs/frontier.md) pairs each model with its proof. A [three-parameter map](docs/frontier-twins.md) realizes **any two positive component counts** on coexisting attracting sets. Fixing two parameters still gives [every count from 1 to 192](docs/frontier-islands.md). The last 158 windows all [round to the same binary64 number](docs/frontier-cascade.md).
+
+### A sphere with up to 53 handles
+
+An aperture joins the outside of a shell to the cavity. Every additional aperture adds one handle and removes exactly two fixed points. All 54 surfaces are attracting, have two positive exponents almost everywhere and have the same entropy.
+
+![Perforated shells rotating with the same camera](docs/assets/portraits/frontier-shells.webp)
+
+<!-- drawing-date -->
+*First recorded portrait: **2026-12-12**.*
+<!-- /drawing-date -->
+
+![One mouth and Whorl, two connected chaotic surfaces](docs/assets/portraits/frontier-shells.png)
+
+<!-- drawing-date -->
+*Drawn: **2026-12-12**.*
+<!-- /drawing-date -->
+
+<!-- portrait-equation frontier-shells -->
+
+**A sphere and a surface of genus 53**
+
+```math
+F(p,t)=(G(p),t/3),\qquad G\text{ has }81\text{ inverse branches per face interior}.
+```
+
+The material chart has 3,456 triangles. The piecewise linear rule folds each into 81 parts, redirects corners and contracts the signed transverse coordinate. The proof gives the chart and all vertex identifications. [Model and parameters](docs/frontier-projection-shells.md) · [Projection shells](research/frontier/projection_shells.py)
+
+**Parameters used for this portrait**
+
+**Left · Case 1**, one aperture and genus zero. **Right · Case 54**, all apertures open and genus 53. Both stills sample the entire period-279,936 covering orbit. Each rotation uses 6,000 points.
+
+<!-- /portrait-equation -->
+
+[Proof of attraction and genus](docs/frontier-projection-shells.md) · [A periodic orbit through every small triangle](docs/frontier-projection-shells.md#a-single-covering-orbit)
+
+### Linked sections of separate attractors
+
+In one autonomous flow, two to four chaotic attracting sets have different entropies. Intersect them with the same three-dimensional clock slice. No sphere in the slice can separate any two of the sections.
+
+![Clock sections from two autonomous flows rotating at fixed scale](docs/assets/portraits/frontier-linked.webp)
+
+<!-- drawing-date -->
+*First recorded portrait: **2026-12-12**.*
+<!-- /drawing-date -->
+
+![Two linked trefoils and a fourfold collar](docs/assets/portraits/frontier-linked.png)
+
+<!-- drawing-date -->
+*Drawn: **2026-12-12**.*
+<!-- /drawing-date -->
+
+<!-- portrait-equation frontier-linked -->
+
+**Linked sections of coexisting attractors**
+
+```math
+F(H_i(\theta,z))=H_i\left(d\theta,\tfrac{13}{20}e^{\mathrm i m_i\theta}+\tfrac1{2d}e^{\mathrm i t_i\theta}z\right).
+```
+
+This is the section return in tube coordinates. The flow construction specifies all eight derivatives and the spatial embedding of each tube. Each basin contributes equally to the rotation. [Model and parameters](docs/frontier-flow-knots.md) · [Flow knots](research/frontier/flow_knots.py)
+
+**Parameters used for this portrait**
+
+**Left · Case 1**, twin trefoils with degrees 2 and 3. **Right · Case 7**, fourfold collar with degrees 2, 3, 5 and 7. Both use a clock period of one.
+
+<!-- /portrait-equation -->
+
+[Flow and linking theorem](docs/frontier-flow-knots.md) · [Which embeddings cannot occur in a global three-dimensional homeomorphism?](docs/frontier-flow-framing.md)
 
 ## Attractors with proofs
 
@@ -258,7 +335,7 @@ Full three-state iterates; rigid camera and equal spatial units within each pane
 
 ### Gaussian posterior mean and a circle
 
-The sampled orbit in Case 156 traces a folded band. The map has a certified connected attracting set. Seven verified crossings give an entropy lower bound of `log(2)/6` per step. The set contains periodic points with one and two unstable directions. In Case 29 the two lobes alternate in the numerical orbit.
+Case 29 has an [attracting set with exactly two components](docs/frontier-projection-return.md). All 33 starts approach it. Its shortest period is 50. The [seven returns](docs/frontier-product-constellation.md) give entropy above 0.0058188. In Case 156 a connected attracting set contains periodic points with one and two unstable directions. Its entropy is at least `log(2)/6`.
 
 ![Gaussian averaging and reflection, cases 29 and 156](docs/assets/portraits/soft-constellations.webp)
 
@@ -327,7 +404,7 @@ Full three-state iterates; rigid camera and equal spatial units within each pane
 
 ### Gaussian posterior mean and a sphere
 
-Two site configurations produce folded strands and curled lobes. Cases 155 and 251 gave positive leading growth over five million steps, across 33 starts and at 70- and 100-digit precision.
+Two site configurations produce folded strands and curled lobes. [Two attracting cycles coexist in Case 155](docs/frontier-projection-spheres.md). In Case 251 there are at least three cycles of every least period from 27 onward. The irregular starts have no proved assignment to a local attractor.
 
 ![Gaussian posterior mean and a sphere, Cases 155 and 251](docs/assets/portraits/soft-sphere.webp)
 
@@ -667,7 +744,7 @@ Three-history state.
 
 ### Adaptive integration of a decaying oscillator
 
-The oscillator decays to rest. Near its error tolerance, the RK45 solver keeps changing its step size, tracing this irregular shape in position, velocity and proposed step. [Full-state bounds](docs/step-closures.md) now cover the proposed step as well. A strict compact block absorbs every nonzero oscillator state with a positive proposal. At the [exact acceptance threshold](docs/step-closures.md#why-deterministic-equality-fails), neither deterministic controller can have a compact invariant set attracting all compact subsets of the punctured domain.
+The oscillator decays to rest. Near its error tolerance, the RK45 solver keeps changing its step size, tracing this irregular shape in position, velocity and proposed step. [Full-state bounds](docs/step-closures.md) now cover the proposed step as well. A strict compact block absorbs every nonzero oscillator state with a positive proposal. At the [exact acceptance threshold](docs/step-closures.md#why-deterministic-equality-fails), neither deterministic controller can have a compact invariant set attracting all compact subsets of the punctured domain. For both RK45 and RK23 each [initial rounding cell](docs/frontier-steps-rounding.md) admits trajectories following any future code in a [symbolic system outside every attracting basin](docs/frontier-steps-graphs.md).
 
 ![RK45 controller states, cases 335 and 448](docs/assets/portraits/rk45.webp)
 
@@ -710,7 +787,7 @@ Position / atol, velocity / atol, proposed step.
 
 ### Optimizer memory on a scalar quadratic
 
-For smooth Yogi Case 2850, the [two components exchange](docs/optimizer-closures.md#the-folded-ribbons) and entropy exceeds 0.38 per update. Turning on [bias correction](docs/optimizer-closures.md#switching-the-bias-correction) makes the same cold starts converge to a fixed point. Case 39 has two positive finite-time growth rates.
+For smooth Yogi Case 2850 the [two components exchange](docs/optimizer-closures.md#the-folded-ribbons) and entropy exceeds 0.38 per update. Turning on [bias correction](docs/optimizer-closures.md#switching-the-bias-correction) makes the same cold starts converge to a fixed point. In Case 39 a [connected attracting set](docs/frontier-optimizer-peak.md) contains a neighborhood of the autonomous start and a [repeller with three expanding directions](docs/frontier-optimizer-crescent.md).
 
 ![Published smooth Yogi variant, cases 2850 and 39](docs/assets/portraits/yogi-tanh.webp)
 
@@ -753,7 +830,7 @@ Normalized optimizer state (x, m, v).
 
 ### Matrix scaling with unequal rates
 
-Unequal row and column update rates produce curved bands when scaling a 3 × 2 matrix. Cases 150 and 987 gave two positive finite-time rates after 106 million steps. Independent high-precision runs confirmed the leading rate. Some starts in Case 150 escape. Both maps contain [hyperbolic binary shifts](docs/step-closures.md#binary-shifts-in-both-positive-matrices) with two unstable directions. These particular subsystems cannot attract a neighborhood.
+Both positive matrix scaling examples have [four cyclic phases](docs/frontier-steps-positive.md). Each archived rounding cell admits [every periodic limit in the certified graph](docs/frontier-steps-cells.md). An [escape criterion](docs/frontier-steps-escape.md) distinguishes bounded and unbounded motion. Local attraction of the displayed bands is open.
 
 ![Unequal-rate matrix scaling, Cases 150 and 987](docs/assets/portraits/sinkhorn-balanced.webp)
 
@@ -1032,7 +1109,7 @@ Full spatial states at equal axis scales. The camera looks along (1, 1, 1). [Equ
 
 ### Nested scrolls and ribbed fans
 
-A Gaussian posterior reflector paired with a torus produces a nested scroll and two ribbed fans. Leading finite-time exponents stay positive over five million double-precision iterations.
+Both toroidal projection maps have [regular attracting sets](docs/frontier-projection-scroll.md) containing [positive-entropy dynamics](docs/frontier-product-constellation.md). The nested scrolls form one connected set. Its shortest period is 10. The two ribbed fans exchange and have exactly the even least periods starting at 8.
 
 ![Nested scrolls and ribbed fans in rotation](docs/assets/portraits/shapes-20261121-torus.webp)
 
@@ -1103,7 +1180,7 @@ Consecutive three-state iterates in equal units. Each panel has its own spatial 
 
 ### Three-phase curls and four-phase crescents
 
-Two dissipative twist maps visit three and four spatial groups in order. Positive growth persists on long runs. The phase count describes successive visits within a single orbit.
+Two dissipative twist maps visit three and four spatial groups in order. The [two global attracting sets](docs/frontier-twist.md) have entropy above 0.03612 and 0.03141 respectively. Counts of visited groups need not be component counts.
 
 ![Three-phase curls and four-phase crescents in rotation](docs/assets/portraits/shapes-20261121-phase.webp)
 
@@ -1352,7 +1429,7 @@ The two projections use equal spatial units within each panel. [Equations, contr
 
 ### A periodic knot and a nearby chaotic band
 
-Case 28756 approaches a stable knotted cycle. Changing one coefficient produces a band near a numerical continuation of the knot, now unstable. In Case 180844, five starts and an independent solver gave positive finite-time growth in the band.
+Case 28756 approaches a [smooth attracting T(2,7) knot](docs/frontier-flow-bands.md). Case 180844 approaches an attracting band containing a saddle knot of the same type. Its time-one entropy exceeds 0.044. At another coefficient [seven stable cycles coexist with an eighth attractor](docs/frontier-flow-eight.md).
 
 ![A periodic knot and a nearby chaotic band in rotation](docs/assets/portraits/shapes-20261121-knotted-band.webp)
 
@@ -1407,7 +1484,7 @@ Native spatial coordinates. Each panel preserves equal axis scales. [Equations, 
 
 ### Interlocking triplets and quartets of periodic orbits
 
-Case 2479 has three coexisting numerical cycles with pairwise absolute linking number 30. Case 26471 has four, with absolute linking number 6 for each of the six pairs. Exact polygon checks agree in three projections and at two resolutions.
+Case 2479 has three coexisting [smooth attracting knots](docs/frontier-flow-bands.md) with pairwise absolute linking number 30. Case 26471 has four attracting trefoils with absolute linking number 6 for each of the six pairs.
 
 ![Interlocking triplets and quartets of periodic orbits in rotation](docs/assets/portraits/shapes-20261121-links.webp)
 
@@ -1983,6 +2060,120 @@ Take the light field from one run and the cavity memory from another. All 256 pa
 
 [Rough tori and fractal sections](#rough-tori-and-fractal-sections) · [Constructed systems](#constructed-systems) · [Algorithms](#algorithmic-dynamics) · [Physical and biological models](#physical-and-biological-models) · [Spatial maps and flows](#spatial-maps-and-flows) · [Planar rings](#two-and-four-nested-rings-from-one-orbit)
 
+### Sections and resolution
+
+#### One cable and a rosette
+
+The ambient attractors are connected, conjugate and hyperchaotic. Their sections can have any power of three components. A section by itself fails the invariance test.
+
+![A single cable and a section with 27 components](docs/assets/portraits/frontier-cables.png)
+
+<!-- drawing-date -->
+*Drawn: **2026-12-12**.*
+<!-- /drawing-date -->
+
+<!-- portrait-equation frontier-cables -->
+
+**One cable and twenty-seven components**
+
+```math
+F_a(u,v,z)=\left(2u,au+3v,\tfrac78 e^{2\pi i v}+\tfrac1{10}e^{2\pi i(u-v)}z\right).
+```
+
+The angles are taken modulo one. Each panel samples 400,000 points in the section at v = 0, with common spatial units within the panel. [Model and parameters](docs/frontier-product-cables.md) · [Product cables](research/frontier/product_cables.py)
+
+**Parameters used for this portrait**
+
+**Left · Case 5**, winding 5 and one component in the section. **Right · Case 27**, winding 27 and 27 components in the section.
+
+<!-- /portrait-equation -->
+
+[Exact components and Lyapunov spectrum](docs/frontier-product-cables.md)
+
+#### When does the tunnel appear?
+
+At finite twist no loop on this attractor winds around the horizontal axis. A neighborhood gains that winding at a radius between 2/(3B) and 8/B. The limit as the twist grows is a solid torus.
+
+![A wound strip at two twist settings](docs/assets/portraits/frontier-rotor.png)
+
+<!-- drawing-date -->
+*Drawn: **2026-12-12**.*
+<!-- /drawing-date -->
+
+<!-- portrait-equation frontier-rotor -->
+
+**A tunnel at finite resolution**
+
+```math
+F(x,y,z)=\left(z/4,\mathrm{Re}\,W,\mathrm{Im}\,W\right),\qquad W=e^{iBz}(3+x+i y)/4.
+```
+
+The determinant is 1/64. Each panel shows a binary64 trajectory of 400,000 points after 2,000 discarded steps. Coverage of the full attracting set by that orbit is unknown. [Model and parameters](docs/frontier-rotor.md) · [Rotor](research/frontier/rotor.py)
+
+**Parameters used for this portrait**
+
+**Left · Case 32**, twist B = 32. **Right · Case 256**, B = 256. Phase zero and start (0.1, 0.2, 0.3) in both cases.
+
+<!-- /portrait-equation -->
+
+[Distance, winding and entropy bounds](docs/frontier-rotor.md)
+
+#### Positive volume and zero volume
+
+Both sets have dimension three with empty interior. The volume in this embedding is π on the left and zero on the right, despite equal entropy, physical Lyapunov spectra and periodic multipliers away from the common pinch.
+
+![Two pinched Cantor tubes in the same chart](docs/assets/portraits/frontier-volume.png)
+
+<!-- drawing-date -->
+*Drawn: **2026-12-12**.*
+<!-- /drawing-date -->
+
+<!-- portrait-equation frontier-volume -->
+
+**Positive volume and zero volume**
+
+```math
+F_q(t,w)=\big(Tt,h(Tt)(\phi_i(w_1/h(t)),\phi_j(w_2/h(t)))\big).
+```
+
+The phase quadruples modulo one and h is the sine of the phase times π. The phase digit chooses a pair of prefix maps. At the pinch the new fiber is zero. The proof specifies the three-dimensional tube chart. [Model and parameters](docs/frontier-volume.md) · [Volume](research/frontier/volume.py)
+
+**Parameters used for this portrait**
+
+**Left · Case 1**, q = 0. **Right · Case 2**, q = 1. Both use N = 2, seed 20261212, 320,000 points and 48 bits per address.
+
+<!-- /portrait-equation -->
+
+[Volume, measure and metric geometry](docs/frontier-volume.md)
+
+#### One signal and two branching patterns
+
+The sum of coordinates is identical forever from every common start. The order of the junctions distinguishes a continuum of topologically different attracting sets.
+
+![Planar dendrites with three-way and four-way junctions](docs/assets/portraits/frontier-combs.png)
+
+<!-- drawing-date -->
+*Drawn: **2026-12-12**.*
+<!-- /drawing-date -->
+
+<!-- portrait-equation frontier-combs -->
+
+**One signal and two branching patterns**
+
+```math
+F_b(x,y)=P_b(x+y)+\tfrac14\min\{|y|,\mathrm{dist}(x,E)\}(1,-1).
+```
+
+The set E contains the positive inverse powers of two starting at one half. The path P follows the teeth in the order specified by the binary code. Both panels sample the invariant measure at 300,000 deterministic phases. [Model and parameters](docs/frontier-combs.md) · [Portraits](research/frontier/portraits.py)
+
+**Parameters used for this portrait**
+
+**Left · Case 1**, all junctions trivalent. **Right · Case 2**, all junctions four-way. Each total length is 2.
+
+<!-- /portrait-equation -->
+
+[Construction and Lean verification](docs/frontier-combs.md)
+
 ### Rough tori and fractal sections
 
 #### The ripple a grid can miss
@@ -2147,7 +2338,7 @@ The portrait shows the full three-dimensional state.
 
 #### Dissipative three-axis twist map
 
-Cases 1709 and 3254 retain positive finite-time growth under long and high-precision controls. The first case also has a regular regime.
+In Case 1709 the [folded sail and an attracting three-cycle](docs/frontier-twist.md) have separate basins. Real iteration changes nine of 32 individual assignments from the numerical survey. In Case 3254 every least period from 76 occurs.
 
 ![Dissipative three-axis twist map](docs/assets/portraits/twist.png)
 
@@ -2479,7 +2670,7 @@ Normalized optimizer states; archived preview cameras. Panels have separate scal
 
 #### Adamax memory
 
-Four-million-step, high-precision and PyTorch controls support the selected regimes. Case 4099 has [two attracting 68-cycles](docs/optimizer-closures.md#the-two-adamax-sinks) accounting for 432 of the 436 outliers.
+Every one of 32,768 initial states approaches the [crown](docs/frontier-optimizer-crown.md) in Case 847. In Case 4099 the [three basins](docs/frontier-optimizer-wing-basin.md) split the same survey into 32,333 approaching the wings, 219 approaching one 68-cycle and 216 approaching its reflection.
 
 ![Adamax memory](docs/assets/portraits/adamax.png)
 
@@ -2755,7 +2946,7 @@ Physical coordinates (h, Y, Z); final 2,000 saved time units.
 
 #### Synchronematic oscillators
 
-The plot follows three collective observables in a four-particle system with seven reduced angular coordinates. A [proper connected attracting set](docs/flow-closures.md#four-synchronematic-oscillators) has a basin of full volume that includes the archived start.
+The plot follows three collective observables in a seven-dimensional system. For both coefficient conventions, [a smaller attracting set](docs/frontier-flow-oscillators.md) forces one pair of phases to stay locked and another pair to wind indefinitely.
 
 ![Synchronematic oscillators](docs/assets/portraits/synchronematic.png)
 
@@ -3302,7 +3493,7 @@ Native three-axis twist coordinates, shown at equal axis scales with a principal
 
 #### Two and four nested rings from one orbit
 
-The seed for the Case 13745 portrait enters the interior of the attractor on step two. From then on, it switches rings at every step and never repeats a point. Two inverse branches in the outer component encode every binary sequence. In Case 5529 one orbit visits four bands in the order first, third, second, fourth. [Every band has planar interior](docs/annular-interiors.md). [Entry and nonrepetition](results/attractor_followup_2/annuli/README.md) · [Entropy proof](results/low_hanging_20261122/annuli/README.md)
+The seed for the Case 13745 portrait enters the interior of the attractor on step two. From then on, it switches rings at every step and never repeats a point. Two inverse branches in the outer component encode every binary sequence. In Case 5529 one orbit visits four bands in the order first, third, second, fourth. [Every band has planar interior](docs/annular-interiors.md). [Entry and nonrepetition](results/attractor_followup_2/annuli/README.md) · [Entropy proof](results/low_hanging_20261122/annuli/README.md) The [four-ring attractor](docs/frontier-product-rings.md) has entropy above 0.0020780.
 
 ![Two and four nested rings from one orbit](docs/assets/portraits/forms-20261122-nested-crowns.png)
 
@@ -3345,7 +3536,7 @@ Tracing where the map folds and iterating those curves draws the crown on the le
 
 #### Three and five nested rings force chaos in the gaps
 
-The two local attractors have exactly three and five connected components. [Each contains an open disk](docs/annular-interiors.md). The order in which the map visits the bands forces positive topological entropy on a separate invariant set in the gaps.
+The two local attractors have exactly three and five connected components. [Each contains an open disk](docs/annular-interiors.md). Their [interiors contain expanding sets](docs/frontier-product-rings.md) giving entropy above 0.0130143 and 0.0013687 on the attractors themselves.
 
 ![Three and five nested rings force chaos in the gaps](docs/assets/portraits/forms-20261122-odd-cycles.png)
 
@@ -3458,6 +3649,8 @@ Each panel contains 16,777,216 consecutive observations. [Why there are fourteen
 Each dot moves toward its next recorded position. Halfway there, the rigid rotation on the left keeps its petals and the chaotic map on the right draws a star through its center. [Why two frames separate the motions](results/art_20261122/rosette/README.md#look-between-the-samples)
 
 ## Research index
+
+[Shape lab and proof guide](docs/frontier.md) · [Exact counts for one twist](docs/frontier-islands.md) · [Proofs and obstructions for earlier cases](docs/frontier.md#earlier-cases)
 
 [Shape searches](#shape-search-reports) · [Constructed flows and maps](#constructed-flows-and-maps) · [Algorithms](#numerical-algorithms-1) · [Molecular motors](#molecular-motors) · [Physical and biological models](#other-physical-and-biological-models) · [Negative and incomplete results](#negative-incomplete-and-excluded-searches)
 

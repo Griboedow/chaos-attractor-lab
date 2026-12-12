@@ -1,5 +1,7 @@
 # Folded spatial regimes from Gaussian averaging and a circle
 
+**Case 29.** All 33 starts now have a [two-component attraction proof](frontier-projection-return.md). [Seven loops inside the trap](frontier-product-constellation.md) give positive entropy. The numerical study below records the original observations.
+
 **Status, 2026-11-01:** numerical candidates in a reflection iteration with
 a known Gaussian posterior-mean operator. Cases 29 and 156 retain positive
 finite-time growth over five million steps, 33 initial states and independent

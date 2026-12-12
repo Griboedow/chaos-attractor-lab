@@ -3,6 +3,82 @@
   "scope": "Current presentation portraits, rendered from archived counts or numerical states. Original figures and numerical packets are not overwritten.",
   "rows": [
     {
+      "id": "frontier-shells",
+      "title": "A sphere and a surface of genus 53",
+      "group": "Exact constructions",
+      "report": "docs/frontier-projection-shells.md",
+      "source_portrait": "docs/assets/portraits/frontier-shells.png",
+      "description": "The linked proof specifies the sampled set and the dynamics.",
+      "panels": [
+        {
+          "label": "1",
+          "source": "results/frontier/shells-1.npz",
+          "key": "histogram",
+          "mode": "histogram"
+        },
+        {
+          "label": "54",
+          "source": "results/frontier/shells-54.npz",
+          "key": "histogram",
+          "mode": "histogram"
+        }
+      ],
+      "coordinates": "Cartesian orthographic projection at 27 degrees elevation.",
+      "featured": true,
+      "animation_panels": [
+        {
+          "source": "results/frontier/shells-1-rotation.npz",
+          "metadata_source": "results/frontier/shells-1-rotation.json",
+          "key": "states",
+          "last_count": 6000
+        },
+        {
+          "source": "results/frontier/shells-54-rotation.npz",
+          "metadata_source": "results/frontier/shells-54-rotation.json",
+          "key": "states",
+          "last_count": 6000
+        }
+      ]
+    },
+    {
+      "id": "frontier-linked",
+      "title": "Linked sections of coexisting attractors",
+      "group": "Exact constructions",
+      "report": "docs/frontier-flow-knots.md",
+      "source_portrait": "docs/assets/portraits/frontier-linked.png",
+      "description": "The linked proof specifies the sampled set and the dynamics.",
+      "panels": [
+        {
+          "label": "1",
+          "source": "results/frontier/linked-1.npz",
+          "key": "histogram",
+          "mode": "histogram"
+        },
+        {
+          "label": "7",
+          "source": "results/frontier/linked-7.npz",
+          "key": "histogram",
+          "mode": "histogram"
+        }
+      ],
+      "coordinates": "Cartesian orthographic projection at 83 degrees elevation.",
+      "featured": true,
+      "animation_panels": [
+        {
+          "source": "results/frontier/linked-1-rotation.npz",
+          "metadata_source": "results/frontier/linked-1-rotation.json",
+          "key": "states",
+          "last_count": 6000
+        },
+        {
+          "source": "results/frontier/linked-7-rotation.npz",
+          "metadata_source": "results/frontier/linked-7-rotation.json",
+          "key": "states",
+          "last_count": 6000
+        }
+      ]
+    },
+    {
       "id": "atlas-solenoid",
       "title": "Equal dimension, different solenoids",
       "group": "Exact constructions",
@@ -2187,6 +2263,98 @@
         }
       ],
       "coordinates": "Orthographic view of the central section."
+    },
+    {
+      "id": "frontier-cables",
+      "title": "One cable and twenty-seven components",
+      "group": "Exact constructions",
+      "report": "docs/frontier-product-cables.md",
+      "source_portrait": "docs/assets/portraits/frontier-cables.png",
+      "description": "The linked proof specifies the sampled set and the dynamics.",
+      "panels": [
+        {
+          "label": "5",
+          "source": "results/frontier/cables-5.npz",
+          "key": "histogram",
+          "mode": "histogram"
+        },
+        {
+          "label": "27",
+          "source": "results/frontier/cables-27.npz",
+          "key": "histogram",
+          "mode": "histogram"
+        }
+      ],
+      "coordinates": "Cartesian orthographic projection at 70 degrees elevation."
+    },
+    {
+      "id": "frontier-rotor",
+      "title": "A tunnel at finite resolution",
+      "group": "Exact constructions",
+      "report": "docs/frontier-rotor.md",
+      "source_portrait": "docs/assets/portraits/frontier-rotor.png",
+      "description": "The linked proof specifies the sampled set and the dynamics.",
+      "panels": [
+        {
+          "label": "32",
+          "source": "results/frontier/rotor-32.npz",
+          "key": "histogram",
+          "mode": "histogram"
+        },
+        {
+          "label": "256",
+          "source": "results/frontier/rotor-256.npz",
+          "key": "histogram",
+          "mode": "histogram"
+        }
+      ],
+      "coordinates": "Cartesian orthographic projection at 28 degrees elevation."
+    },
+    {
+      "id": "frontier-volume",
+      "title": "Positive volume and zero volume",
+      "group": "Exact constructions",
+      "report": "docs/frontier-volume.md",
+      "source_portrait": "docs/assets/portraits/frontier-volume.png",
+      "description": "The linked proof specifies the sampled set and the dynamics.",
+      "panels": [
+        {
+          "label": "1",
+          "source": "results/frontier/volume-1.npz",
+          "key": "histogram",
+          "mode": "histogram"
+        },
+        {
+          "label": "2",
+          "source": "results/frontier/volume-2.npz",
+          "key": "histogram",
+          "mode": "histogram"
+        }
+      ],
+      "coordinates": "Cartesian orthographic projection at 54 degrees elevation."
+    },
+    {
+      "id": "frontier-combs",
+      "title": "One signal and two branching patterns",
+      "group": "Exact constructions",
+      "report": "docs/frontier-combs.md",
+      "source_portrait": "docs/assets/portraits/frontier-combs.png",
+      "description": "The linked proof specifies the sampled set and the dynamics.",
+      "panels": [
+        {
+          "label": "1",
+          "source": "results/frontier/combs-1.npz",
+          "key": "histogram",
+          "mode": "histogram"
+        },
+        {
+          "label": "2",
+          "source": "results/frontier/combs-2.npz",
+          "key": "histogram",
+          "mode": "histogram"
+        }
+      ],
+      "coordinates": "Cartesian orthographic projection at 90 degrees elevation."
     }
   ]
 }

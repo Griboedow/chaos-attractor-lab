@@ -1,5 +1,7 @@
 # Crowns and serrated wings inside scalar-quadratic Adamax
 
+**Basin verification.** The 436 highlighted outliers below refer to floating-point endpoints. The [exact wing-basin calculation](frontier-optimizer-wing-basin.md) changes seven of 32,768 classifications. See also the [crown attractor](frontier-optimizer-crown.md) and its [dimension bound](frontier-optimizer-dimension.md).
+
 Status: 1 November 2026. **A known optimizer produces two visually distinct, numerically persistent chaotic candidates while minimizing a single strictly convex quadratic.** The crown is the stronger attraction candidate in the tested cohorts. Neither asymptotic chaotic attraction nor historical uniqueness is proved. Optimizer chaos and Adamax instability have established precedents; the [priority audit](adamax-priority.md) states them explicitly.
 
 ![Rigid rotation of two fixed Adamax state clouds](assets/adamax-rotation.gif)

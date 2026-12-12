@@ -4,6 +4,8 @@ The [main page](../README.md) pairs each portrait with its equations and paramet
 
 | Start with | What you will find |
 | --- | --- |
+| [Shape lab](frontier.md) | Explore hyperchaotic sections, knotted flows and measurements that hide topology or volume. |
+| [How many components?](frontier-islands.md) | Compare a one-parameter cascade, [two arbitrary counts](frontier-twins.md) and [any finite list](frontier-polynomial.md). |
 | [Attractors with proofs](atlas.md) | Compare three families, the exact parameters and their individual certificates. |
 | [Earlier case register](attraction-audit.md) | Check what attracts, where chaos is established and which identifications remain open. |
 | [Archived parameters](closures.md) | Find the basin classifications, entropy bounds, obstructions and replay commands. |

@@ -117,13 +117,10 @@ def twist(case):
     return evaluate, inside
 
 
-def verify(case, executable):
-    raw = read(ROOT/f'records/return-{case}.json')
-    rows, m = raw['frames'], raw['first']
+def validated_paths(rows, m, evaluate, case):
+    """Check all return transitions and the separation needed to read the words."""
     N = len(rows)
-    require(raw['case']==case and 0<m<N and m%CASES[case]==N%CASES[case]==0, 'block lengths')
-    require(all(len(row)==12 for row in rows), 'frame row')
-    evaluate, region = empirical(case) if case in GAUSS else twist(case)
+    require(0 < m < N and all(len(row) == 12 for row in rows), 'invalid frame series')
     c = [column(row[:3]) for row in rows]
     A = [arb_mat([row[3:6],row[6:9],row[9:12]]) for row in rows]
     inv = [M.inv() for M in A]
@@ -145,6 +142,17 @@ def verify(case, executable):
                 else:
                     good = abs(D[0,0]) > 1+abs(offset[0,0])+other
                 require(good, (case,i,j,k,offset[k,0],D[k,0],other))
+    return boxes
+
+
+def verify(case, executable):
+    raw = read(ROOT/f'records/return-{case}.json')
+    rows, m = raw['frames'], raw['first']
+    N = len(rows)
+    require(raw['case']==case and 0<m<N and m%CASES[case]==N%CASES[case]==0, 'block lengths')
+    require(all(len(row)==12 for row in rows), 'frame row')
+    evaluate, region = empirical(case) if case in GAUSS else twist(case)
+    boxes = validated_paths(rows, m, evaluate, case)
     if case not in GAUSS:
         require(any(region(x) for x in boxes[:m]) and any(region(x) for x in boxes[m:]),
                 'must visit archived return box within either block')

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "renderer_sha256": "e2ba72b934cd5b16fbebba8f02393281291733acc3ee00514e80185b10fc8714",
-  "catalog_sha256": "9f03a6a98f6c996cadd497a75b3ed08d9fc07d44f3c88090d43153198bb49af3",
+  "catalog_sha256": "19d18f3c41eeb4b9e858813cc52e81cb09b1282f9c6850b7d4f84329bd1f4d47",
   "size": [
     1920,
     1080
@@ -20,6 +20,156 @@
     "geometry": "Only empty histogram margins are removed, followed by square-bin aggregation or declared coordinate projections. No smoothing, image synthesis, anisotropic camera scaling or trajectory replication."
   },
   "rows": [
+    {
+      "id": "frontier-shells",
+      "file": "docs/assets/portraits/frontier-shells.png",
+      "sha256": "781bd0f9486a49e3dd38b807e7cc84efec7f32a0db624d1f868ed8c65af036fb",
+      "panels": [
+        {
+          "input": {
+            "label": "1",
+            "source": "results/frontier/shells-1.npz",
+            "key": "histogram",
+            "mode": "histogram"
+          },
+          "input_sha256": "54f659ec9b0b689c21dd7c1fce471b0daad449f375dd6512dc5101113802e9e1",
+          "original_shape": [
+            760,
+            760
+          ],
+          "original_count": 279936,
+          "nonempty_crop": [
+            [
+              23,
+              14
+            ],
+            [
+              727,
+              746
+            ]
+          ],
+          "empty_margin": 30,
+          "square_rebin_factor": 2,
+          "zero_padding": [
+            0,
+            0
+          ],
+          "rendered_count": 279936,
+          "log_saturation": 3.6375861597263857,
+          "occupied_bins": 66138,
+          "display_label": "Case 1"
+        },
+        {
+          "input": {
+            "label": "54",
+            "source": "results/frontier/shells-54.npz",
+            "key": "histogram",
+            "mode": "histogram"
+          },
+          "input_sha256": "54a09246268d36de8f9b8c0963d36b72fc8394adab6f5346df791dfbd74d5872",
+          "original_shape": [
+            760,
+            760
+          ],
+          "original_count": 279936,
+          "nonempty_crop": [
+            [
+              98,
+              14
+            ],
+            [
+              674,
+              743
+            ]
+          ],
+          "empty_margin": 30,
+          "square_rebin_factor": 2,
+          "zero_padding": [
+            0,
+            1
+          ],
+          "rendered_count": 279936,
+          "log_saturation": 3.828641396489095,
+          "occupied_bins": 54207,
+          "display_label": "Case 54"
+        }
+      ]
+    },
+    {
+      "id": "frontier-linked",
+      "file": "docs/assets/portraits/frontier-linked.png",
+      "sha256": "3b5e513373138415be71183ea46586a89388877ac19b4cadb3cd43e417b0a04b",
+      "panels": [
+        {
+          "input": {
+            "label": "1",
+            "source": "results/frontier/linked-1.npz",
+            "key": "histogram",
+            "mode": "histogram"
+          },
+          "input_sha256": "bf5ef191131bc6a86d117b9fbfb5d64d0d9591b4a6a90dfb416cb5e27b290f33",
+          "original_shape": [
+            760,
+            760
+          ],
+          "original_count": 300132,
+          "nonempty_crop": [
+            [
+              24,
+              14
+            ],
+            [
+              734,
+              740
+            ]
+          ],
+          "empty_margin": 30,
+          "square_rebin_factor": 2,
+          "zero_padding": [
+            0,
+            0
+          ],
+          "rendered_count": 300132,
+          "log_saturation": 4.060443010546419,
+          "occupied_bins": 31034,
+          "display_label": "Case 1"
+        },
+        {
+          "input": {
+            "label": "7",
+            "source": "results/frontier/linked-7.npz",
+            "key": "histogram",
+            "mode": "histogram"
+          },
+          "input_sha256": "83ac639dd791abe816fb45b8039a1d380db081b6845513c85fa084f36a7eefcc",
+          "original_shape": [
+            760,
+            760
+          ],
+          "original_count": 600264,
+          "nonempty_crop": [
+            [
+              18,
+              14
+            ],
+            [
+              745,
+              745
+            ]
+          ],
+          "empty_margin": 30,
+          "square_rebin_factor": 2,
+          "zero_padding": [
+            1,
+            1
+          ],
+          "rendered_count": 600264,
+          "log_saturation": 4.532599493153256,
+          "occupied_bins": 43794,
+          "display_label": "Case 7"
+        }
+      ]
+    },
     {
       "id": "atlas-solenoid",
       "file": "docs/assets/portraits/atlas-solenoid.png",
@@ -4814,6 +4964,306 @@
           "rendered_count": 400000,
           "log_saturation": 4.299935777805266,
           "occupied_bins": 24608,
+          "display_label": "Case 2"
+        }
+      ]
+    },
+    {
+      "id": "frontier-cables",
+      "file": "docs/assets/portraits/frontier-cables.png",
+      "sha256": "d0e098844a10a04d77067fb362c76c88302637374fb9109bb1562869f921f007",
+      "panels": [
+        {
+          "input": {
+            "label": "5",
+            "source": "results/frontier/cables-5.npz",
+            "key": "histogram",
+            "mode": "histogram"
+          },
+          "input_sha256": "de01586524ea0382eb33cb949a4a6d9f5f5dfa45f4292820f9e47c6b48fdbff7",
+          "original_shape": [
+            760,
+            760
+          ],
+          "original_count": 400000,
+          "nonempty_crop": [
+            [
+              29,
+              14
+            ],
+            [
+              723,
+              726
+            ]
+          ],
+          "empty_margin": 29,
+          "square_rebin_factor": 2,
+          "zero_padding": [
+            0,
+            0
+          ],
+          "rendered_count": 400000,
+          "log_saturation": 4.3976025684685975,
+          "occupied_bins": 39487,
+          "display_label": "Case 5"
+        },
+        {
+          "input": {
+            "label": "27",
+            "source": "results/frontier/cables-27.npz",
+            "key": "histogram",
+            "mode": "histogram"
+          },
+          "input_sha256": "c58fe76b353d69653fb96a8bb44bfadebd7fb77e7226ed105e066a9a4ebba2fa",
+          "original_shape": [
+            760,
+            760
+          ],
+          "original_count": 400000,
+          "nonempty_crop": [
+            [
+              29,
+              14
+            ],
+            [
+              730,
+              741
+            ]
+          ],
+          "empty_margin": 30,
+          "square_rebin_factor": 2,
+          "zero_padding": [
+            1,
+            1
+          ],
+          "rendered_count": 400000,
+          "log_saturation": 4.248495242049359,
+          "occupied_bins": 51275,
+          "display_label": "Case 27"
+        }
+      ]
+    },
+    {
+      "id": "frontier-rotor",
+      "file": "docs/assets/portraits/frontier-rotor.png",
+      "sha256": "5333d7932bbb777947a208d2682c6a758e663ca43cc18d42851df62e54c33f38",
+      "panels": [
+        {
+          "input": {
+            "label": "32",
+            "source": "results/frontier/rotor-32.npz",
+            "key": "histogram",
+            "mode": "histogram"
+          },
+          "input_sha256": "bf7dfc9d9b6e77226cb10d4ae9a3b3d27673ea645f959b8a5e25cdfce734d963",
+          "original_shape": [
+            760,
+            760
+          ],
+          "original_count": 400000,
+          "nonempty_crop": [
+            [
+              14,
+              71
+            ],
+            [
+              744,
+              693
+            ]
+          ],
+          "empty_margin": 30,
+          "square_rebin_factor": 2,
+          "zero_padding": [
+            0,
+            0
+          ],
+          "rendered_count": 400000,
+          "log_saturation": 3.9658346359290415,
+          "occupied_bins": 54469,
+          "display_label": "Case 32"
+        },
+        {
+          "input": {
+            "label": "256",
+            "source": "results/frontier/rotor-256.npz",
+            "key": "histogram",
+            "mode": "histogram"
+          },
+          "input_sha256": "26352e403ee3f6cd5b114366c2ea73b1fdf711c9ec95072b363539e2404836c6",
+          "original_shape": [
+            760,
+            760
+          ],
+          "original_count": 400000,
+          "nonempty_crop": [
+            [
+              15,
+              65
+            ],
+            [
+              746,
+              694
+            ]
+          ],
+          "empty_margin": 30,
+          "square_rebin_factor": 2,
+          "zero_padding": [
+            1,
+            1
+          ],
+          "rendered_count": 400000,
+          "log_saturation": 3.5553480614894135,
+          "occupied_bins": 59742,
+          "display_label": "Case 256"
+        }
+      ]
+    },
+    {
+      "id": "frontier-volume",
+      "file": "docs/assets/portraits/frontier-volume.png",
+      "sha256": "750df856d1bb748e60c0b6cfd1b6691c00dd2666ee68b91e05e75c3987dd0b49",
+      "panels": [
+        {
+          "input": {
+            "label": "1",
+            "source": "results/frontier/volume-1.npz",
+            "key": "histogram",
+            "mode": "histogram"
+          },
+          "input_sha256": "a7e00bb43aa94a55b2c51bf4bceb2c1ce3a64ffdb4bd4f2e893102a6a0a4cfc1",
+          "original_shape": [
+            760,
+            760
+          ],
+          "original_count": 320000,
+          "nonempty_crop": [
+            [
+              66,
+              14
+            ],
+            [
+              638,
+              691
+            ]
+          ],
+          "empty_margin": 28,
+          "square_rebin_factor": 1,
+          "zero_padding": [
+            0,
+            0
+          ],
+          "rendered_count": 320000,
+          "log_saturation": 4.222376369262443,
+          "occupied_bins": 67608,
+          "display_label": "Case 1"
+        },
+        {
+          "input": {
+            "label": "2",
+            "source": "results/frontier/volume-2.npz",
+            "key": "histogram",
+            "mode": "histogram"
+          },
+          "input_sha256": "4600565cecd159fb74cdf724aa3afb6ff4582d54efdf43889b06076908fb7c3f",
+          "original_shape": [
+            760,
+            760
+          ],
+          "original_count": 320000,
+          "nonempty_crop": [
+            [
+              66,
+              14
+            ],
+            [
+              638,
+              691
+            ]
+          ],
+          "empty_margin": 28,
+          "square_rebin_factor": 1,
+          "zero_padding": [
+            0,
+            0
+          ],
+          "rendered_count": 320000,
+          "log_saturation": 4.20672969368638,
+          "occupied_bins": 67726,
+          "display_label": "Case 2"
+        }
+      ]
+    },
+    {
+      "id": "frontier-combs",
+      "file": "docs/assets/portraits/frontier-combs.png",
+      "sha256": "ca06cff3894e5e4b3a3ac7482e5f644ef5deb7b11873cc7827b5a72a3e227a63",
+      "panels": [
+        {
+          "input": {
+            "label": "1",
+            "source": "results/frontier/combs-1.npz",
+            "key": "histogram",
+            "mode": "histogram"
+          },
+          "input_sha256": "5ee55089ec0d488caa973e76242fc7a69130193a6d4398a8f930802f3d5ad97c",
+          "original_shape": [
+            760,
+            760
+          ],
+          "original_count": 300000,
+          "nonempty_crop": [
+            [
+              197,
+              14
+            ],
+            [
+              563,
+              746
+            ]
+          ],
+          "empty_margin": 30,
+          "square_rebin_factor": 2,
+          "zero_padding": [
+            0,
+            0
+          ],
+          "rendered_count": 300000,
+          "log_saturation": 6.802012379578024,
+          "occupied_bins": 726,
+          "display_label": "Case 1"
+        },
+        {
+          "input": {
+            "label": "2",
+            "source": "results/frontier/combs-2.npz",
+            "key": "histogram",
+            "mode": "histogram"
+          },
+          "input_sha256": "bab465024006137e97bd4b7a1676e7c208c5d203cfb6bfde7de34b9f112e4a71",
+          "original_shape": [
+            760,
+            760
+          ],
+          "original_count": 300000,
+          "nonempty_crop": [
+            [
+              105,
+              14
+            ],
+            [
+              655,
+              746
+            ]
+          ],
+          "empty_margin": 30,
+          "square_rebin_factor": 2,
+          "zero_padding": [
+            0,
+            0
+          ],
+          "rendered_count": 300000,
+          "log_saturation": 6.71295620067707,
+          "occupied_bins": 732,
           "display_label": "Case 2"
         }
       ]

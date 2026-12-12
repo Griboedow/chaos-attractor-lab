@@ -6,7 +6,7 @@ Consider one fixed Gaussian FastICA input. Of 64 starting directions, **10** ent
 
 ## Which questions changed?
 
-The [earlier register](https://github.com/Griboedow/chaos-attractor-lab/blob/f58442d88a4f01e10bbc09196d9e36be844394cc/docs/attraction-audit.md#case-index) contains 88 groups, sometimes pairing two experiments. Of 31 groups that lacked an attraction result, **eight now have a proved attracting set whose basin includes the archived start**. Seven of the eight have positive entropy on that set. One group can contain more than one shape. In the following table the rates are strict lower bounds in nats per update unless stated otherwise.
+The [earlier register](https://github.com/Griboedow/chaos-attractor-lab/blob/f58442d88a4f01e10bbc09196d9e36be844394cc/docs/attraction-audit.md#case-index) contains 88 groups, sometimes pairing two experiments. Of 31 groups that lacked an attraction result, **twelve now have a proved attracting set whose basin includes the archived start**. Eleven of the twelve have positive entropy on that set. One group can contain more than one shape. In the following table the rates are strict lower bounds in nats per update unless stated otherwise.
 
 | Earlier experiment | New conclusion | What the proof uses |
 | --- | --- | --- |
@@ -18,21 +18,28 @@ The [earlier register](https://github.com/Griboedow/chaos-attractor-lab/blob/f58
 | [Elastomer slider](flow-closures.md#elastomer-slider) | A regular attracting set of positive entropy away from the singular switch | A barrier and five return boxes |
 | [Gaussian FastICA, Cases 204 and 351](return-blocks.md) | Entropy above 0.025 and 0.0263 respectively. All [128 additional starts](return-blocks.md#outcomes-of-the-other-starts) classified. | Two chart grids, antipodal lifts and contraction on sequences |
 | [Domed veil, Case 516308](product-closures.md#domed-veil) | Entropy above 0.0274 and a fixed sink inside the [same trap](projection-closures.md) | A saddle with two return loops and a separate sink |
+| [Posterior circle, Case 29](frontier-projection-return.md) | All 33 starts approach a two-component set with shortest period 50 and entropy above 0.0058188 | A rotating frame and [seven loops](frontier-product-constellation.md) |
+| [Smooth Yogi, Case 39](frontier-optimizer-peak.md) | The autonomous portrait starts in the interior of a connected attracting set with entropy above 0.077 | A peak section and [an expanding Cantor set](frontier-optimizer-crescent.md) |
+| [Nested scrolls, Case 301027](frontier-projection-scroll.md) | Connected trap, entropy above 0.01767, every least period from 1,031 | An angular return and two paths |
+| [Ribbed fans, Case 370279](frontier-projection-scroll.md) | Exactly two components, entropy above 0.0410215 and exactly the even least periods from 8 | A strict separating plane and [eleven loops](frontier-product-constellation.md) |
 
 ### When attraction was already known
 
 * [Four twist maps](return-blocks.md) retain their exact counts of four, five, fourteen and twelve components. Each now has infinitely many periodic points per component and a positive entropy bound.
 * In [Case 653](projection-closures.md) the folded cubic trap contains every least period from 5083. Its entropy exceeds 0.00261.
 * [All three-, four- and five-ring components](annular-interiors.md) contain open disks. A periodic source and a saddle can even have the same least period and the same winding displacement.
-* [Adamax](optimizer-closures.md#entropy-on-the-reset-sheets) has entropy above 0.3485 and 0.05089 on the two global sets. [Two different attracting 68-cycles](optimizer-closures.md#the-two-adamax-sinks) account for 432 of 436 exceptional starts in Case 4099.
+* The three [multiring interiors](frontier-product-rings.md) contain expanding sets. Each attracting set has positive entropy independently of the dynamics between the rings.
+* The [Adamax crown](frontier-optimizer-crown.md) and [wing basin](frontier-optimizer-wing-basin.md) results classify all 32,768 starts for each model, including the four previously undecided outliers.
+* [Smooth knotted cycles and bands](frontier-flow-bands.md) give three further identifications with the pictured motions. A separate [coexistence parameter](frontier-flow-eight.md) gives eight attractors at once.
+* [Four additional twists](frontier-twist.md) have positive entropy. A regular three-cycle coexists with the folded sail.
 
 ### Negative and conditional results
 
-The remaining **23 groups** have an open local attraction question. Several admit definitive results about a different, precisely specified object.
+The remaining **19 groups** have an open local attraction question. Several admit definitive results about a different, precisely specified object.
 
 | Question | Answer |
 | --- | --- |
-| Does uniform expansion of a subsystem certify an attractor? | [Twelve expanding subsystems](product-closures.md#expanding-returns) cannot attract. In eleven, arbitrarily close singular escapes also exclude membership in **any** regular attracting set. |
+| Does uniform expansion of a subsystem certify an attractor? | [Twelve expanding subsystems](product-closures.md#expanding-returns) cannot attract. In [all twelve](frontier-projection-gate.md), arbitrarily close singular escapes also exclude membership in **any** regular attracting set. |
 | Can the whole pictured sheet be connected and regular? | For [six finite-site maps](projection-closures.md#finite-site-obstructions) there is no nonempty connected compact invariant set in the regular domain. Every archived start avoids ties and exact returns forever. |
 | Is the exact step controller attracted to an invariant compact core? | [RK23 and RK45](step-closures.md#why-deterministic-equality-fails) have a strict absorbing block. Allowing both threshold decisions gives an invariant core. Under the deterministic rule **no** compact set invariant with equality attracts all compact subsets of the punctured domain. Local attraction is a different question. |
 | Can both positive Sinkhorn matrices sustain two expanding directions? | [Both](step-closures.md#binary-shifts-in-both-positive-matrices) contain hyperbolic binary shifts with a two-dimensional unstable bundle. These subsystems do not attract. In the separate sparse matrix the [278-step phase slip](step-closures.md#the-278-step-phase-slip) has a certified least period. |
@@ -40,6 +47,8 @@ The remaining **23 groups** have an open local attraction question. Several admi
 | Do two positive growth rates settle hyperchaos? | [Interval bounds](optimizer-closures.md#finite-expansion-after-warmup) certify the signs over 4,096 steps after 10,000 warm-up steps. This leaves the infinite-time rates open. |
 
 ## Reproduction
+
+The commands here replay the first set of proofs. For the later results, also run the [six shape lab suites](reproduction.md#verify-the-shape-lab).
 
 Use Python 3.12 and a C++20 compiler supporting IEEE binary64 with gradual underflow and round-to-nearest. The two grid programs are compiled automatically in temporary directories. Do not enable fast math. The following versions reproduce the interval and sample checks.
 

@@ -6,12 +6,17 @@ A second basin leads to a fixed point. Each of the 33 archived starts is certifi
 to enter one of these two regions. The [Case 516308 and Case 1483 traps](projection-closures.md)
 also contain positive-entropy invariant subsystems.
 
-Case 301027 has positive entropy on a regular invariant subsystem that
-does not itself attract. For twelve further parameter sets there are compact invariant sets with positive
+[Case 301027](frontier-projection-scroll.md) has positive entropy on the
+attracting core reached by the archived start. The
+[new trapped branches in Cases 29 and 370279](frontier-product-constellation.md)
+also give positive entropy. In both of those maps a separate expanding
+set is excluded from all regular attractors.
+
+For the twelve expanding examples in the table there are compact invariant sets with positive
 entropy and **uniform expansion in every direction**. None of these particular
-sets attracts a neighborhood. In eleven cases arbitrarily close initial conditions
+sets attracts a neighborhood. In all twelve cases arbitrarily close initial conditions
 reach a projection singularity in finite time. This also excludes the certified
-points from *any* regular attracting set and its open basin in those eleven maps.
+points from *any* regular attracting set and its open basin in those maps.
 A separate irregular component could still exist. Exact equality between a
 plotted cloud and an invariant set does not follow from these certificates.
 
@@ -24,23 +29,30 @@ plotted cloud and an invariant set does not follow from these certificates.
 | Case 7 | Product | 2, 42 | 0.0541 | 48 |
 | Case 29 | Circle | 6, 306 | 0.00946 | 330 |
 | Case 988 | Product | 1, 6 | 0.2509 | 4 |
-| Case 301027 | Torus, nested scrolls | 10, 103 | 0.01767 | Unresolved |
+| Case 301027 | Torus, nested scrolls | 10, 103 | 0.01767 | Regular trap |
 | Case 370279 | Torus | 7, 224 | 0.01144 | 259 |
 | Case 394727 | Torus | 2, 104 | 0.0279 | 114 |
 | Case 409700 | Affine torus | 2, 462 | 0.00877 | 560 |
 | Case 1291273 | Nearest linked torus | 1, 14 | 0.1436 | 13 |
 | Case 2189166 | Blended linked tori | 1, 141 | 0.0259 | 119 |
-| Case 2298665 | Quadratic shear | 2, 1092 | 0.00434 | Unresolved |
+| [Case 2298665](frontier-projection-gate.md) | Quadratic shear | 2, 1092 | 0.00434 | 1530 |
 | Case 6583985 | Torus | 2, 112 | 0.0264 | 118 |
 | Case 6616162 | Torus | 2, 106 | 0.0275 | 122 |
 
-For every row with lengths $`s,L`$, **every least period** $`L+ks`$
-with integer $`k\ge0`$ occurs. This includes every period from 47 in
-the arches trap and all multiples of five from 75 in the domed veil trap.
+For every row with lengths $`s,L`$, the [exact least periods of its coded
+subsystem](#exact-spectra-of-the-sixteen-subsystems) are $`s,L`$ and
+all $`ms+nL`$ for positive integers $`m,n`$. Thus the arches trap
+has every period from 47 and the domed veil trap has all multiples
+of five from 75. In each row the coded subsystem has exact entropy
+given by $`e^{-sh}+e^{-Lh}=1`$. The decimal bounds in the table
+are strict. An ambient attracting set may also have other periods
+and higher entropy.
 
 The last column counts defined forward steps from **one** certified point in
 the base ball to a state where the next step is undefined. These times do not
-refer to the displayed starts.
+refer to the displayed starts. The Case 29 and Case 370279 rows
+describe the expanding sets. Their other branch graphs and their
+distinct entropy bounds appear in the [trapped-branch study](frontier-product-constellation.md).
 
 ## Exact maps and verification
 
@@ -50,6 +62,11 @@ reads the [branch proposals](../records/product-branches.json) and the original
 parameter files. All tests are strict inequalities in Arb ball arithmetic at
 220 bits, increased to 800 for the cohort iterations. Approximate coordinates
 in the proposals only initialize the enclosures.
+For Case 2298665 also run the [separate singularity verifier](../research/frontier/projection_gate.py)
+as described in the [quadratic shear proof](frontier-projection-gate.md).
+For the exact spectra also run
+`python research/frontier/product_constellation.py` to check short
+phases and saddle determinants.
 
 The product maps use the binary64 levels and parameters from the
 [alphabet cases](../results/product-alphabet/selected-summary.json) and the
@@ -229,8 +246,13 @@ Case 301027 has the same row bounds for 112 boxes. Its two paths from
 box 0 back to 0 pass through boxes 1 to 9, or 10 to 111, respectively.
 The second coordinate of box 63 has a gap exceeding $`0.2`$ from every
 other box. This construction gives positive entropy and **every least
-period from 1031** on a regular invariant subsystem. There is no ambient
-trapping claim for this case.
+period from 1031** on a regular invariant subsystem. The
+[torus return verifier](../research/frontier/projection_scroll.py)
+checks that box 0 lies inside the max-norm neighborhood of radius
+$`2^{-16}`$ about the admitted period-ten seed. Every full coded
+history visits this box arbitrarily far back. The
+[attractor proof](frontier-projection-scroll.md) therefore places
+the subsystem inside the attracting core of the archived run.
 
 ### Why the coded subsystems themselves cannot attract
 
@@ -251,8 +273,8 @@ window with more classes than balls. For all sufficiently large times
 the images of the balls lie in the union of disjoint open neighborhoods
 of the classes. Each connected image meets at most one class, contradicting
 that their union still covers the invariant set. This argument concerns
-only the coded points. The ambient traps in the previous three cases are
-strictly larger.
+only the coded points. The ambient attracting sets in all four cases
+are strictly larger.
 
 ## Expanding returns
 
@@ -345,16 +367,19 @@ ball inside $`K`$, a contradiction.
 
 ## Singular escapes
 
-For the eleven cases with a finite singularity time the verifier first solves
+In eleven cases the original verifier first solves
 $`V(x)=v_*`$ by the inverse test with a singleton target. In particular,
 $`DV(x)`$ is invertible. It then pulls the solution back through the
 specified regular inverse steps of $`F^s`$ to a point $`y\in S`$.
+In Case 2298665 the [additional proof](frontier-projection-gate.md)
+puts such a point in the same base ball with 1,530 regular steps
+before the singular input.
 
 * For products the target is zero. Normalization has different limits
   along distinct rays.
 * For Case 29 the target lies on the vertical axis of the circle.
   Different azimuths give distinct limits.
-* For single and affine tori it lies on the first ring's axis in
+* For single, affine and quadratically sheared tori it lies on the first ring's axis in
   undeformed coordinates. The radial part of the projected position
   has strictly positive length since the tube radius is less than one.
   Approaching from distinct azimuths gives distinct limits.
@@ -377,6 +402,12 @@ The same holds for intermediate images by continuity on finite regular
 prefixes. Every neighborhood of every point of $`K`$ therefore contains
 an initial condition for which forward iteration fails. No such point
 can lie in an open basin requiring all forward iterates to be defined.
+
+The [stronger obstruction](frontier-projection-gate.md#the-obstruction-survives-removal-of-exceptional-starts)
+applies to all twelve cases even if one tests uniform attraction
+only on permanently regular starts. A closed set attracting such
+starts uniformly in a neighborhood of a coded point must contain
+an open neighborhood of a singular input.
 
 ## Entropy from the markers
 
@@ -418,3 +449,58 @@ For $`m\ge1031`$ choose $`1\le b\le10`$ such that $`m-103b`$ is
 divisible by 10. The difference is positive. Repeat $`b`$ long loops
 followed by $`(m-103b)/10`$ short loops and distinguish the unique
 marker gap longer than 103.
+
+## Exact spectra of the sixteen subsystems
+
+For a row with lengths $`s,L`$, take the graph of two loops of these
+lengths sharing one base vertex. When $`s=1`$ the short loop is a
+self-edge. Write $`Y`$ for the coded subsystem in that row. The
+dynamics on the space of all two-sided histories in $`Y`$ are
+conjugate to the shift on bi-infinite graph paths.
+
+The [additional verifier](../research/frontier/product_constellation.py)
+checks that distinct phases of the short loop have max-norm gap
+above 0.06. It compares all pairs among the first $`s`$ boxes in a
+box graph, or among $`S,F(S),\ldots,F^{s-1}(S)`$ in an expanding
+example. The latter enclosures start with the entire coordinate
+cube enclosing $`S`$. At length one this comparison is vacuous.
+The marker and the phase gaps now recover the full path from a
+history as in the [general argument](frontier-product-constellation.md#full-histories-and-markers).
+
+For a box graph the contraction on sequences realizes every path
+uniquely. For an expanding example, at each base time read the right
+infinite sequence of loops to obtain the unique coded point of
+$`K_0`$. Successive choices are consistent by the inverse branch
+identities. Insert the intermediate steps to obtain the orbit.
+Continuity follows from uniform diameter decay of prefix images.
+Every state of $`K`$ occurs in such a history since any future code
+can be extended to the left. Compactness then realizes every full
+history by shifting realizations from successively earlier times,
+as in the box graph case.
+
+The [period and entropy argument](frontier-product-constellation.md#markers-and-periods)
+therefore gives
+
+```math
+\begin{aligned}
+ \mathrm{Per}_{\min}(F|_Y)
+   &=\{s,L\}\cup\{ms+nL:m,n\ge1\},\\
+ h_{\mathrm{top}}(F|_Y)&=h_*,\\
+ \#\mathrm{Fix}(F^j|_Y)&=sN_{j-s}+LN_{j-L}\quad(j\ge1),
+\end{aligned}
+```
+
+with $`N_0=1`$ and $`N_j=0`$ at negative indices. For example the
+Case 1483 subsystem contains every least period from 816. Indeed
+$`5`$ and $`163`$ are coprime. Every integer $`k>5\cdot163`$ has a
+representative $`163n`$ of the same residue modulo five with
+$`1\le n\le5`$, leaving a positive multiple of five.
+
+On the four trapped box graphs the verifier also checks
+$`|\det DF|>0.001`$ on every box. Since finitely many strict row
+bounds hold, a common $`q\lt1`$ satisfies the
+[cone inequalities](frontier-product-constellation.md#uniform-saddle-estimates).
+Every full history in these four subsystems carries a uniformly
+hyperbolic splitting with one expanding direction. In particular
+all their periodic points are saddles. For the other twelve rows
+all three directions expand as shown above.

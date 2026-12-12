@@ -1,5 +1,7 @@
 # Spatial attractor search on 2026-11-21
 
+**Proofs for the archived parameters.** The [linked cycles and bands](frontier-flow-bands.md), [eight coexisting attractors](frontier-flow-eight.md), [regular scrolls and fans](frontier-projection-scroll.md) and [twist entropy](frontier-twist.md) refine the numerical findings below. [Case register](attraction-audit.md#case-index)
+
 Six families of maps and flows produced knotted orbits, nested scrolls and attracting sets with several connected components. A case number identifies a parameter set within one family. Each figure states whether it shows one trajectory, coexisting orbits, or a subset isolated by proof.
 
 - **Experiments.** [Four follow-up results](#four-follow-up-experiments) · [Search counts](#search-totals) · [Extended search](#follow-up-search)
