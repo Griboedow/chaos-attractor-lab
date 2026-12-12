@@ -1,0 +1,8782 @@
+{
+  "schema": 1,
+  "rows": [
+    {
+      "id": "solenoid-01",
+      "name": "Needle and eye",
+      "family": "solenoid",
+      "trial": 10,
+      "params": {
+        "d": 2,
+        "p": 3,
+        "q": 2,
+        "b": 4,
+        "a": 44,
+        "u": 14,
+        "c": 4,
+        "h": 1,
+        "l": 4,
+        "k": 4,
+        "m": 5,
+        "v": 10,
+        "f": 37,
+        "j": 0
+      },
+      "bounds": {
+        "radius": "3/8",
+        "wall": "1/200",
+        "separation": "3/40",
+        "dimension": "5/3"
+      },
+      "entropy": "log 2",
+      "rate": "3/8",
+      "theorem": "Mixing degree-2 solenoid with 1 fixed point and Hausdorff dimension 5/3. Almost every orbit in the tube has this entire set as its omega-limit."
+    },
+    {
+      "id": "solenoid-02",
+      "name": "Woven petals",
+      "family": "solenoid",
+      "trial": 8,
+      "params": {
+        "d": 3,
+        "p": 3,
+        "q": 2,
+        "b": 21,
+        "a": 44,
+        "u": 18,
+        "c": 12,
+        "h": 6,
+        "l": 5,
+        "k": 1,
+        "m": 10,
+        "v": 1,
+        "f": 25,
+        "j": -1
+      },
+      "bounds": {
+        "radius": "1281/5000",
+        "wall": "19/5000",
+        "separation": "1657/7500",
+        "dimension": "5/3"
+      },
+      "entropy": "log 3",
+      "rate": "1281/5000",
+      "theorem": "Mixing degree-3 solenoid with 2 fixed points and Hausdorff dimension 5/3. Almost every orbit in the tube has this entire set as its omega-limit."
+    },
+    {
+      "id": "solenoid-03",
+      "name": "Split chalice",
+      "family": "solenoid",
+      "trial": 11,
+      "params": {
+        "d": 5,
+        "p": 3,
+        "q": 2,
+        "b": 13,
+        "a": 72,
+        "u": 10,
+        "c": 7,
+        "h": 2,
+        "l": 3,
+        "k": -3,
+        "m": 4,
+        "v": 18,
+        "f": 8,
+        "j": 0
+      },
+      "bounds": {
+        "radius": "43/400",
+        "wall": "1/400",
+        "separation": "14929/25000",
+        "dimension": "5/3"
+      },
+      "entropy": "log 5",
+      "rate": "43/400",
+      "theorem": "Mixing degree-5 solenoid with 4 fixed points and Hausdorff dimension 5/3. Almost every orbit in the tube has this entire set as its omega-limit."
+    },
+    {
+      "id": "solenoid-04",
+      "name": "Rippled saddle",
+      "family": "solenoid",
+      "trial": 14,
+      "params": {
+        "d": 6,
+        "p": 3,
+        "q": 2,
+        "b": 12,
+        "a": 21,
+        "u": 42,
+        "c": 28,
+        "h": 4,
+        "l": 3,
+        "k": 1,
+        "m": 7,
+        "v": 29,
+        "f": 19,
+        "j": -4
+      },
+      "bounds": {
+        "radius": "807/10000",
+        "wall": "93/10000",
+        "separation": "797/20000",
+        "dimension": "5/3"
+      },
+      "entropy": "log 6",
+      "rate": "807/10000",
+      "theorem": "Mixing degree-6 solenoid with 5 fixed points and Hausdorff dimension 5/3. Almost every orbit in the tube has this entire set as its omega-limit."
+    },
+    {
+      "id": "solenoid-05",
+      "name": "Tidal ring",
+      "family": "solenoid",
+      "trial": 13,
+      "params": {
+        "d": 7,
+        "p": 3,
+        "q": 2,
+        "b": 36,
+        "a": 29,
+        "u": 0,
+        "c": 62,
+        "h": 8,
+        "l": 1,
+        "k": 1,
+        "m": 25,
+        "v": 13,
+        "f": 43,
+        "j": 2
+      },
+      "bounds": {
+        "radius": "857/10000",
+        "wall": "43/10000",
+        "separation": "119299/1715000",
+        "dimension": "5/3"
+      },
+      "entropy": "log 7",
+      "rate": "857/10000",
+      "theorem": "Mixing degree-7 solenoid with 6 fixed points and Hausdorff dimension 5/3. Almost every orbit in the tube has this entire set as its omega-limit."
+    },
+    {
+      "id": "solenoid-06",
+      "name": "Descending curl",
+      "family": "solenoid",
+      "trial": 10,
+      "params": {
+        "d": 10,
+        "p": 3,
+        "q": 2,
+        "b": 59,
+        "a": 25,
+        "u": 40,
+        "c": 28,
+        "h": 2,
+        "l": 3,
+        "k": 2,
+        "m": 9,
+        "v": 8,
+        "f": 31,
+        "j": 6
+      },
+      "bounds": {
+        "radius": "127/2000",
+        "wall": "13/2000",
+        "separation": "83/4000",
+        "dimension": "5/3"
+      },
+      "entropy": "log 10",
+      "rate": "127/2000",
+      "theorem": "Mixing degree-10 solenoid with 9 fixed points and Hausdorff dimension 5/3. Almost every orbit in the tube has this entire set as its omega-limit."
+    },
+    {
+      "id": "solenoid-07",
+      "name": "Toothed crown",
+      "family": "solenoid",
+      "trial": 3,
+      "params": {
+        "d": 11,
+        "p": 3,
+        "q": 2,
+        "b": 91,
+        "a": 50,
+        "u": 42,
+        "c": 0,
+        "h": 8,
+        "l": 3,
+        "k": -8,
+        "m": 3,
+        "v": 0,
+        "f": 32,
+        "j": 3
+      },
+      "bounds": {
+        "radius": "181/2500",
+        "wall": "19/2500",
+        "separation": "103607/831875",
+        "dimension": "5/3"
+      },
+      "entropy": "log 11",
+      "rate": "181/2500",
+      "theorem": "Mixing degree-11 solenoid with 10 fixed points and Hausdorff dimension 5/3. Almost every orbit in the tube has this entire set as its omega-limit."
+    },
+    {
+      "id": "solenoid-08",
+      "name": "Double bell",
+      "family": "solenoid",
+      "trial": 11,
+      "params": {
+        "d": 13,
+        "p": 3,
+        "q": 2,
+        "b": 44,
+        "a": 31,
+        "u": 52,
+        "c": 13,
+        "h": 4,
+        "l": 3,
+        "k": -4,
+        "m": 38,
+        "v": 22,
+        "f": 58,
+        "j": -7
+      },
+      "bounds": {
+        "radius": "369/10000",
+        "wall": "31/10000",
+        "separation": "747057/10985000",
+        "dimension": "5/3"
+      },
+      "entropy": "log 13",
+      "rate": "369/10000",
+      "theorem": "Mixing degree-13 solenoid with 12 fixed points and Hausdorff dimension 5/3. Almost every orbit in the tube has this entire set as its omega-limit."
+    },
+    {
+      "id": "solenoid-09",
+      "name": "Woven loop",
+      "family": "solenoid",
+      "trial": 6,
+      "params": {
+        "d": 14,
+        "p": 3,
+        "q": 2,
+        "b": 23,
+        "a": 15,
+        "u": 49,
+        "c": 33,
+        "h": 1,
+        "l": 5,
+        "k": -4,
+        "m": 27,
+        "v": 16,
+        "f": 43,
+        "j": 3
+      },
+      "bounds": {
+        "radius": "261/10000",
+        "wall": "39/10000",
+        "separation": "79533/6860000",
+        "dimension": "5/3"
+      },
+      "entropy": "log 14",
+      "rate": "261/10000",
+      "theorem": "Mixing degree-14 solenoid with 13 fixed points and Hausdorff dimension 5/3. Almost every orbit in the tube has this entire set as its omega-limit."
+    },
+    {
+      "id": "solenoid-10",
+      "name": "Open spiral",
+      "family": "solenoid",
+      "trial": 2,
+      "params": {
+        "d": 15,
+        "p": 3,
+        "q": 2,
+        "b": 26,
+        "a": 22,
+        "u": 75,
+        "c": 0,
+        "h": 1,
+        "l": 5,
+        "k": -7,
+        "m": 47,
+        "v": 1,
+        "f": 16,
+        "j": -4
+      },
+      "bounds": {
+        "radius": "61/2500",
+        "wall": "7/1250",
+        "separation": "362/9375",
+        "dimension": "5/3"
+      },
+      "entropy": "log 15",
+      "rate": "61/2500",
+      "theorem": "Mixing degree-15 solenoid with 14 fixed points and Hausdorff dimension 5/3. Almost every orbit in the tube has this entire set as its omega-limit."
+    },
+    {
+      "id": "solenoid-11",
+      "name": "Squared vortex",
+      "family": "solenoid",
+      "trial": 9,
+      "params": {
+        "d": 17,
+        "p": 3,
+        "q": 2,
+        "b": 45,
+        "a": 77,
+        "u": 20,
+        "c": 0,
+        "h": 2,
+        "l": 5,
+        "k": 6,
+        "m": 3,
+        "v": 3,
+        "f": 26,
+        "j": -4
+      },
+      "bounds": {
+        "radius": "1/40",
+        "wall": "1/200",
+        "separation": "5413/24565",
+        "dimension": "5/3"
+      },
+      "entropy": "log 17",
+      "rate": "1/40",
+      "theorem": "Mixing degree-17 solenoid with 16 fixed points and Hausdorff dimension 5/3. Almost every orbit in the tube has this entire set as its omega-limit."
+    },
+    {
+      "id": "solenoid-12",
+      "name": "Pleated collar",
+      "family": "solenoid",
+      "trial": 11,
+      "params": {
+        "d": 19,
+        "p": 3,
+        "q": 2,
+        "b": 6,
+        "a": 42,
+        "u": 11,
+        "c": 45,
+        "h": 9,
+        "l": 2,
+        "k": 1,
+        "m": 34,
+        "v": 29,
+        "f": 40,
+        "j": 1
+      },
+      "bounds": {
+        "radius": "33/2500",
+        "wall": "17/2500",
+        "separation": "453039/4286875",
+        "dimension": "5/3"
+      },
+      "entropy": "log 19",
+      "rate": "33/2500",
+      "theorem": "Mixing degree-19 solenoid with 18 fixed points and Hausdorff dimension 5/3. Almost every orbit in the tube has this entire set as its omega-limit."
+    },
+    {
+      "id": "solenoid-13",
+      "name": "Breaking wave",
+      "family": "solenoid",
+      "trial": 14,
+      "params": {
+        "d": 21,
+        "p": 3,
+        "q": 2,
+        "b": 49,
+        "a": 15,
+        "u": 66,
+        "c": 17,
+        "h": 2,
+        "l": 2,
+        "k": -6,
+        "m": 25,
+        "v": 9,
+        "f": 2,
+        "j": -3
+      },
+      "bounds": {
+        "radius": "189/10000",
+        "wall": "11/10000",
+        "separation": "8423/1715000",
+        "dimension": "5/3"
+      },
+      "entropy": "log 21",
+      "rate": "189/10000",
+      "theorem": "Mixing degree-21 solenoid with 20 fixed points and Hausdorff dimension 5/3. Almost every orbit in the tube has this entire set as its omega-limit."
+    },
+    {
+      "id": "solenoid-14",
+      "name": "Crooked horn",
+      "family": "solenoid",
+      "trial": 5,
+      "params": {
+        "d": 22,
+        "p": 3,
+        "q": 2,
+        "b": 51,
+        "a": 30,
+        "u": 13,
+        "c": 55,
+        "h": 4,
+        "l": 4,
+        "k": 2,
+        "m": 13,
+        "v": 2,
+        "f": 56,
+        "j": -4
+      },
+      "bounds": {
+        "radius": "9/500",
+        "wall": "1/500",
+        "separation": "121293/2662000",
+        "dimension": "5/3"
+      },
+      "entropy": "log 22",
+      "rate": "9/500",
+      "theorem": "Mixing degree-22 solenoid with 21 fixed points and Hausdorff dimension 5/3. Almost every orbit in the tube has this entire set as its omega-limit."
+    },
+    {
+      "id": "solenoid-15",
+      "name": "Finned wheel",
+      "family": "solenoid",
+      "trial": 2,
+      "params": {
+        "d": 23,
+        "p": 3,
+        "q": 2,
+        "b": 7,
+        "a": 24,
+        "u": 14,
+        "c": 60,
+        "h": 4,
+        "l": 5,
+        "k": 4,
+        "m": 48,
+        "v": 5,
+        "f": 13,
+        "j": -4
+      },
+      "bounds": {
+        "radius": "101/10000",
+        "wall": "99/10000",
+        "separation": "2569133/60835000",
+        "dimension": "5/3"
+      },
+      "entropy": "log 23",
+      "rate": "101/10000",
+      "theorem": "Mixing degree-23 solenoid with 22 fixed points and Hausdorff dimension 5/3. Almost every orbit in the tube has this entire set as its omega-limit."
+    },
+    {
+      "id": "solenoid-16",
+      "name": "Treble clef",
+      "family": "solenoid",
+      "trial": 11,
+      "params": {
+        "d": 26,
+        "p": 3,
+        "q": 2,
+        "b": 49,
+        "a": 12,
+        "u": 34,
+        "c": 52,
+        "h": 2,
+        "l": 6,
+        "k": 3,
+        "m": 67,
+        "v": 26,
+        "f": 60,
+        "j": 5
+      },
+      "bounds": {
+        "radius": "69/5000",
+        "wall": "31/5000",
+        "separation": "339/10985000",
+        "dimension": "5/3"
+      },
+      "entropy": "log 26",
+      "rate": "69/5000",
+      "theorem": "Mixing degree-26 solenoid with 25 fixed points and Hausdorff dimension 5/3. Almost every orbit in the tube has this entire set as its omega-limit."
+    },
+    {
+      "id": "solenoid-17",
+      "name": "Crossed wings",
+      "family": "solenoid",
+      "trial": 6,
+      "params": {
+        "d": 29,
+        "p": 3,
+        "q": 2,
+        "b": 51,
+        "a": 12,
+        "u": 0,
+        "c": 86,
+        "h": 6,
+        "l": 3,
+        "k": 7,
+        "m": 107,
+        "v": 26,
+        "f": 47,
+        "j": 4
+      },
+      "bounds": {
+        "radius": "119/10000",
+        "wall": "81/10000",
+        "separation": "119909/121945000",
+        "dimension": "5/3"
+      },
+      "entropy": "log 29",
+      "rate": "119/10000",
+      "theorem": "Mixing degree-29 solenoid with 28 fixed points and Hausdorff dimension 5/3. Almost every orbit in the tube has this entire set as its omega-limit."
+    },
+    {
+      "id": "solenoid-18",
+      "name": "Fluted mask",
+      "family": "solenoid",
+      "trial": 7,
+      "params": {
+        "d": 30,
+        "p": 3,
+        "q": 2,
+        "b": 81,
+        "a": 46,
+        "u": 31,
+        "c": 21,
+        "h": 8,
+        "l": 3,
+        "k": 3,
+        "m": 31,
+        "v": 13,
+        "f": 5,
+        "j": -2
+      },
+      "bounds": {
+        "radius": "149/10000",
+        "wall": "51/10000",
+        "separation": "9307/150000",
+        "dimension": "5/3"
+      },
+      "entropy": "log 30",
+      "rate": "149/10000",
+      "theorem": "Mixing degree-30 solenoid with 29 fixed points and Hausdorff dimension 5/3. Almost every orbit in the tube has this entire set as its omega-limit."
+    },
+    {
+      "id": "solenoid-19",
+      "name": "Folded heart",
+      "family": "solenoid",
+      "trial": 2,
+      "params": {
+        "d": 31,
+        "p": 3,
+        "q": 2,
+        "b": 29,
+        "a": 17,
+        "u": 0,
+        "c": 82,
+        "h": 10,
+        "l": 6,
+        "k": 2,
+        "m": 34,
+        "v": 23,
+        "f": 50,
+        "j": -5
+      },
+      "bounds": {
+        "radius": "17/2000",
+        "wall": "3/2000",
+        "separation": "472243/29791000",
+        "dimension": "5/3"
+      },
+      "entropy": "log 31",
+      "rate": "17/2000",
+      "theorem": "Mixing degree-31 solenoid with 30 fixed points and Hausdorff dimension 5/3. Almost every orbit in the tube has this entire set as its omega-limit."
+    },
+    {
+      "id": "solenoid-20",
+      "name": "Fan shell",
+      "family": "solenoid",
+      "trial": 12,
+      "params": {
+        "d": 33,
+        "p": 3,
+        "q": 2,
+        "b": 68,
+        "a": 95,
+        "u": 0,
+        "c": 3,
+        "h": 4,
+        "l": 2,
+        "k": -2,
+        "m": 50,
+        "v": 0,
+        "f": 31,
+        "j": 3
+      },
+      "bounds": {
+        "radius": "23/2000",
+        "wall": "17/2000",
+        "separation": "596911/3993000",
+        "dimension": "5/3"
+      },
+      "entropy": "log 33",
+      "rate": "23/2000",
+      "theorem": "Mixing degree-33 solenoid with 32 fixed points and Hausdorff dimension 5/3. Almost every orbit in the tube has this entire set as its omega-limit."
+    },
+    {
+      "id": "solenoid-21",
+      "name": "Wave bridge",
+      "family": "solenoid",
+      "trial": 15,
+      "params": {
+        "d": 34,
+        "p": 3,
+        "q": 2,
+        "b": 46,
+        "a": 11,
+        "u": 52,
+        "c": 36,
+        "h": 3,
+        "l": 5,
+        "k": 2,
+        "m": 105,
+        "v": 27,
+        "f": 54,
+        "j": 4
+      },
+      "bounds": {
+        "radius": "89/10000",
+        "wall": "11/10000",
+        "separation": "155897/98260000",
+        "dimension": "5/3"
+      },
+      "entropy": "log 34",
+      "rate": "89/10000",
+      "theorem": "Mixing degree-34 solenoid with 33 fixed points and Hausdorff dimension 5/3. Almost every orbit in the tube has this entire set as its omega-limit."
+    },
+    {
+      "id": "solenoid-22",
+      "name": "Twin trumpets",
+      "family": "solenoid",
+      "trial": 0,
+      "params": {
+        "d": 35,
+        "p": 3,
+        "q": 2,
+        "b": 49,
+        "a": 14,
+        "u": 68,
+        "c": 17,
+        "h": 4,
+        "l": 3,
+        "k": 4,
+        "m": 107,
+        "v": 6,
+        "f": 43,
+        "j": -2
+      },
+      "bounds": {
+        "radius": "11/1250",
+        "wall": "3/2500",
+        "separation": "1951/306250",
+        "dimension": "5/3"
+      },
+      "entropy": "log 35",
+      "rate": "11/1250",
+      "theorem": "Mixing degree-35 solenoid with 34 fixed points and Hausdorff dimension 5/3. Almost every orbit in the tube has this entire set as its omega-limit."
+    },
+    {
+      "id": "solenoid-23",
+      "name": "Spiked wreath",
+      "family": "solenoid",
+      "trial": 6,
+      "params": {
+        "d": 37,
+        "p": 3,
+        "q": 2,
+        "b": 19,
+        "a": 21,
+        "u": 31,
+        "c": 47,
+        "h": 10,
+        "l": 5,
+        "k": 1,
+        "m": 19,
+        "v": 3,
+        "f": 3,
+        "j": 7
+      },
+      "bounds": {
+        "radius": "29/5000",
+        "wall": "21/5000",
+        "separation": "709672/31658125",
+        "dimension": "5/3"
+      },
+      "entropy": "log 37",
+      "rate": "29/5000",
+      "theorem": "Mixing degree-37 solenoid with 36 fixed points and Hausdorff dimension 5/3. Almost every orbit in the tube has this entire set as its omega-limit."
+    },
+    {
+      "id": "solenoid-24",
+      "name": "Beaded garland",
+      "family": "solenoid",
+      "trial": 4,
+      "params": {
+        "d": 38,
+        "p": 3,
+        "q": 2,
+        "b": 47,
+        "a": 10,
+        "u": 35,
+        "c": 54,
+        "h": 9,
+        "l": 1,
+        "k": 2,
+        "m": 63,
+        "v": 24,
+        "f": 15,
+        "j": 0
+      },
+      "bounds": {
+        "radius": "77/10000",
+        "wall": "23/10000",
+        "separation": "25589/68590000",
+        "dimension": "5/3"
+      },
+      "entropy": "log 38",
+      "rate": "77/10000",
+      "theorem": "Mixing degree-38 solenoid with 37 fixed points and Hausdorff dimension 5/3. Almost every orbit in the tube has this entire set as its omega-limit."
+    },
+    {
+      "id": "graph-01",
+      "name": "Pearl cascade",
+      "family": "graph",
+      "params": {
+        "t": 3,
+        "a": 9,
+        "b": 1,
+        "d": 2,
+        "h": 2,
+        "f": 3,
+        "c": 4,
+        "p": 2,
+        "r": 52,
+        "e": 7
+      },
+      "trial": 7,
+      "bounds": {
+        "wall": "3/125",
+        "roughness": "181/625",
+        "fixed": 1,
+        "ripple": "21/625",
+        "radius_min": "11/200",
+        "axis_margin": "31/200"
+      },
+      "rate": "13/25",
+      "entropy": "log L, L = (3 + √5)/2",
+      "theorem": "A mixing attracting torus with 1 fixed point and box dimension 3 + log(13/25)/log L. The whole surface is the attractor."
+    },
+    {
+      "id": "graph-02",
+      "name": "Soft keel",
+      "family": "graph",
+      "params": {
+        "t": 4,
+        "a": 2,
+        "b": 1,
+        "d": 3,
+        "h": 2,
+        "f": 0,
+        "c": 7,
+        "p": 3,
+        "r": 32,
+        "e": 17
+      },
+      "trial": 4,
+      "bounds": {
+        "wall": "17/500",
+        "roughness": "111/625",
+        "fixed": 2,
+        "ripple": "289/2500",
+        "radius_min": "11/200",
+        "axis_margin": "31/200"
+      },
+      "rate": "8/25",
+      "entropy": "log L, L = (4 + √12)/2",
+      "theorem": "A mixing attracting torus with 2 fixed points and box dimension 3 + log(8/25)/log L. The whole surface is the attractor."
+    },
+    {
+      "id": "graph-03",
+      "name": "Conch",
+      "family": "graph",
+      "params": {
+        "t": 5,
+        "a": 2,
+        "b": 1,
+        "d": 4,
+        "h": 1,
+        "f": 6,
+        "c": 2,
+        "p": 3,
+        "r": 39,
+        "e": 6
+      },
+      "trial": 6,
+      "bounds": {
+        "wall": "61/2000",
+        "roughness": "7979/10000",
+        "fixed": 3,
+        "ripple": "183/5000",
+        "radius_min": "11/200",
+        "axis_margin": "31/200"
+      },
+      "rate": "39/100",
+      "entropy": "log L, L = (5 + √21)/2",
+      "theorem": "A mixing attracting torus with 3 fixed points and box dimension 3 + log(39/100)/log L. The whole surface is the attractor."
+    },
+    {
+      "id": "graph-04",
+      "name": "Clover valve",
+      "family": "graph",
+      "params": {
+        "t": 6,
+        "a": 5,
+        "b": 0,
+        "d": 1,
+        "h": 1,
+        "f": 6,
+        "c": 1,
+        "p": 1,
+        "r": 36,
+        "e": 16
+      },
+      "trial": 0,
+      "bounds": {
+        "wall": "4/125",
+        "roughness": "644/625",
+        "fixed": 4,
+        "ripple": "64/625",
+        "radius_min": "11/200",
+        "axis_margin": "31/200"
+      },
+      "rate": "9/25",
+      "entropy": "log L, L = (6 + √32)/2",
+      "theorem": "A mixing attracting torus with 4 fixed points and box dimension 3 + log(9/25)/log L. The whole surface is the attractor."
+    },
+    {
+      "id": "graph-05",
+      "name": "Split gear",
+      "family": "graph",
+      "params": {
+        "t": 7,
+        "a": 8,
+        "b": 0,
+        "d": 0,
+        "h": 4,
+        "f": 4,
+        "c": 2,
+        "p": 5,
+        "r": 32,
+        "e": 5
+      },
+      "trial": 7,
+      "bounds": {
+        "wall": "17/500",
+        "roughness": "711/625",
+        "fixed": 5,
+        "ripple": "17/500",
+        "radius_min": "11/200",
+        "axis_margin": "31/200"
+      },
+      "rate": "8/25",
+      "entropy": "log L, L = (7 + √45)/2",
+      "theorem": "A mixing attracting torus with 5 fixed points and box dimension 3 + log(8/25)/log L. The whole surface is the attractor."
+    },
+    {
+      "id": "graph-06",
+      "name": "Lone turret",
+      "family": "graph",
+      "params": {
+        "t": 8,
+        "a": 3,
+        "b": 0,
+        "d": 7,
+        "h": 1,
+        "f": 1,
+        "c": 9,
+        "p": 4,
+        "r": 54,
+        "e": 5
+      },
+      "trial": 5,
+      "bounds": {
+        "wall": "23/1000",
+        "roughness": "7571/2500",
+        "fixed": 6,
+        "ripple": "23/1000",
+        "radius_min": "11/200",
+        "axis_margin": "31/200"
+      },
+      "rate": "27/50",
+      "entropy": "log L, L = (8 + √60)/2",
+      "theorem": "A mixing attracting torus with 6 fixed points and box dimension 3 + log(27/50)/log L. The whole surface is the attractor."
+    },
+    {
+      "id": "graph-07",
+      "name": "Scallop",
+      "family": "graph",
+      "params": {
+        "t": 9,
+        "a": 6,
+        "b": 1,
+        "d": 3,
+        "h": 0,
+        "f": 9,
+        "c": 8,
+        "p": 3,
+        "r": 45,
+        "e": 10
+      },
+      "trial": 3,
+      "bounds": {
+        "wall": "11/400",
+        "roughness": "1139/400",
+        "fixed": 7,
+        "ripple": "11/200",
+        "radius_min": "11/200",
+        "axis_margin": "31/200"
+      },
+      "rate": "9/20",
+      "entropy": "log L, L = (9 + √77)/2",
+      "theorem": "A mixing attracting torus with 7 fixed points and box dimension 3 + log(9/20)/log L. The whole surface is the attractor."
+    },
+    {
+      "id": "graph-08",
+      "name": "Sling",
+      "family": "graph",
+      "params": {
+        "t": 10,
+        "a": 1,
+        "b": 0,
+        "d": 1,
+        "h": 1,
+        "f": 1,
+        "c": 8,
+        "p": 6,
+        "r": 46,
+        "e": 5
+      },
+      "trial": 2,
+      "bounds": {
+        "wall": "27/1000",
+        "roughness": "8471/2500",
+        "fixed": 8,
+        "ripple": "27/1000",
+        "radius_min": "11/200",
+        "axis_margin": "31/200"
+      },
+      "rate": "23/50",
+      "entropy": "log L, L = (10 + √96)/2",
+      "theorem": "A mixing attracting torus with 8 fixed points and box dimension 3 + log(23/50)/log L. The whole surface is the attractor."
+    },
+    {
+      "id": "graph-09",
+      "name": "Broken arch",
+      "family": "graph",
+      "params": {
+        "t": 11,
+        "a": 2,
+        "b": 0,
+        "d": 1,
+        "h": 4,
+        "f": 3,
+        "c": 6,
+        "p": 7,
+        "r": 32,
+        "e": 11
+      },
+      "trial": 5,
+      "bounds": {
+        "wall": "17/500",
+        "roughness": "1511/625",
+        "fixed": 9,
+        "ripple": "187/2500",
+        "radius_min": "11/200",
+        "axis_margin": "31/200"
+      },
+      "rate": "8/25",
+      "entropy": "log L, L = (11 + √117)/2",
+      "theorem": "A mixing attracting torus with 9 fixed points and box dimension 3 + log(8/25)/log L. The whole surface is the attractor."
+    },
+    {
+      "id": "graph-10",
+      "name": "Three chambers",
+      "family": "graph",
+      "params": {
+        "t": 12,
+        "a": 3,
+        "b": 0,
+        "d": 8,
+        "h": 2,
+        "f": 6,
+        "c": 1,
+        "p": 1,
+        "r": 37,
+        "e": 16
+      },
+      "trial": 3,
+      "bounds": {
+        "wall": "63/2000",
+        "roughness": "33031/10000",
+        "fixed": 10,
+        "ripple": "63/625",
+        "radius_min": "11/200",
+        "axis_margin": "31/200"
+      },
+      "rate": "37/100",
+      "entropy": "log L, L = (12 + √140)/2",
+      "theorem": "A mixing attracting torus with 10 fixed points and box dimension 3 + log(37/100)/log L. The whole surface is the attractor."
+    },
+    {
+      "id": "graph-11",
+      "name": "Corner fins",
+      "family": "graph",
+      "params": {
+        "t": 13,
+        "a": 3,
+        "b": 2,
+        "d": 0,
+        "h": 2,
+        "f": 6,
+        "c": 8,
+        "p": 6,
+        "r": 47,
+        "e": 9
+      },
+      "trial": 1,
+      "bounds": {
+        "wall": "53/2000",
+        "roughness": "48891/10000",
+        "fixed": 11,
+        "ripple": "477/10000",
+        "radius_min": "11/200",
+        "axis_margin": "31/200"
+      },
+      "rate": "47/100",
+      "entropy": "log L, L = (13 + √165)/2",
+      "theorem": "A mixing attracting torus with 11 fixed points and box dimension 3 + log(47/100)/log L. The whole surface is the attractor."
+    },
+    {
+      "id": "graph-12",
+      "name": "Coiled ram",
+      "family": "graph",
+      "params": {
+        "t": 14,
+        "a": 7,
+        "b": 2,
+        "d": 5,
+        "h": 1,
+        "f": 4,
+        "c": 6,
+        "p": 1,
+        "r": 32,
+        "e": 10
+      },
+      "trial": 2,
+      "bounds": {
+        "wall": "17/500",
+        "roughness": "2111/625",
+        "fixed": 12,
+        "ripple": "17/250",
+        "radius_min": "11/200",
+        "axis_margin": "31/200"
+      },
+      "rate": "8/25",
+      "entropy": "log L, L = (14 + √192)/2",
+      "theorem": "A mixing attracting torus with 12 fixed points and box dimension 3 + log(8/25)/log L. The whole surface is the attractor."
+    },
+    {
+      "id": "graph-13",
+      "name": "Ruffle",
+      "family": "graph",
+      "params": {
+        "t": 15,
+        "a": 6,
+        "b": 0,
+        "d": 6,
+        "h": 4,
+        "f": 9,
+        "c": 2,
+        "p": 2,
+        "r": 51,
+        "e": 17
+      },
+      "trial": 2,
+      "bounds": {
+        "wall": "49/2000",
+        "roughness": "63899/10000",
+        "fixed": 13,
+        "ripple": "833/10000",
+        "radius_min": "11/200",
+        "axis_margin": "31/200"
+      },
+      "rate": "51/100",
+      "entropy": "log L, L = (15 + √221)/2",
+      "theorem": "A mixing attracting torus with 13 fixed points and box dimension 3 + log(51/100)/log L. The whole surface is the attractor."
+    },
+    {
+      "id": "graph-14",
+      "name": "Twisted blossom",
+      "family": "graph",
+      "params": {
+        "t": 16,
+        "a": 11,
+        "b": 3,
+        "d": 4,
+        "h": 3,
+        "f": 9,
+        "c": 4,
+        "p": 1,
+        "r": 32,
+        "e": 16
+      },
+      "trial": 1,
+      "bounds": {
+        "wall": "17/500",
+        "roughness": "2511/625",
+        "fixed": 14,
+        "ripple": "68/625",
+        "radius_min": "11/200",
+        "axis_margin": "31/200"
+      },
+      "rate": "8/25",
+      "entropy": "log L, L = (16 + √252)/2",
+      "theorem": "A mixing attracting torus with 14 fixed points and box dimension 3 + log(8/25)/log L. The whole surface is the attractor."
+    },
+    {
+      "id": "graph-15",
+      "name": "Saddle teeth",
+      "family": "graph",
+      "params": {
+        "t": 17,
+        "a": 6,
+        "b": 0,
+        "d": 8,
+        "h": -1,
+        "f": 8,
+        "c": 8,
+        "p": 2,
+        "r": 32,
+        "e": 12
+      },
+      "trial": 5,
+      "bounds": {
+        "wall": "17/500",
+        "roughness": "2711/625",
+        "fixed": 15,
+        "ripple": "51/625",
+        "radius_min": "11/200",
+        "axis_margin": "31/200"
+      },
+      "rate": "8/25",
+      "entropy": "log L, L = (17 + √285)/2",
+      "theorem": "A mixing attracting torus with 15 fixed points and box dimension 3 + log(8/25)/log L. The whole surface is the attractor."
+    },
+    {
+      "id": "graph-16",
+      "name": "Radial comb",
+      "family": "graph",
+      "params": {
+        "t": 18,
+        "a": 10,
+        "b": 0,
+        "d": 1,
+        "h": 3,
+        "f": 1,
+        "c": 6,
+        "p": 5,
+        "r": 32,
+        "e": 7
+      },
+      "trial": 4,
+      "bounds": {
+        "wall": "17/500",
+        "roughness": "2911/625",
+        "fixed": 16,
+        "ripple": "119/2500",
+        "radius_min": "11/200",
+        "axis_margin": "31/200"
+      },
+      "rate": "8/25",
+      "entropy": "log L, L = (18 + √320)/2",
+      "theorem": "A mixing attracting torus with 16 fixed points and box dimension 3 + log(8/25)/log L. The whole surface is the attractor."
+    },
+    {
+      "id": "graph-17",
+      "name": "Thorn bow",
+      "family": "graph",
+      "params": {
+        "t": 19,
+        "a": 5,
+        "b": 1,
+        "d": 5,
+        "h": 0,
+        "f": 3,
+        "c": 5,
+        "p": 5,
+        "r": 32,
+        "e": 9
+      },
+      "trial": 5,
+      "bounds": {
+        "wall": "17/500",
+        "roughness": "3111/625",
+        "fixed": 17,
+        "ripple": "153/2500",
+        "radius_min": "11/200",
+        "axis_margin": "31/200"
+      },
+      "rate": "8/25",
+      "entropy": "log L, L = (19 + √357)/2",
+      "theorem": "A mixing attracting torus with 17 fixed points and box dimension 3 + log(8/25)/log L. The whole surface is the attractor."
+    },
+    {
+      "id": "graph-18",
+      "name": "Double cuff",
+      "family": "graph",
+      "params": {
+        "t": 20,
+        "a": 1,
+        "b": 1,
+        "d": 8,
+        "h": 0,
+        "f": 11,
+        "c": 1,
+        "p": 2,
+        "r": 35,
+        "e": 17
+      },
+      "trial": 1,
+      "bounds": {
+        "wall": "13/400",
+        "roughness": "2351/400",
+        "fixed": 18,
+        "ripple": "221/2000",
+        "radius_min": "11/200",
+        "axis_margin": "31/200"
+      },
+      "rate": "7/20",
+      "entropy": "log L, L = (20 + √396)/2",
+      "theorem": "A mixing attracting torus with 18 fixed points and box dimension 3 + log(7/20)/log L. The whole surface is the attractor."
+    },
+    {
+      "id": "graph-19",
+      "name": "Square window",
+      "family": "graph",
+      "params": {
+        "t": 21,
+        "a": 4,
+        "b": 0,
+        "d": 4,
+        "h": 1,
+        "f": 1,
+        "c": 2,
+        "p": 4,
+        "r": 32,
+        "e": 7
+      },
+      "trial": 1,
+      "bounds": {
+        "wall": "17/500",
+        "roughness": "3511/625",
+        "fixed": 19,
+        "ripple": "119/2500",
+        "radius_min": "11/200",
+        "axis_margin": "31/200"
+      },
+      "rate": "8/25",
+      "entropy": "log L, L = (21 + √437)/2",
+      "theorem": "A mixing attracting torus with 19 fixed points and box dimension 3 + log(8/25)/log L. The whole surface is the attractor."
+    },
+    {
+      "id": "graph-20",
+      "name": "Bell skirt",
+      "family": "graph",
+      "params": {
+        "t": 22,
+        "a": 4,
+        "b": 2,
+        "d": 6,
+        "h": 0,
+        "f": 6,
+        "c": 6,
+        "p": 1,
+        "r": 58,
+        "e": 9
+      },
+      "trial": 4,
+      "bounds": {
+        "wall": "21/1000",
+        "roughness": "28559/2500",
+        "fixed": 20,
+        "ripple": "189/5000",
+        "radius_min": "11/200",
+        "axis_margin": "31/200"
+      },
+      "rate": "29/50",
+      "entropy": "log L, L = (22 + √480)/2",
+      "theorem": "A mixing attracting torus with 20 fixed points and box dimension 3 + log(29/50)/log L. The whole surface is the attractor."
+    },
+    {
+      "id": "graph-21",
+      "name": "Spool",
+      "family": "graph",
+      "params": {
+        "t": 23,
+        "a": 4,
+        "b": 0,
+        "d": 8,
+        "h": -1,
+        "f": 0,
+        "c": 6,
+        "p": 1,
+        "r": 44,
+        "e": 7
+      },
+      "trial": 3,
+      "bounds": {
+        "wall": "7/250",
+        "roughness": "5579/625",
+        "fixed": 21,
+        "ripple": "49/1250",
+        "radius_min": "11/200",
+        "axis_margin": "31/200"
+      },
+      "rate": "11/25",
+      "entropy": "log L, L = (23 + √525)/2",
+      "theorem": "A mixing attracting torus with 21 fixed points and box dimension 3 + log(11/25)/log L. The whole surface is the attractor."
+    },
+    {
+      "id": "graph-22",
+      "name": "Rolled lip",
+      "family": "graph",
+      "params": {
+        "t": 24,
+        "a": 1,
+        "b": 0,
+        "d": 0,
+        "h": 3,
+        "f": 1,
+        "c": 5,
+        "p": 1,
+        "r": 55,
+        "e": 17
+      },
+      "trial": 1,
+      "bounds": {
+        "wall": "9/400",
+        "roughness": "4759/400",
+        "fixed": 22,
+        "ripple": "153/2000",
+        "radius_min": "11/200",
+        "axis_margin": "31/200"
+      },
+      "rate": "11/20",
+      "entropy": "log L, L = (24 + √572)/2",
+      "theorem": "A mixing attracting torus with 22 fixed points and box dimension 3 + log(11/20)/log L. The whole surface is the attractor."
+    },
+    {
+      "id": "graph-23",
+      "name": "Spurred crescent",
+      "family": "graph",
+      "params": {
+        "t": 25,
+        "a": 5,
+        "b": 1,
+        "d": 6,
+        "h": 0,
+        "f": 11,
+        "c": 7,
+        "p": 5,
+        "r": 55,
+        "e": 15
+      },
+      "trial": 0,
+      "bounds": {
+        "wall": "9/400",
+        "roughness": "4979/400",
+        "fixed": 23,
+        "ripple": "27/400",
+        "radius_min": "11/200",
+        "axis_margin": "31/200"
+      },
+      "rate": "11/20",
+      "entropy": "log L, L = (25 + √621)/2",
+      "theorem": "A mixing attracting torus with 23 fixed points and box dimension 3 + log(11/20)/log L. The whole surface is the attractor."
+    },
+    {
+      "id": "graph-24",
+      "name": "Swallowtail",
+      "family": "graph",
+      "params": {
+        "t": 26,
+        "a": 4,
+        "b": 2,
+        "d": 2,
+        "h": 3,
+        "f": 3,
+        "c": 9,
+        "p": 3,
+        "r": 51,
+        "e": 8
+      },
+      "trial": 6,
+      "bounds": {
+        "wall": "49/2000",
+        "roughness": "119999/10000",
+        "fixed": 24,
+        "ripple": "49/1250",
+        "radius_min": "11/200",
+        "axis_margin": "31/200"
+      },
+      "rate": "51/100",
+      "entropy": "log L, L = (26 + √672)/2",
+      "theorem": "A mixing attracting torus with 24 fixed points and box dimension 3 + log(51/100)/log L. The whole surface is the attractor."
+    },
+    {
+      "id": "lace-01",
+      "name": "Split frame",
+      "family": "lace",
+      "trial": 137,
+      "params": {
+        "m": 9,
+        "digits": [
+          [
+            0,
+            4,
+            4
+          ],
+          [
+            1,
+            3,
+            2
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            1,
+            4,
+            4
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            2,
+            3,
+            2
+          ],
+          [
+            2,
+            4,
+            1
+          ],
+          [
+            3,
+            4,
+            1
+          ],
+          [
+            3,
+            5,
+            1
+          ],
+          [
+            3,
+            6,
+            1
+          ],
+          [
+            4,
+            0,
+            4
+          ],
+          [
+            4,
+            1,
+            4
+          ],
+          [
+            4,
+            1,
+            5
+          ],
+          [
+            4,
+            1,
+            6
+          ],
+          [
+            4,
+            1,
+            7
+          ],
+          [
+            4,
+            2,
+            4
+          ],
+          [
+            4,
+            2,
+            7
+          ],
+          [
+            4,
+            3,
+            4
+          ],
+          [
+            4,
+            4,
+            0
+          ],
+          [
+            4,
+            4,
+            1
+          ],
+          [
+            4,
+            4,
+            4
+          ],
+          [
+            4,
+            4,
+            7
+          ],
+          [
+            4,
+            4,
+            8
+          ],
+          [
+            4,
+            5,
+            4
+          ],
+          [
+            4,
+            6,
+            1
+          ],
+          [
+            4,
+            6,
+            4
+          ],
+          [
+            4,
+            7,
+            1
+          ],
+          [
+            4,
+            7,
+            2
+          ],
+          [
+            4,
+            7,
+            3
+          ],
+          [
+            4,
+            7,
+            4
+          ],
+          [
+            4,
+            8,
+            4
+          ],
+          [
+            5,
+            2,
+            7
+          ],
+          [
+            5,
+            3,
+            7
+          ],
+          [
+            5,
+            4,
+            7
+          ],
+          [
+            6,
+            4,
+            7
+          ],
+          [
+            6,
+            5,
+            6
+          ],
+          [
+            6,
+            5,
+            7
+          ],
+          [
+            7,
+            4,
+            4
+          ],
+          [
+            7,
+            5,
+            4
+          ],
+          [
+            7,
+            5,
+            5
+          ],
+          [
+            7,
+            5,
+            6
+          ],
+          [
+            8,
+            4,
+            4
+          ]
+        ]
+      },
+      "bounds": {
+        "branches": 43,
+        "edges": 42,
+        "cycles": 0,
+        "rate_upper": "285/1000",
+        "dimension": "1 + log(43)/log(9)",
+        "dimension_milli_floor": 2711
+      },
+      "entropy": "log 43",
+      "rate": "285/1000",
+      "theorem": "Mixing suspension with Hausdorff dimension 1 + log(43)/log(9). The whole attractor is contractible. The plot shows the central section."
+    },
+    {
+      "id": "lace-02",
+      "name": "Box kite",
+      "family": "lace",
+      "trial": 526,
+      "params": {
+        "m": 9,
+        "digits": [
+          [
+            0,
+            4,
+            4
+          ],
+          [
+            1,
+            4,
+            4
+          ],
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            1,
+            4,
+            6
+          ],
+          [
+            1,
+            4,
+            7
+          ],
+          [
+            2,
+            4,
+            4
+          ],
+          [
+            2,
+            4,
+            7
+          ],
+          [
+            3,
+            4,
+            4
+          ],
+          [
+            3,
+            4,
+            7
+          ],
+          [
+            4,
+            0,
+            4
+          ],
+          [
+            4,
+            1,
+            4
+          ],
+          [
+            4,
+            1,
+            5
+          ],
+          [
+            4,
+            1,
+            6
+          ],
+          [
+            4,
+            1,
+            7
+          ],
+          [
+            4,
+            2,
+            4
+          ],
+          [
+            4,
+            2,
+            7
+          ],
+          [
+            4,
+            3,
+            4
+          ],
+          [
+            4,
+            3,
+            7
+          ],
+          [
+            4,
+            4,
+            0
+          ],
+          [
+            4,
+            4,
+            1
+          ],
+          [
+            4,
+            4,
+            2
+          ],
+          [
+            4,
+            4,
+            3
+          ],
+          [
+            4,
+            4,
+            4
+          ],
+          [
+            4,
+            4,
+            7
+          ],
+          [
+            4,
+            4,
+            8
+          ],
+          [
+            4,
+            5,
+            4
+          ],
+          [
+            4,
+            5,
+            7
+          ],
+          [
+            4,
+            6,
+            4
+          ],
+          [
+            4,
+            6,
+            7
+          ],
+          [
+            4,
+            7,
+            4
+          ],
+          [
+            4,
+            7,
+            5
+          ],
+          [
+            4,
+            7,
+            6
+          ],
+          [
+            4,
+            7,
+            7
+          ],
+          [
+            4,
+            8,
+            4
+          ],
+          [
+            5,
+            4,
+            4
+          ],
+          [
+            5,
+            4,
+            7
+          ],
+          [
+            6,
+            4,
+            4
+          ],
+          [
+            6,
+            4,
+            7
+          ],
+          [
+            7,
+            4,
+            4
+          ],
+          [
+            7,
+            4,
+            5
+          ],
+          [
+            7,
+            4,
+            6
+          ],
+          [
+            7,
+            4,
+            7
+          ],
+          [
+            8,
+            4,
+            4
+          ]
+        ]
+      },
+      "bounds": {
+        "branches": 43,
+        "edges": 45,
+        "cycles": 3,
+        "rate_upper": "285/1000",
+        "dimension": "1 + log(43)/log(9)",
+        "dimension_milli_floor": 2711
+      },
+      "entropy": "log 43",
+      "rate": "285/1000",
+      "theorem": "Mixing suspension with Hausdorff dimension 1 + log(43)/log(9). Its second homology has infinite rank. The plot shows the central section."
+    },
+    {
+      "id": "lace-03",
+      "name": "Broken crown",
+      "family": "lace",
+      "trial": 73,
+      "params": {
+        "m": 7,
+        "digits": [
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            1,
+            3,
+            5
+          ],
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            3,
+            0,
+            3
+          ],
+          [
+            3,
+            1,
+            1
+          ],
+          [
+            3,
+            1,
+            2
+          ],
+          [
+            3,
+            1,
+            3
+          ],
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            3,
+            3,
+            0
+          ],
+          [
+            3,
+            3,
+            1
+          ],
+          [
+            3,
+            3,
+            5
+          ],
+          [
+            3,
+            3,
+            6
+          ],
+          [
+            3,
+            5,
+            3
+          ],
+          [
+            3,
+            6,
+            3
+          ],
+          [
+            4,
+            2,
+            1
+          ],
+          [
+            4,
+            3,
+            5
+          ],
+          [
+            4,
+            5,
+            3
+          ],
+          [
+            5,
+            2,
+            1
+          ],
+          [
+            5,
+            2,
+            2
+          ],
+          [
+            5,
+            3,
+            2
+          ],
+          [
+            5,
+            3,
+            3
+          ],
+          [
+            5,
+            3,
+            4
+          ],
+          [
+            5,
+            3,
+            5
+          ],
+          [
+            5,
+            4,
+            3
+          ],
+          [
+            5,
+            5,
+            3
+          ],
+          [
+            6,
+            3,
+            3
+          ]
+        ]
+      },
+      "bounds": {
+        "branches": 28,
+        "edges": 27,
+        "cycles": 0,
+        "rate_upper": "329/1000",
+        "dimension": "1 + log(28)/log(7)",
+        "dimension_milli_floor": 2712
+      },
+      "entropy": "log 28",
+      "rate": "329/1000",
+      "theorem": "Mixing suspension with Hausdorff dimension 1 + log(28)/log(7). The whole attractor is contractible. The plot shows the central section."
+    },
+    {
+      "id": "lace-04",
+      "name": "Ice crystal",
+      "family": "lace",
+      "trial": 213,
+      "params": {
+        "m": 7,
+        "digits": [
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            1,
+            3,
+            2
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            2,
+            1,
+            3
+          ],
+          [
+            2,
+            2,
+            3
+          ],
+          [
+            2,
+            3,
+            2
+          ],
+          [
+            2,
+            3,
+            3
+          ],
+          [
+            2,
+            4,
+            3
+          ],
+          [
+            2,
+            5,
+            3
+          ],
+          [
+            3,
+            0,
+            3
+          ],
+          [
+            3,
+            1,
+            3
+          ],
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            3,
+            2,
+            2
+          ],
+          [
+            3,
+            2,
+            3
+          ],
+          [
+            3,
+            2,
+            4
+          ],
+          [
+            3,
+            2,
+            5
+          ],
+          [
+            3,
+            3,
+            0
+          ],
+          [
+            3,
+            3,
+            1
+          ],
+          [
+            3,
+            3,
+            2
+          ],
+          [
+            3,
+            3,
+            3
+          ],
+          [
+            3,
+            3,
+            5
+          ],
+          [
+            3,
+            3,
+            6
+          ],
+          [
+            3,
+            5,
+            3
+          ],
+          [
+            3,
+            6,
+            3
+          ],
+          [
+            4,
+            3,
+            2
+          ],
+          [
+            5,
+            3,
+            2
+          ],
+          [
+            5,
+            3,
+            3
+          ],
+          [
+            6,
+            3,
+            3
+          ]
+        ]
+      },
+      "bounds": {
+        "branches": 28,
+        "edges": 33,
+        "cycles": 6,
+        "rate_upper": "329/1000",
+        "dimension": "1 + log(28)/log(7)",
+        "dimension_milli_floor": 2712
+      },
+      "entropy": "log 28",
+      "rate": "329/1000",
+      "theorem": "Mixing suspension with Hausdorff dimension 1 + log(28)/log(7). Its second homology has infinite rank. The plot shows the central section."
+    },
+    {
+      "id": "lace-05",
+      "name": "Hinged window",
+      "family": "lace",
+      "trial": 404,
+      "params": {
+        "m": 11,
+        "digits": [
+          [
+            0,
+            5,
+            5
+          ],
+          [
+            1,
+            4,
+            1
+          ],
+          [
+            1,
+            4,
+            2
+          ],
+          [
+            1,
+            4,
+            3
+          ],
+          [
+            1,
+            4,
+            4
+          ],
+          [
+            1,
+            5,
+            4
+          ],
+          [
+            1,
+            5,
+            5
+          ],
+          [
+            2,
+            4,
+            1
+          ],
+          [
+            3,
+            4,
+            1
+          ],
+          [
+            4,
+            4,
+            1
+          ],
+          [
+            4,
+            5,
+            9
+          ],
+          [
+            4,
+            6,
+            9
+          ],
+          [
+            4,
+            7,
+            9
+          ],
+          [
+            4,
+            8,
+            9
+          ],
+          [
+            4,
+            9,
+            6
+          ],
+          [
+            4,
+            9,
+            7
+          ],
+          [
+            4,
+            9,
+            8
+          ],
+          [
+            4,
+            9,
+            9
+          ],
+          [
+            5,
+            0,
+            5
+          ],
+          [
+            5,
+            1,
+            5
+          ],
+          [
+            5,
+            1,
+            6
+          ],
+          [
+            5,
+            4,
+            1
+          ],
+          [
+            5,
+            5,
+            0
+          ],
+          [
+            5,
+            5,
+            1
+          ],
+          [
+            5,
+            5,
+            2
+          ],
+          [
+            5,
+            5,
+            3
+          ],
+          [
+            5,
+            5,
+            4
+          ],
+          [
+            5,
+            5,
+            5
+          ],
+          [
+            5,
+            5,
+            6
+          ],
+          [
+            5,
+            5,
+            7
+          ],
+          [
+            5,
+            5,
+            8
+          ],
+          [
+            5,
+            5,
+            9
+          ],
+          [
+            5,
+            5,
+            10
+          ],
+          [
+            5,
+            6,
+            1
+          ],
+          [
+            5,
+            9,
+            5
+          ],
+          [
+            5,
+            9,
+            6
+          ],
+          [
+            5,
+            10,
+            5
+          ],
+          [
+            6,
+            1,
+            6
+          ],
+          [
+            6,
+            1,
+            7
+          ],
+          [
+            6,
+            1,
+            8
+          ],
+          [
+            6,
+            1,
+            9
+          ],
+          [
+            6,
+            2,
+            9
+          ],
+          [
+            6,
+            3,
+            9
+          ],
+          [
+            6,
+            4,
+            9
+          ],
+          [
+            6,
+            5,
+            9
+          ],
+          [
+            6,
+            6,
+            1
+          ],
+          [
+            7,
+            6,
+            1
+          ],
+          [
+            8,
+            6,
+            1
+          ],
+          [
+            9,
+            5,
+            4
+          ],
+          [
+            9,
+            5,
+            5
+          ],
+          [
+            9,
+            6,
+            1
+          ],
+          [
+            9,
+            6,
+            2
+          ],
+          [
+            9,
+            6,
+            3
+          ],
+          [
+            9,
+            6,
+            4
+          ],
+          [
+            10,
+            5,
+            5
+          ]
+        ]
+      },
+      "bounds": {
+        "branches": 55,
+        "edges": 54,
+        "cycles": 0,
+        "rate_upper": "248/1000",
+        "dimension": "1 + log(55)/log(11)",
+        "dimension_milli_floor": 2671
+      },
+      "entropy": "log 55",
+      "rate": "248/1000",
+      "theorem": "Mixing suspension with Hausdorff dimension 1 + log(55)/log(11). The whole attractor is contractible. The plot shows the central section."
+    },
+    {
+      "id": "lace-06",
+      "name": "Rising steps",
+      "family": "lace",
+      "trial": 134,
+      "params": {
+        "m": 11,
+        "digits": [
+          [
+            0,
+            5,
+            5
+          ],
+          [
+            1,
+            5,
+            5
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            2,
+            4,
+            5
+          ],
+          [
+            2,
+            5,
+            5
+          ],
+          [
+            3,
+            2,
+            4
+          ],
+          [
+            4,
+            1,
+            4
+          ],
+          [
+            4,
+            2,
+            4
+          ],
+          [
+            5,
+            0,
+            5
+          ],
+          [
+            5,
+            1,
+            4
+          ],
+          [
+            5,
+            1,
+            5
+          ],
+          [
+            5,
+            4,
+            1
+          ],
+          [
+            5,
+            5,
+            0
+          ],
+          [
+            5,
+            5,
+            1
+          ],
+          [
+            5,
+            5,
+            9
+          ],
+          [
+            5,
+            5,
+            10
+          ],
+          [
+            5,
+            9,
+            4
+          ],
+          [
+            5,
+            9,
+            5
+          ],
+          [
+            5,
+            10,
+            5
+          ],
+          [
+            6,
+            1,
+            5
+          ],
+          [
+            6,
+            4,
+            1
+          ],
+          [
+            6,
+            5,
+            9
+          ],
+          [
+            6,
+            9,
+            4
+          ],
+          [
+            7,
+            1,
+            5
+          ],
+          [
+            7,
+            4,
+            1
+          ],
+          [
+            7,
+            5,
+            1
+          ],
+          [
+            7,
+            5,
+            8
+          ],
+          [
+            7,
+            5,
+            9
+          ],
+          [
+            7,
+            6,
+            8
+          ],
+          [
+            7,
+            9,
+            4
+          ],
+          [
+            8,
+            1,
+            5
+          ],
+          [
+            8,
+            2,
+            5
+          ],
+          [
+            8,
+            3,
+            5
+          ],
+          [
+            8,
+            4,
+            5
+          ],
+          [
+            8,
+            5,
+            1
+          ],
+          [
+            8,
+            5,
+            5
+          ],
+          [
+            8,
+            6,
+            1
+          ],
+          [
+            8,
+            6,
+            7
+          ],
+          [
+            8,
+            6,
+            8
+          ],
+          [
+            8,
+            7,
+            4
+          ],
+          [
+            8,
+            8,
+            4
+          ],
+          [
+            8,
+            9,
+            4
+          ],
+          [
+            9,
+            5,
+            5
+          ],
+          [
+            9,
+            6,
+            1
+          ],
+          [
+            9,
+            6,
+            2
+          ],
+          [
+            9,
+            6,
+            3
+          ],
+          [
+            9,
+            6,
+            4
+          ],
+          [
+            9,
+            6,
+            5
+          ],
+          [
+            9,
+            6,
+            6
+          ],
+          [
+            9,
+            6,
+            7
+          ],
+          [
+            9,
+            7,
+            4
+          ],
+          [
+            9,
+            7,
+            5
+          ],
+          [
+            10,
+            5,
+            5
+          ]
+        ]
+      },
+      "bounds": {
+        "branches": 55,
+        "edges": 55,
+        "cycles": 1,
+        "rate_upper": "248/1000",
+        "dimension": "1 + log(55)/log(11)",
+        "dimension_milli_floor": 2671
+      },
+      "entropy": "log 55",
+      "rate": "248/1000",
+      "theorem": "Mixing suspension with Hausdorff dimension 1 + log(55)/log(11). Its second homology has infinite rank. The plot shows the central section."
+    },
+    {
+      "id": "lace-07",
+      "name": "Coral shelf",
+      "family": "lace",
+      "trial": 483,
+      "params": {
+        "m": 7,
+        "digits": [
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            1,
+            1,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            1,
+            3,
+            2
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            1,
+            3,
+            5
+          ],
+          [
+            1,
+            4,
+            2
+          ],
+          [
+            1,
+            5,
+            2
+          ],
+          [
+            1,
+            5,
+            3
+          ],
+          [
+            2,
+            1,
+            3
+          ],
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            2,
+            4,
+            2
+          ],
+          [
+            2,
+            5,
+            3
+          ],
+          [
+            3,
+            0,
+            3
+          ],
+          [
+            3,
+            1,
+            3
+          ],
+          [
+            3,
+            3,
+            0
+          ],
+          [
+            3,
+            3,
+            1
+          ],
+          [
+            3,
+            3,
+            5
+          ],
+          [
+            3,
+            3,
+            6
+          ],
+          [
+            3,
+            4,
+            1
+          ],
+          [
+            3,
+            4,
+            2
+          ],
+          [
+            3,
+            5,
+            3
+          ],
+          [
+            3,
+            6,
+            3
+          ],
+          [
+            4,
+            3,
+            3
+          ],
+          [
+            4,
+            3,
+            4
+          ],
+          [
+            4,
+            3,
+            5
+          ],
+          [
+            5,
+            3,
+            3
+          ],
+          [
+            6,
+            3,
+            3
+          ]
+        ]
+      },
+      "bounds": {
+        "branches": 30,
+        "edges": 29,
+        "cycles": 0,
+        "rate_upper": "335/1000",
+        "dimension": "1 + log(30)/log(7)",
+        "dimension_milli_floor": 2747
+      },
+      "entropy": "log 30",
+      "rate": "335/1000",
+      "theorem": "Mixing suspension with Hausdorff dimension 1 + log(30)/log(7). The whole attractor is contractible. The plot shows the central section."
+    },
+    {
+      "id": "lace-08",
+      "name": "Embroidered ring",
+      "family": "lace",
+      "trial": 205,
+      "params": {
+        "m": 7,
+        "digits": [
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            1,
+            3,
+            1
+          ],
+          [
+            1,
+            3,
+            2
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            2,
+            3,
+            3
+          ],
+          [
+            3,
+            0,
+            3
+          ],
+          [
+            3,
+            1,
+            1
+          ],
+          [
+            3,
+            1,
+            2
+          ],
+          [
+            3,
+            1,
+            3
+          ],
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            3,
+            2,
+            3
+          ],
+          [
+            3,
+            3,
+            0
+          ],
+          [
+            3,
+            3,
+            1
+          ],
+          [
+            3,
+            3,
+            3
+          ],
+          [
+            3,
+            3,
+            4
+          ],
+          [
+            3,
+            3,
+            5
+          ],
+          [
+            3,
+            3,
+            6
+          ],
+          [
+            3,
+            4,
+            1
+          ],
+          [
+            3,
+            4,
+            3
+          ],
+          [
+            3,
+            5,
+            1
+          ],
+          [
+            3,
+            5,
+            2
+          ],
+          [
+            3,
+            5,
+            3
+          ],
+          [
+            3,
+            6,
+            3
+          ],
+          [
+            4,
+            3,
+            1
+          ],
+          [
+            4,
+            3,
+            3
+          ],
+          [
+            5,
+            3,
+            1
+          ],
+          [
+            5,
+            3,
+            2
+          ],
+          [
+            5,
+            3,
+            3
+          ],
+          [
+            6,
+            3,
+            3
+          ]
+        ]
+      },
+      "bounds": {
+        "branches": 30,
+        "edges": 32,
+        "cycles": 3,
+        "rate_upper": "335/1000",
+        "dimension": "1 + log(30)/log(7)",
+        "dimension_milli_floor": 2747
+      },
+      "entropy": "log 30",
+      "rate": "335/1000",
+      "theorem": "Mixing suspension with Hausdorff dimension 1 + log(30)/log(7). Its second homology has infinite rank. The plot shows the central section."
+    },
+    {
+      "id": "lace-09",
+      "name": "Forked lightning",
+      "family": "lace",
+      "trial": 226,
+      "params": {
+        "m": 9,
+        "digits": [
+          [
+            0,
+            4,
+            4
+          ],
+          [
+            1,
+            4,
+            1
+          ],
+          [
+            1,
+            4,
+            2
+          ],
+          [
+            1,
+            4,
+            3
+          ],
+          [
+            1,
+            4,
+            4
+          ],
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            1,
+            4,
+            6
+          ],
+          [
+            1,
+            4,
+            7
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            2,
+            2,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            2,
+            4,
+            1
+          ],
+          [
+            2,
+            4,
+            7
+          ],
+          [
+            3,
+            1,
+            2
+          ],
+          [
+            3,
+            1,
+            3
+          ],
+          [
+            3,
+            4,
+            1
+          ],
+          [
+            3,
+            4,
+            7
+          ],
+          [
+            4,
+            0,
+            4
+          ],
+          [
+            4,
+            1,
+            3
+          ],
+          [
+            4,
+            1,
+            4
+          ],
+          [
+            4,
+            4,
+            0
+          ],
+          [
+            4,
+            4,
+            1
+          ],
+          [
+            4,
+            4,
+            7
+          ],
+          [
+            4,
+            4,
+            8
+          ],
+          [
+            4,
+            7,
+            4
+          ],
+          [
+            4,
+            8,
+            4
+          ],
+          [
+            5,
+            4,
+            7
+          ],
+          [
+            5,
+            5,
+            7
+          ],
+          [
+            5,
+            7,
+            4
+          ],
+          [
+            6,
+            5,
+            7
+          ],
+          [
+            6,
+            7,
+            4
+          ],
+          [
+            7,
+            4,
+            4
+          ],
+          [
+            7,
+            5,
+            4
+          ],
+          [
+            7,
+            5,
+            5
+          ],
+          [
+            7,
+            5,
+            6
+          ],
+          [
+            7,
+            5,
+            7
+          ],
+          [
+            7,
+            6,
+            4
+          ],
+          [
+            7,
+            7,
+            4
+          ],
+          [
+            8,
+            4,
+            4
+          ]
+        ]
+      },
+      "bounds": {
+        "branches": 40,
+        "edges": 39,
+        "cycles": 0,
+        "rate_upper": "280/1000",
+        "dimension": "1 + log(40)/log(9)",
+        "dimension_milli_floor": 2678
+      },
+      "entropy": "log 40",
+      "rate": "280/1000",
+      "theorem": "Mixing suspension with Hausdorff dimension 1 + log(40)/log(9). The whole attractor is contractible. The plot shows the central section."
+    },
+    {
+      "id": "lace-10",
+      "name": "Trident",
+      "family": "lace",
+      "trial": 349,
+      "params": {
+        "m": 9,
+        "digits": [
+          [
+            0,
+            4,
+            4
+          ],
+          [
+            1,
+            4,
+            4
+          ],
+          [
+            1,
+            5,
+            1
+          ],
+          [
+            1,
+            5,
+            2
+          ],
+          [
+            1,
+            5,
+            3
+          ],
+          [
+            1,
+            5,
+            4
+          ],
+          [
+            1,
+            5,
+            5
+          ],
+          [
+            1,
+            5,
+            6
+          ],
+          [
+            1,
+            5,
+            7
+          ],
+          [
+            2,
+            1,
+            4
+          ],
+          [
+            2,
+            2,
+            4
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            2,
+            4,
+            4
+          ],
+          [
+            2,
+            4,
+            7
+          ],
+          [
+            2,
+            5,
+            1
+          ],
+          [
+            2,
+            5,
+            7
+          ],
+          [
+            3,
+            1,
+            4
+          ],
+          [
+            3,
+            4,
+            1
+          ],
+          [
+            3,
+            4,
+            7
+          ],
+          [
+            3,
+            5,
+            1
+          ],
+          [
+            4,
+            0,
+            4
+          ],
+          [
+            4,
+            1,
+            4
+          ],
+          [
+            4,
+            4,
+            0
+          ],
+          [
+            4,
+            4,
+            1
+          ],
+          [
+            4,
+            4,
+            7
+          ],
+          [
+            4,
+            4,
+            8
+          ],
+          [
+            4,
+            5,
+            1
+          ],
+          [
+            4,
+            6,
+            1
+          ],
+          [
+            4,
+            6,
+            2
+          ],
+          [
+            4,
+            6,
+            3
+          ],
+          [
+            4,
+            6,
+            4
+          ],
+          [
+            4,
+            7,
+            4
+          ],
+          [
+            4,
+            8,
+            4
+          ],
+          [
+            5,
+            4,
+            1
+          ],
+          [
+            6,
+            4,
+            1
+          ],
+          [
+            6,
+            4,
+            2
+          ],
+          [
+            7,
+            4,
+            2
+          ],
+          [
+            7,
+            4,
+            3
+          ],
+          [
+            7,
+            4,
+            4
+          ],
+          [
+            8,
+            4,
+            4
+          ]
+        ]
+      },
+      "bounds": {
+        "branches": 40,
+        "edges": 40,
+        "cycles": 1,
+        "rate_upper": "280/1000",
+        "dimension": "1 + log(40)/log(9)",
+        "dimension_milli_floor": 2678
+      },
+      "entropy": "log 40",
+      "rate": "280/1000",
+      "theorem": "Mixing suspension with Hausdorff dimension 1 + log(40)/log(9). Its second homology has infinite rank. The plot shows the central section."
+    },
+    {
+      "id": "lace-11",
+      "name": "Six hooks",
+      "family": "lace",
+      "trial": 4,
+      "params": {
+        "m": 11,
+        "digits": [
+          [
+            0,
+            5,
+            5
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            1,
+            4,
+            4
+          ],
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            1,
+            5,
+            5
+          ],
+          [
+            1,
+            5,
+            6
+          ],
+          [
+            2,
+            3,
+            3
+          ],
+          [
+            2,
+            5,
+            6
+          ],
+          [
+            3,
+            3,
+            3
+          ],
+          [
+            3,
+            4,
+            3
+          ],
+          [
+            3,
+            5,
+            6
+          ],
+          [
+            4,
+            4,
+            2
+          ],
+          [
+            4,
+            4,
+            3
+          ],
+          [
+            4,
+            5,
+            1
+          ],
+          [
+            4,
+            5,
+            2
+          ],
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            4,
+            6,
+            5
+          ],
+          [
+            4,
+            6,
+            6
+          ],
+          [
+            5,
+            0,
+            5
+          ],
+          [
+            5,
+            1,
+            5
+          ],
+          [
+            5,
+            2,
+            5
+          ],
+          [
+            5,
+            3,
+            5
+          ],
+          [
+            5,
+            4,
+            5
+          ],
+          [
+            5,
+            5,
+            0
+          ],
+          [
+            5,
+            5,
+            1
+          ],
+          [
+            5,
+            5,
+            5
+          ],
+          [
+            5,
+            5,
+            9
+          ],
+          [
+            5,
+            5,
+            10
+          ],
+          [
+            5,
+            6,
+            5
+          ],
+          [
+            5,
+            7,
+            5
+          ],
+          [
+            5,
+            8,
+            5
+          ],
+          [
+            5,
+            9,
+            5
+          ],
+          [
+            5,
+            10,
+            5
+          ],
+          [
+            6,
+            4,
+            4
+          ],
+          [
+            6,
+            4,
+            5
+          ],
+          [
+            6,
+            5,
+            4
+          ],
+          [
+            6,
+            5,
+            8
+          ],
+          [
+            6,
+            5,
+            9
+          ],
+          [
+            6,
+            6,
+            7
+          ],
+          [
+            6,
+            6,
+            8
+          ],
+          [
+            7,
+            5,
+            4
+          ],
+          [
+            7,
+            6,
+            7
+          ],
+          [
+            7,
+            7,
+            7
+          ],
+          [
+            8,
+            5,
+            4
+          ],
+          [
+            8,
+            7,
+            7
+          ],
+          [
+            9,
+            5,
+            4
+          ],
+          [
+            9,
+            5,
+            5
+          ],
+          [
+            9,
+            6,
+            5
+          ],
+          [
+            9,
+            6,
+            6
+          ],
+          [
+            9,
+            7,
+            6
+          ],
+          [
+            9,
+            7,
+            7
+          ],
+          [
+            10,
+            5,
+            5
+          ]
+        ]
+      },
+      "bounds": {
+        "branches": 53,
+        "edges": 52,
+        "cycles": 0,
+        "rate_upper": "246/1000",
+        "dimension": "1 + log(53)/log(11)",
+        "dimension_milli_floor": 2655
+      },
+      "entropy": "log 53",
+      "rate": "246/1000",
+      "theorem": "Mixing suspension with Hausdorff dimension 1 + log(53)/log(11). The whole attractor is contractible. The plot shows the central section."
+    },
+    {
+      "id": "lace-12",
+      "name": "Crossed pennants",
+      "family": "lace",
+      "trial": 221,
+      "params": {
+        "m": 11,
+        "digits": [
+          [
+            0,
+            5,
+            5
+          ],
+          [
+            1,
+            5,
+            5
+          ],
+          [
+            1,
+            5,
+            6
+          ],
+          [
+            1,
+            5,
+            7
+          ],
+          [
+            1,
+            5,
+            8
+          ],
+          [
+            1,
+            5,
+            9
+          ],
+          [
+            2,
+            5,
+            5
+          ],
+          [
+            2,
+            5,
+            9
+          ],
+          [
+            3,
+            5,
+            5
+          ],
+          [
+            3,
+            5,
+            9
+          ],
+          [
+            4,
+            5,
+            5
+          ],
+          [
+            4,
+            5,
+            9
+          ],
+          [
+            5,
+            0,
+            5
+          ],
+          [
+            5,
+            1,
+            1
+          ],
+          [
+            5,
+            1,
+            2
+          ],
+          [
+            5,
+            1,
+            3
+          ],
+          [
+            5,
+            1,
+            4
+          ],
+          [
+            5,
+            1,
+            5
+          ],
+          [
+            5,
+            2,
+            1
+          ],
+          [
+            5,
+            2,
+            5
+          ],
+          [
+            5,
+            3,
+            1
+          ],
+          [
+            5,
+            3,
+            5
+          ],
+          [
+            5,
+            4,
+            1
+          ],
+          [
+            5,
+            4,
+            5
+          ],
+          [
+            5,
+            5,
+            0
+          ],
+          [
+            5,
+            5,
+            1
+          ],
+          [
+            5,
+            5,
+            5
+          ],
+          [
+            5,
+            5,
+            9
+          ],
+          [
+            5,
+            5,
+            10
+          ],
+          [
+            5,
+            6,
+            1
+          ],
+          [
+            5,
+            6,
+            5
+          ],
+          [
+            5,
+            7,
+            1
+          ],
+          [
+            5,
+            7,
+            5
+          ],
+          [
+            5,
+            8,
+            1
+          ],
+          [
+            5,
+            8,
+            5
+          ],
+          [
+            5,
+            9,
+            1
+          ],
+          [
+            5,
+            9,
+            2
+          ],
+          [
+            5,
+            9,
+            3
+          ],
+          [
+            5,
+            9,
+            4
+          ],
+          [
+            5,
+            9,
+            5
+          ],
+          [
+            5,
+            10,
+            5
+          ],
+          [
+            6,
+            5,
+            5
+          ],
+          [
+            6,
+            5,
+            9
+          ],
+          [
+            7,
+            5,
+            5
+          ],
+          [
+            7,
+            5,
+            9
+          ],
+          [
+            8,
+            5,
+            5
+          ],
+          [
+            8,
+            5,
+            9
+          ],
+          [
+            9,
+            5,
+            5
+          ],
+          [
+            9,
+            5,
+            6
+          ],
+          [
+            9,
+            5,
+            7
+          ],
+          [
+            9,
+            5,
+            8
+          ],
+          [
+            9,
+            5,
+            9
+          ],
+          [
+            10,
+            5,
+            5
+          ]
+        ]
+      },
+      "bounds": {
+        "branches": 53,
+        "edges": 54,
+        "cycles": 2,
+        "rate_upper": "246/1000",
+        "dimension": "1 + log(53)/log(11)",
+        "dimension_milli_floor": 2655
+      },
+      "entropy": "log 53",
+      "rate": "246/1000",
+      "theorem": "Mixing suspension with Hausdorff dimension 1 + log(53)/log(11). Its second homology has infinite rank. The plot shows the central section."
+    },
+    {
+      "id": "lace-13",
+      "name": "Tuning forks",
+      "family": "lace",
+      "trial": 513,
+      "params": {
+        "m": 11,
+        "digits": [
+          [
+            0,
+            5,
+            5
+          ],
+          [
+            1,
+            5,
+            5
+          ],
+          [
+            1,
+            5,
+            6
+          ],
+          [
+            1,
+            5,
+            7
+          ],
+          [
+            1,
+            5,
+            8
+          ],
+          [
+            1,
+            5,
+            9
+          ],
+          [
+            2,
+            5,
+            9
+          ],
+          [
+            3,
+            5,
+            9
+          ],
+          [
+            3,
+            6,
+            9
+          ],
+          [
+            3,
+            7,
+            9
+          ],
+          [
+            3,
+            8,
+            9
+          ],
+          [
+            3,
+            9,
+            6
+          ],
+          [
+            3,
+            9,
+            7
+          ],
+          [
+            3,
+            9,
+            8
+          ],
+          [
+            3,
+            9,
+            9
+          ],
+          [
+            4,
+            5,
+            9
+          ],
+          [
+            4,
+            9,
+            5
+          ],
+          [
+            4,
+            9,
+            6
+          ],
+          [
+            5,
+            0,
+            5
+          ],
+          [
+            5,
+            1,
+            5
+          ],
+          [
+            5,
+            5,
+            0
+          ],
+          [
+            5,
+            5,
+            1
+          ],
+          [
+            5,
+            5,
+            2
+          ],
+          [
+            5,
+            5,
+            3
+          ],
+          [
+            5,
+            5,
+            4
+          ],
+          [
+            5,
+            5,
+            5
+          ],
+          [
+            5,
+            5,
+            6
+          ],
+          [
+            5,
+            5,
+            7
+          ],
+          [
+            5,
+            5,
+            8
+          ],
+          [
+            5,
+            5,
+            9
+          ],
+          [
+            5,
+            5,
+            10
+          ],
+          [
+            5,
+            9,
+            5
+          ],
+          [
+            5,
+            10,
+            5
+          ],
+          [
+            6,
+            1,
+            4
+          ],
+          [
+            6,
+            1,
+            5
+          ],
+          [
+            6,
+            5,
+            1
+          ],
+          [
+            7,
+            1,
+            1
+          ],
+          [
+            7,
+            1,
+            2
+          ],
+          [
+            7,
+            1,
+            3
+          ],
+          [
+            7,
+            1,
+            4
+          ],
+          [
+            7,
+            2,
+            1
+          ],
+          [
+            7,
+            3,
+            1
+          ],
+          [
+            7,
+            4,
+            1
+          ],
+          [
+            7,
+            5,
+            1
+          ],
+          [
+            8,
+            5,
+            1
+          ],
+          [
+            9,
+            5,
+            1
+          ],
+          [
+            9,
+            5,
+            2
+          ],
+          [
+            9,
+            5,
+            3
+          ],
+          [
+            9,
+            5,
+            4
+          ],
+          [
+            9,
+            5,
+            5
+          ],
+          [
+            10,
+            5,
+            5
+          ]
+        ]
+      },
+      "bounds": {
+        "branches": 51,
+        "edges": 50,
+        "cycles": 0,
+        "rate_upper": "243/1000",
+        "dimension": "1 + log(51)/log(11)",
+        "dimension_milli_floor": 2639
+      },
+      "entropy": "log 51",
+      "rate": "243/1000",
+      "theorem": "Mixing suspension with Hausdorff dimension 1 + log(51)/log(11). The whole attractor is contractible. The plot shows the central section."
+    },
+    {
+      "id": "lace-14",
+      "name": "Stacked bows",
+      "family": "lace",
+      "trial": 183,
+      "params": {
+        "m": 11,
+        "digits": [
+          [
+            0,
+            5,
+            5
+          ],
+          [
+            1,
+            5,
+            2
+          ],
+          [
+            1,
+            5,
+            3
+          ],
+          [
+            1,
+            5,
+            4
+          ],
+          [
+            1,
+            5,
+            5
+          ],
+          [
+            2,
+            5,
+            2
+          ],
+          [
+            2,
+            5,
+            5
+          ],
+          [
+            3,
+            5,
+            2
+          ],
+          [
+            3,
+            5,
+            5
+          ],
+          [
+            4,
+            5,
+            2
+          ],
+          [
+            4,
+            5,
+            5
+          ],
+          [
+            5,
+            0,
+            5
+          ],
+          [
+            5,
+            1,
+            5
+          ],
+          [
+            5,
+            1,
+            6
+          ],
+          [
+            5,
+            1,
+            7
+          ],
+          [
+            5,
+            1,
+            8
+          ],
+          [
+            5,
+            2,
+            5
+          ],
+          [
+            5,
+            2,
+            8
+          ],
+          [
+            5,
+            3,
+            5
+          ],
+          [
+            5,
+            3,
+            8
+          ],
+          [
+            5,
+            4,
+            5
+          ],
+          [
+            5,
+            4,
+            8
+          ],
+          [
+            5,
+            5,
+            0
+          ],
+          [
+            5,
+            5,
+            1
+          ],
+          [
+            5,
+            5,
+            2
+          ],
+          [
+            5,
+            5,
+            5
+          ],
+          [
+            5,
+            5,
+            8
+          ],
+          [
+            5,
+            5,
+            9
+          ],
+          [
+            5,
+            5,
+            10
+          ],
+          [
+            5,
+            6,
+            5
+          ],
+          [
+            5,
+            6,
+            8
+          ],
+          [
+            5,
+            7,
+            5
+          ],
+          [
+            5,
+            7,
+            8
+          ],
+          [
+            5,
+            8,
+            5
+          ],
+          [
+            5,
+            8,
+            8
+          ],
+          [
+            5,
+            9,
+            5
+          ],
+          [
+            5,
+            9,
+            6
+          ],
+          [
+            5,
+            9,
+            7
+          ],
+          [
+            5,
+            9,
+            8
+          ],
+          [
+            5,
+            10,
+            5
+          ],
+          [
+            6,
+            5,
+            2
+          ],
+          [
+            6,
+            5,
+            5
+          ],
+          [
+            7,
+            5,
+            2
+          ],
+          [
+            7,
+            5,
+            5
+          ],
+          [
+            8,
+            5,
+            2
+          ],
+          [
+            8,
+            5,
+            5
+          ],
+          [
+            9,
+            5,
+            2
+          ],
+          [
+            9,
+            5,
+            3
+          ],
+          [
+            9,
+            5,
+            4
+          ],
+          [
+            9,
+            5,
+            5
+          ],
+          [
+            10,
+            5,
+            5
+          ]
+        ]
+      },
+      "bounds": {
+        "branches": 51,
+        "edges": 52,
+        "cycles": 2,
+        "rate_upper": "243/1000",
+        "dimension": "1 + log(51)/log(11)",
+        "dimension_milli_floor": 2639
+      },
+      "entropy": "log 51",
+      "rate": "243/1000",
+      "theorem": "Mixing suspension with Hausdorff dimension 1 + log(51)/log(11). Its second homology has infinite rank. The plot shows the central section."
+    },
+    {
+      "id": "lace-15",
+      "name": "Double gate",
+      "family": "lace",
+      "trial": 349,
+      "params": {
+        "m": 13,
+        "digits": [
+          [
+            0,
+            6,
+            6
+          ],
+          [
+            1,
+            5,
+            1
+          ],
+          [
+            1,
+            5,
+            2
+          ],
+          [
+            1,
+            5,
+            3
+          ],
+          [
+            1,
+            6,
+            3
+          ],
+          [
+            1,
+            6,
+            4
+          ],
+          [
+            1,
+            6,
+            5
+          ],
+          [
+            1,
+            6,
+            6
+          ],
+          [
+            1,
+            6,
+            7
+          ],
+          [
+            1,
+            6,
+            8
+          ],
+          [
+            1,
+            6,
+            9
+          ],
+          [
+            1,
+            6,
+            10
+          ],
+          [
+            2,
+            5,
+            1
+          ],
+          [
+            2,
+            6,
+            10
+          ],
+          [
+            2,
+            6,
+            11
+          ],
+          [
+            3,
+            5,
+            1
+          ],
+          [
+            3,
+            6,
+            11
+          ],
+          [
+            4,
+            5,
+            1
+          ],
+          [
+            4,
+            6,
+            11
+          ],
+          [
+            5,
+            5,
+            1
+          ],
+          [
+            5,
+            6,
+            11
+          ],
+          [
+            6,
+            0,
+            6
+          ],
+          [
+            6,
+            1,
+            1
+          ],
+          [
+            6,
+            1,
+            2
+          ],
+          [
+            6,
+            1,
+            3
+          ],
+          [
+            6,
+            1,
+            4
+          ],
+          [
+            6,
+            1,
+            5
+          ],
+          [
+            6,
+            1,
+            6
+          ],
+          [
+            6,
+            2,
+            1
+          ],
+          [
+            6,
+            3,
+            1
+          ],
+          [
+            6,
+            4,
+            1
+          ],
+          [
+            6,
+            5,
+            1
+          ],
+          [
+            6,
+            6,
+            0
+          ],
+          [
+            6,
+            6,
+            1
+          ],
+          [
+            6,
+            6,
+            11
+          ],
+          [
+            6,
+            6,
+            12
+          ],
+          [
+            6,
+            7,
+            1
+          ],
+          [
+            6,
+            8,
+            1
+          ],
+          [
+            6,
+            8,
+            2
+          ],
+          [
+            6,
+            8,
+            3
+          ],
+          [
+            6,
+            9,
+            3
+          ],
+          [
+            6,
+            9,
+            4
+          ],
+          [
+            6,
+            9,
+            5
+          ],
+          [
+            6,
+            10,
+            5
+          ],
+          [
+            6,
+            10,
+            6
+          ],
+          [
+            6,
+            11,
+            6
+          ],
+          [
+            6,
+            12,
+            6
+          ],
+          [
+            7,
+            7,
+            1
+          ],
+          [
+            8,
+            7,
+            1
+          ],
+          [
+            9,
+            7,
+            1
+          ],
+          [
+            10,
+            7,
+            1
+          ],
+          [
+            11,
+            6,
+            5
+          ],
+          [
+            11,
+            6,
+            6
+          ],
+          [
+            11,
+            7,
+            1
+          ],
+          [
+            11,
+            7,
+            2
+          ],
+          [
+            11,
+            7,
+            3
+          ],
+          [
+            11,
+            7,
+            4
+          ],
+          [
+            11,
+            7,
+            5
+          ],
+          [
+            12,
+            6,
+            6
+          ]
+        ]
+      },
+      "bounds": {
+        "branches": 59,
+        "edges": 58,
+        "cycles": 0,
+        "rate_upper": "214/1000",
+        "dimension": "1 + log(59)/log(13)",
+        "dimension_milli_floor": 2589
+      },
+      "entropy": "log 59",
+      "rate": "214/1000",
+      "theorem": "Mixing suspension with Hausdorff dimension 1 + log(59)/log(13). The whole attractor is contractible. The plot shows the central section."
+    },
+    {
+      "id": "lace-16",
+      "name": "Staircase",
+      "family": "lace",
+      "trial": 109,
+      "params": {
+        "m": 13,
+        "digits": [
+          [
+            0,
+            6,
+            6
+          ],
+          [
+            1,
+            6,
+            6
+          ],
+          [
+            2,
+            6,
+            5
+          ],
+          [
+            2,
+            6,
+            6
+          ],
+          [
+            3,
+            6,
+            5
+          ],
+          [
+            4,
+            5,
+            2
+          ],
+          [
+            4,
+            5,
+            3
+          ],
+          [
+            4,
+            5,
+            4
+          ],
+          [
+            4,
+            5,
+            5
+          ],
+          [
+            4,
+            6,
+            5
+          ],
+          [
+            5,
+            1,
+            6
+          ],
+          [
+            5,
+            2,
+            6
+          ],
+          [
+            5,
+            3,
+            5
+          ],
+          [
+            5,
+            3,
+            6
+          ],
+          [
+            5,
+            4,
+            5
+          ],
+          [
+            5,
+            4,
+            6
+          ],
+          [
+            5,
+            5,
+            2
+          ],
+          [
+            5,
+            5,
+            5
+          ],
+          [
+            5,
+            6,
+            2
+          ],
+          [
+            5,
+            7,
+            2
+          ],
+          [
+            5,
+            8,
+            2
+          ],
+          [
+            5,
+            9,
+            2
+          ],
+          [
+            5,
+            10,
+            2
+          ],
+          [
+            5,
+            11,
+            2
+          ],
+          [
+            6,
+            0,
+            6
+          ],
+          [
+            6,
+            1,
+            6
+          ],
+          [
+            6,
+            4,
+            6
+          ],
+          [
+            6,
+            5,
+            6
+          ],
+          [
+            6,
+            5,
+            7
+          ],
+          [
+            6,
+            5,
+            8
+          ],
+          [
+            6,
+            6,
+            0
+          ],
+          [
+            6,
+            6,
+            1
+          ],
+          [
+            6,
+            6,
+            2
+          ],
+          [
+            6,
+            6,
+            8
+          ],
+          [
+            6,
+            6,
+            11
+          ],
+          [
+            6,
+            6,
+            12
+          ],
+          [
+            6,
+            11,
+            2
+          ],
+          [
+            6,
+            11,
+            3
+          ],
+          [
+            6,
+            11,
+            4
+          ],
+          [
+            6,
+            11,
+            5
+          ],
+          [
+            6,
+            11,
+            6
+          ],
+          [
+            6,
+            11,
+            7
+          ],
+          [
+            6,
+            12,
+            6
+          ],
+          [
+            7,
+            6,
+            8
+          ],
+          [
+            7,
+            6,
+            9
+          ],
+          [
+            7,
+            6,
+            10
+          ],
+          [
+            7,
+            6,
+            11
+          ],
+          [
+            7,
+            11,
+            7
+          ],
+          [
+            8,
+            10,
+            7
+          ],
+          [
+            8,
+            11,
+            7
+          ],
+          [
+            9,
+            10,
+            7
+          ],
+          [
+            10,
+            10,
+            7
+          ],
+          [
+            11,
+            6,
+            6
+          ],
+          [
+            11,
+            7,
+            6
+          ],
+          [
+            11,
+            8,
+            6
+          ],
+          [
+            11,
+            9,
+            6
+          ],
+          [
+            11,
+            10,
+            6
+          ],
+          [
+            11,
+            10,
+            7
+          ],
+          [
+            12,
+            6,
+            6
+          ]
+        ]
+      },
+      "bounds": {
+        "branches": 59,
+        "edges": 59,
+        "cycles": 1,
+        "rate_upper": "214/1000",
+        "dimension": "1 + log(59)/log(13)",
+        "dimension_milli_floor": 2589
+      },
+      "entropy": "log 59",
+      "rate": "214/1000",
+      "theorem": "Mixing suspension with Hausdorff dimension 1 + log(59)/log(13). Its second homology has infinite rank. The plot shows the central section."
+    },
+    {
+      "id": "lace-17",
+      "name": "Open lantern",
+      "family": "lace",
+      "trial": 155,
+      "params": {
+        "m": 13,
+        "digits": [
+          [
+            0,
+            6,
+            6
+          ],
+          [
+            1,
+            5,
+            1
+          ],
+          [
+            1,
+            5,
+            2
+          ],
+          [
+            1,
+            5,
+            3
+          ],
+          [
+            1,
+            6,
+            3
+          ],
+          [
+            1,
+            6,
+            4
+          ],
+          [
+            1,
+            6,
+            5
+          ],
+          [
+            1,
+            6,
+            6
+          ],
+          [
+            2,
+            5,
+            1
+          ],
+          [
+            3,
+            5,
+            1
+          ],
+          [
+            4,
+            5,
+            1
+          ],
+          [
+            4,
+            6,
+            1
+          ],
+          [
+            5,
+            6,
+            1
+          ],
+          [
+            5,
+            7,
+            1
+          ],
+          [
+            5,
+            8,
+            1
+          ],
+          [
+            5,
+            9,
+            1
+          ],
+          [
+            5,
+            10,
+            1
+          ],
+          [
+            5,
+            11,
+            1
+          ],
+          [
+            5,
+            11,
+            2
+          ],
+          [
+            5,
+            11,
+            3
+          ],
+          [
+            6,
+            0,
+            6
+          ],
+          [
+            6,
+            1,
+            6
+          ],
+          [
+            6,
+            1,
+            7
+          ],
+          [
+            6,
+            1,
+            8
+          ],
+          [
+            6,
+            1,
+            9
+          ],
+          [
+            6,
+            1,
+            10
+          ],
+          [
+            6,
+            1,
+            11
+          ],
+          [
+            6,
+            2,
+            11
+          ],
+          [
+            6,
+            3,
+            11
+          ],
+          [
+            6,
+            4,
+            11
+          ],
+          [
+            6,
+            5,
+            11
+          ],
+          [
+            6,
+            6,
+            0
+          ],
+          [
+            6,
+            6,
+            1
+          ],
+          [
+            6,
+            6,
+            6
+          ],
+          [
+            6,
+            6,
+            7
+          ],
+          [
+            6,
+            6,
+            8
+          ],
+          [
+            6,
+            6,
+            9
+          ],
+          [
+            6,
+            6,
+            10
+          ],
+          [
+            6,
+            6,
+            11
+          ],
+          [
+            6,
+            6,
+            12
+          ],
+          [
+            6,
+            7,
+            11
+          ],
+          [
+            6,
+            8,
+            11
+          ],
+          [
+            6,
+            9,
+            11
+          ],
+          [
+            6,
+            11,
+            3
+          ],
+          [
+            6,
+            11,
+            4
+          ],
+          [
+            6,
+            11,
+            5
+          ],
+          [
+            6,
+            11,
+            6
+          ],
+          [
+            6,
+            12,
+            6
+          ],
+          [
+            7,
+            9,
+            10
+          ],
+          [
+            7,
+            9,
+            11
+          ],
+          [
+            7,
+            10,
+            10
+          ],
+          [
+            7,
+            11,
+            6
+          ],
+          [
+            7,
+            11,
+            7
+          ],
+          [
+            7,
+            11,
+            8
+          ],
+          [
+            7,
+            11,
+            9
+          ],
+          [
+            7,
+            11,
+            10
+          ],
+          [
+            8,
+            9,
+            11
+          ],
+          [
+            9,
+            9,
+            11
+          ],
+          [
+            10,
+            9,
+            10
+          ],
+          [
+            10,
+            9,
+            11
+          ],
+          [
+            11,
+            6,
+            6
+          ],
+          [
+            11,
+            6,
+            7
+          ],
+          [
+            11,
+            7,
+            7
+          ],
+          [
+            11,
+            7,
+            8
+          ],
+          [
+            11,
+            8,
+            8
+          ],
+          [
+            11,
+            8,
+            9
+          ],
+          [
+            11,
+            9,
+            9
+          ],
+          [
+            11,
+            9,
+            10
+          ],
+          [
+            12,
+            6,
+            6
+          ]
+        ]
+      },
+      "bounds": {
+        "branches": 69,
+        "edges": 68,
+        "cycles": 0,
+        "rate_upper": "222/1000",
+        "dimension": "1 + log(69)/log(13)",
+        "dimension_milli_floor": 2650
+      },
+      "entropy": "log 69",
+      "rate": "222/1000",
+      "theorem": "Mixing suspension with Hausdorff dimension 1 + log(69)/log(13). The whole attractor is contractible. The plot shows the central section."
+    },
+    {
+      "id": "lace-18",
+      "name": "Bat wings",
+      "family": "lace",
+      "trial": 493,
+      "params": {
+        "m": 13,
+        "digits": [
+          [
+            0,
+            6,
+            6
+          ],
+          [
+            1,
+            6,
+            6
+          ],
+          [
+            2,
+            6,
+            6
+          ],
+          [
+            3,
+            6,
+            6
+          ],
+          [
+            4,
+            5,
+            1
+          ],
+          [
+            4,
+            6,
+            1
+          ],
+          [
+            4,
+            6,
+            6
+          ],
+          [
+            4,
+            7,
+            1
+          ],
+          [
+            4,
+            7,
+            2
+          ],
+          [
+            4,
+            7,
+            3
+          ],
+          [
+            4,
+            7,
+            4
+          ],
+          [
+            4,
+            7,
+            5
+          ],
+          [
+            4,
+            7,
+            6
+          ],
+          [
+            5,
+            4,
+            6
+          ],
+          [
+            5,
+            4,
+            7
+          ],
+          [
+            5,
+            4,
+            8
+          ],
+          [
+            5,
+            4,
+            9
+          ],
+          [
+            5,
+            4,
+            10
+          ],
+          [
+            5,
+            4,
+            11
+          ],
+          [
+            5,
+            5,
+            1
+          ],
+          [
+            5,
+            6,
+            6
+          ],
+          [
+            5,
+            6,
+            11
+          ],
+          [
+            5,
+            7,
+            11
+          ],
+          [
+            5,
+            8,
+            11
+          ],
+          [
+            6,
+            0,
+            6
+          ],
+          [
+            6,
+            1,
+            6
+          ],
+          [
+            6,
+            2,
+            6
+          ],
+          [
+            6,
+            3,
+            6
+          ],
+          [
+            6,
+            4,
+            6
+          ],
+          [
+            6,
+            4,
+            11
+          ],
+          [
+            6,
+            5,
+            1
+          ],
+          [
+            6,
+            5,
+            6
+          ],
+          [
+            6,
+            6,
+            0
+          ],
+          [
+            6,
+            6,
+            1
+          ],
+          [
+            6,
+            6,
+            6
+          ],
+          [
+            6,
+            6,
+            11
+          ],
+          [
+            6,
+            6,
+            12
+          ],
+          [
+            6,
+            7,
+            1
+          ],
+          [
+            6,
+            7,
+            6
+          ],
+          [
+            6,
+            8,
+            6
+          ],
+          [
+            6,
+            8,
+            11
+          ],
+          [
+            6,
+            9,
+            6
+          ],
+          [
+            6,
+            10,
+            6
+          ],
+          [
+            6,
+            11,
+            6
+          ],
+          [
+            6,
+            12,
+            6
+          ],
+          [
+            7,
+            4,
+            11
+          ],
+          [
+            7,
+            5,
+            11
+          ],
+          [
+            7,
+            6,
+            6
+          ],
+          [
+            7,
+            6,
+            11
+          ],
+          [
+            7,
+            7,
+            1
+          ],
+          [
+            7,
+            8,
+            6
+          ],
+          [
+            7,
+            8,
+            7
+          ],
+          [
+            7,
+            8,
+            8
+          ],
+          [
+            7,
+            8,
+            9
+          ],
+          [
+            7,
+            8,
+            10
+          ],
+          [
+            7,
+            8,
+            11
+          ],
+          [
+            8,
+            5,
+            1
+          ],
+          [
+            8,
+            5,
+            2
+          ],
+          [
+            8,
+            5,
+            3
+          ],
+          [
+            8,
+            5,
+            4
+          ],
+          [
+            8,
+            5,
+            5
+          ],
+          [
+            8,
+            5,
+            6
+          ],
+          [
+            8,
+            6,
+            1
+          ],
+          [
+            8,
+            6,
+            6
+          ],
+          [
+            8,
+            7,
+            1
+          ],
+          [
+            9,
+            6,
+            6
+          ],
+          [
+            10,
+            6,
+            6
+          ],
+          [
+            11,
+            6,
+            6
+          ],
+          [
+            12,
+            6,
+            6
+          ]
+        ]
+      },
+      "bounds": {
+        "branches": 69,
+        "edges": 70,
+        "cycles": 2,
+        "rate_upper": "222/1000",
+        "dimension": "1 + log(69)/log(13)",
+        "dimension_milli_floor": 2650
+      },
+      "entropy": "log 69",
+      "rate": "222/1000",
+      "theorem": "Mixing suspension with Hausdorff dimension 1 + log(69)/log(13). Its second homology has infinite rank. The plot shows the central section."
+    },
+    {
+      "id": "lace-19",
+      "name": "Side door",
+      "family": "lace",
+      "trial": 23,
+      "params": {
+        "m": 15,
+        "digits": [
+          [
+            0,
+            7,
+            7
+          ],
+          [
+            1,
+            7,
+            7
+          ],
+          [
+            2,
+            7,
+            7
+          ],
+          [
+            2,
+            7,
+            8
+          ],
+          [
+            2,
+            7,
+            9
+          ],
+          [
+            2,
+            7,
+            10
+          ],
+          [
+            2,
+            7,
+            11
+          ],
+          [
+            2,
+            7,
+            12
+          ],
+          [
+            2,
+            7,
+            13
+          ],
+          [
+            3,
+            2,
+            13
+          ],
+          [
+            3,
+            3,
+            13
+          ],
+          [
+            3,
+            4,
+            13
+          ],
+          [
+            3,
+            5,
+            13
+          ],
+          [
+            3,
+            6,
+            13
+          ],
+          [
+            3,
+            7,
+            7
+          ],
+          [
+            3,
+            7,
+            13
+          ],
+          [
+            3,
+            8,
+            13
+          ],
+          [
+            4,
+            1,
+            13
+          ],
+          [
+            4,
+            2,
+            13
+          ],
+          [
+            4,
+            7,
+            7
+          ],
+          [
+            4,
+            8,
+            13
+          ],
+          [
+            5,
+            1,
+            7
+          ],
+          [
+            5,
+            1,
+            8
+          ],
+          [
+            5,
+            1,
+            9
+          ],
+          [
+            5,
+            1,
+            10
+          ],
+          [
+            5,
+            1,
+            11
+          ],
+          [
+            5,
+            1,
+            12
+          ],
+          [
+            5,
+            1,
+            13
+          ],
+          [
+            5,
+            7,
+            7
+          ],
+          [
+            5,
+            7,
+            13
+          ],
+          [
+            5,
+            8,
+            13
+          ],
+          [
+            5,
+            9,
+            13
+          ],
+          [
+            5,
+            10,
+            13
+          ],
+          [
+            5,
+            11,
+            13
+          ],
+          [
+            6,
+            1,
+            7
+          ],
+          [
+            6,
+            7,
+            7
+          ],
+          [
+            6,
+            7,
+            13
+          ],
+          [
+            6,
+            11,
+            13
+          ],
+          [
+            6,
+            12,
+            12
+          ],
+          [
+            6,
+            12,
+            13
+          ],
+          [
+            6,
+            13,
+            11
+          ],
+          [
+            6,
+            13,
+            12
+          ],
+          [
+            7,
+            0,
+            7
+          ],
+          [
+            7,
+            1,
+            5
+          ],
+          [
+            7,
+            1,
+            6
+          ],
+          [
+            7,
+            1,
+            7
+          ],
+          [
+            7,
+            6,
+            1
+          ],
+          [
+            7,
+            7,
+            0
+          ],
+          [
+            7,
+            7,
+            1
+          ],
+          [
+            7,
+            7,
+            7
+          ],
+          [
+            7,
+            7,
+            13
+          ],
+          [
+            7,
+            7,
+            14
+          ],
+          [
+            7,
+            13,
+            7
+          ],
+          [
+            7,
+            13,
+            8
+          ],
+          [
+            7,
+            13,
+            9
+          ],
+          [
+            7,
+            13,
+            10
+          ],
+          [
+            7,
+            13,
+            11
+          ],
+          [
+            7,
+            14,
+            7
+          ],
+          [
+            8,
+            1,
+            1
+          ],
+          [
+            8,
+            1,
+            2
+          ],
+          [
+            8,
+            1,
+            3
+          ],
+          [
+            8,
+            1,
+            4
+          ],
+          [
+            8,
+            1,
+            5
+          ],
+          [
+            8,
+            2,
+            1
+          ],
+          [
+            8,
+            3,
+            1
+          ],
+          [
+            8,
+            4,
+            1
+          ],
+          [
+            8,
+            5,
+            1
+          ],
+          [
+            8,
+            6,
+            1
+          ],
+          [
+            8,
+            7,
+            13
+          ],
+          [
+            9,
+            7,
+            13
+          ],
+          [
+            10,
+            7,
+            13
+          ],
+          [
+            11,
+            7,
+            13
+          ],
+          [
+            12,
+            7,
+            13
+          ],
+          [
+            13,
+            7,
+            7
+          ],
+          [
+            13,
+            7,
+            8
+          ],
+          [
+            13,
+            7,
+            9
+          ],
+          [
+            13,
+            7,
+            10
+          ],
+          [
+            13,
+            7,
+            11
+          ],
+          [
+            13,
+            7,
+            12
+          ],
+          [
+            13,
+            7,
+            13
+          ],
+          [
+            14,
+            7,
+            7
+          ]
+        ]
+      },
+      "bounds": {
+        "branches": 81,
+        "edges": 80,
+        "cycles": 0,
+        "rate_upper": "201/1000",
+        "dimension": "1 + log(81)/log(15)",
+        "dimension_milli_floor": 2622
+      },
+      "entropy": "log 81",
+      "rate": "201/1000",
+      "theorem": "Mixing suspension with Hausdorff dimension 1 + log(81)/log(15). The whole attractor is contractible. The plot shows the central section."
+    },
+    {
+      "id": "lace-20",
+      "name": "Double triangle",
+      "family": "lace",
+      "trial": 238,
+      "params": {
+        "m": 15,
+        "digits": [
+          [
+            0,
+            7,
+            7
+          ],
+          [
+            1,
+            7,
+            7
+          ],
+          [
+            2,
+            7,
+            7
+          ],
+          [
+            2,
+            7,
+            8
+          ],
+          [
+            2,
+            7,
+            9
+          ],
+          [
+            2,
+            7,
+            10
+          ],
+          [
+            2,
+            7,
+            11
+          ],
+          [
+            2,
+            7,
+            13
+          ],
+          [
+            2,
+            8,
+            11
+          ],
+          [
+            2,
+            8,
+            12
+          ],
+          [
+            2,
+            8,
+            13
+          ],
+          [
+            3,
+            7,
+            7
+          ],
+          [
+            3,
+            7,
+            13
+          ],
+          [
+            4,
+            7,
+            7
+          ],
+          [
+            4,
+            7,
+            13
+          ],
+          [
+            5,
+            7,
+            7
+          ],
+          [
+            5,
+            7,
+            13
+          ],
+          [
+            6,
+            2,
+            1
+          ],
+          [
+            6,
+            2,
+            2
+          ],
+          [
+            6,
+            2,
+            3
+          ],
+          [
+            6,
+            7,
+            7
+          ],
+          [
+            6,
+            7,
+            13
+          ],
+          [
+            7,
+            0,
+            7
+          ],
+          [
+            7,
+            1,
+            7
+          ],
+          [
+            7,
+            2,
+            1
+          ],
+          [
+            7,
+            2,
+            3
+          ],
+          [
+            7,
+            2,
+            4
+          ],
+          [
+            7,
+            2,
+            5
+          ],
+          [
+            7,
+            2,
+            6
+          ],
+          [
+            7,
+            2,
+            7
+          ],
+          [
+            7,
+            3,
+            1
+          ],
+          [
+            7,
+            3,
+            7
+          ],
+          [
+            7,
+            4,
+            1
+          ],
+          [
+            7,
+            4,
+            7
+          ],
+          [
+            7,
+            5,
+            1
+          ],
+          [
+            7,
+            5,
+            7
+          ],
+          [
+            7,
+            6,
+            1
+          ],
+          [
+            7,
+            6,
+            7
+          ],
+          [
+            7,
+            7,
+            0
+          ],
+          [
+            7,
+            7,
+            1
+          ],
+          [
+            7,
+            7,
+            7
+          ],
+          [
+            7,
+            7,
+            13
+          ],
+          [
+            7,
+            7,
+            14
+          ],
+          [
+            7,
+            8,
+            1
+          ],
+          [
+            7,
+            8,
+            7
+          ],
+          [
+            7,
+            9,
+            1
+          ],
+          [
+            7,
+            9,
+            7
+          ],
+          [
+            7,
+            10,
+            1
+          ],
+          [
+            7,
+            10,
+            7
+          ],
+          [
+            7,
+            11,
+            1
+          ],
+          [
+            7,
+            11,
+            7
+          ],
+          [
+            7,
+            12,
+            1
+          ],
+          [
+            7,
+            12,
+            3
+          ],
+          [
+            7,
+            12,
+            4
+          ],
+          [
+            7,
+            12,
+            5
+          ],
+          [
+            7,
+            12,
+            6
+          ],
+          [
+            7,
+            12,
+            7
+          ],
+          [
+            7,
+            13,
+            7
+          ],
+          [
+            7,
+            14,
+            7
+          ],
+          [
+            8,
+            7,
+            7
+          ],
+          [
+            8,
+            7,
+            13
+          ],
+          [
+            8,
+            12,
+            1
+          ],
+          [
+            8,
+            12,
+            2
+          ],
+          [
+            8,
+            12,
+            3
+          ],
+          [
+            9,
+            7,
+            7
+          ],
+          [
+            9,
+            7,
+            13
+          ],
+          [
+            10,
+            7,
+            7
+          ],
+          [
+            10,
+            7,
+            13
+          ],
+          [
+            11,
+            7,
+            7
+          ],
+          [
+            11,
+            7,
+            13
+          ],
+          [
+            12,
+            6,
+            11
+          ],
+          [
+            12,
+            6,
+            12
+          ],
+          [
+            12,
+            6,
+            13
+          ],
+          [
+            12,
+            7,
+            7
+          ],
+          [
+            12,
+            7,
+            8
+          ],
+          [
+            12,
+            7,
+            9
+          ],
+          [
+            12,
+            7,
+            10
+          ],
+          [
+            12,
+            7,
+            11
+          ],
+          [
+            12,
+            7,
+            13
+          ],
+          [
+            13,
+            7,
+            7
+          ],
+          [
+            14,
+            7,
+            7
+          ]
+        ]
+      },
+      "bounds": {
+        "branches": 81,
+        "edges": 82,
+        "cycles": 2,
+        "rate_upper": "201/1000",
+        "dimension": "1 + log(81)/log(15)",
+        "dimension_milli_floor": 2622
+      },
+      "entropy": "log 81",
+      "rate": "201/1000",
+      "theorem": "Mixing suspension with Hausdorff dimension 1 + log(81)/log(15). Its second homology has infinite rank. The plot shows the central section."
+    },
+    {
+      "id": "lace-21",
+      "name": "Three vanes",
+      "family": "lace",
+      "trial": 384,
+      "params": {
+        "m": 15,
+        "digits": [
+          [
+            0,
+            7,
+            7
+          ],
+          [
+            1,
+            4,
+            12
+          ],
+          [
+            1,
+            4,
+            13
+          ],
+          [
+            1,
+            5,
+            7
+          ],
+          [
+            1,
+            5,
+            8
+          ],
+          [
+            1,
+            5,
+            9
+          ],
+          [
+            1,
+            5,
+            10
+          ],
+          [
+            1,
+            5,
+            11
+          ],
+          [
+            1,
+            5,
+            12
+          ],
+          [
+            1,
+            6,
+            7
+          ],
+          [
+            1,
+            7,
+            7
+          ],
+          [
+            2,
+            4,
+            13
+          ],
+          [
+            2,
+            7,
+            7
+          ],
+          [
+            3,
+            4,
+            13
+          ],
+          [
+            3,
+            7,
+            7
+          ],
+          [
+            4,
+            4,
+            13
+          ],
+          [
+            4,
+            5,
+            13
+          ],
+          [
+            4,
+            6,
+            13
+          ],
+          [
+            4,
+            7,
+            7
+          ],
+          [
+            4,
+            12,
+            1
+          ],
+          [
+            4,
+            13,
+            1
+          ],
+          [
+            4,
+            13,
+            2
+          ],
+          [
+            4,
+            13,
+            3
+          ],
+          [
+            4,
+            13,
+            4
+          ],
+          [
+            5,
+            6,
+            13
+          ],
+          [
+            5,
+            7,
+            1
+          ],
+          [
+            5,
+            7,
+            7
+          ],
+          [
+            5,
+            8,
+            1
+          ],
+          [
+            5,
+            9,
+            1
+          ],
+          [
+            5,
+            10,
+            1
+          ],
+          [
+            5,
+            11,
+            1
+          ],
+          [
+            5,
+            12,
+            1
+          ],
+          [
+            5,
+            13,
+            4
+          ],
+          [
+            6,
+            6,
+            13
+          ],
+          [
+            6,
+            7,
+            1
+          ],
+          [
+            6,
+            7,
+            7
+          ],
+          [
+            6,
+            13,
+            4
+          ],
+          [
+            6,
+            13,
+            5
+          ],
+          [
+            6,
+            13,
+            6
+          ],
+          [
+            6,
+            13,
+            7
+          ],
+          [
+            7,
+            0,
+            7
+          ],
+          [
+            7,
+            1,
+            5
+          ],
+          [
+            7,
+            1,
+            6
+          ],
+          [
+            7,
+            1,
+            7
+          ],
+          [
+            7,
+            2,
+            7
+          ],
+          [
+            7,
+            3,
+            7
+          ],
+          [
+            7,
+            4,
+            7
+          ],
+          [
+            7,
+            5,
+            7
+          ],
+          [
+            7,
+            6,
+            7
+          ],
+          [
+            7,
+            6,
+            13
+          ],
+          [
+            7,
+            7,
+            0
+          ],
+          [
+            7,
+            7,
+            1
+          ],
+          [
+            7,
+            7,
+            2
+          ],
+          [
+            7,
+            7,
+            3
+          ],
+          [
+            7,
+            7,
+            4
+          ],
+          [
+            7,
+            7,
+            5
+          ],
+          [
+            7,
+            7,
+            6
+          ],
+          [
+            7,
+            7,
+            7
+          ],
+          [
+            7,
+            7,
+            13
+          ],
+          [
+            7,
+            7,
+            14
+          ],
+          [
+            7,
+            13,
+            7
+          ],
+          [
+            7,
+            14,
+            7
+          ],
+          [
+            8,
+            1,
+            5
+          ],
+          [
+            9,
+            1,
+            5
+          ],
+          [
+            10,
+            1,
+            5
+          ],
+          [
+            11,
+            1,
+            5
+          ],
+          [
+            12,
+            1,
+            4
+          ],
+          [
+            12,
+            1,
+            5
+          ],
+          [
+            13,
+            1,
+            4
+          ],
+          [
+            13,
+            2,
+            4
+          ],
+          [
+            13,
+            3,
+            4
+          ],
+          [
+            13,
+            4,
+            4
+          ],
+          [
+            13,
+            4,
+            5
+          ],
+          [
+            13,
+            4,
+            6
+          ],
+          [
+            13,
+            5,
+            6
+          ],
+          [
+            13,
+            6,
+            6
+          ],
+          [
+            13,
+            7,
+            6
+          ],
+          [
+            13,
+            7,
+            7
+          ],
+          [
+            14,
+            7,
+            7
+          ]
+        ]
+      },
+      "bounds": {
+        "branches": 79,
+        "edges": 78,
+        "cycles": 0,
+        "rate_upper": "199/1000",
+        "dimension": "1 + log(79)/log(15)",
+        "dimension_milli_floor": 2613
+      },
+      "entropy": "log 79",
+      "rate": "199/1000",
+      "theorem": "Mixing suspension with Hausdorff dimension 1 + log(79)/log(15). The whole attractor is contractible. The plot shows the central section."
+    },
+    {
+      "id": "lace-22",
+      "name": "Six elbows",
+      "family": "lace",
+      "trial": 407,
+      "params": {
+        "m": 15,
+        "digits": [
+          [
+            0,
+            7,
+            7
+          ],
+          [
+            1,
+            7,
+            7
+          ],
+          [
+            1,
+            8,
+            6
+          ],
+          [
+            1,
+            8,
+            7
+          ],
+          [
+            2,
+            8,
+            6
+          ],
+          [
+            2,
+            9,
+            6
+          ],
+          [
+            3,
+            9,
+            6
+          ],
+          [
+            4,
+            8,
+            6
+          ],
+          [
+            4,
+            9,
+            6
+          ],
+          [
+            5,
+            8,
+            6
+          ],
+          [
+            5,
+            8,
+            10
+          ],
+          [
+            5,
+            8,
+            11
+          ],
+          [
+            5,
+            8,
+            12
+          ],
+          [
+            6,
+            1,
+            8
+          ],
+          [
+            6,
+            2,
+            8
+          ],
+          [
+            6,
+            2,
+            9
+          ],
+          [
+            6,
+            3,
+            9
+          ],
+          [
+            6,
+            4,
+            8
+          ],
+          [
+            6,
+            4,
+            9
+          ],
+          [
+            6,
+            5,
+            8
+          ],
+          [
+            6,
+            6,
+            8
+          ],
+          [
+            6,
+            7,
+            7
+          ],
+          [
+            6,
+            7,
+            8
+          ],
+          [
+            6,
+            7,
+            13
+          ],
+          [
+            6,
+            8,
+            6
+          ],
+          [
+            6,
+            8,
+            7
+          ],
+          [
+            6,
+            8,
+            8
+          ],
+          [
+            6,
+            8,
+            9
+          ],
+          [
+            6,
+            8,
+            10
+          ],
+          [
+            6,
+            8,
+            12
+          ],
+          [
+            6,
+            8,
+            13
+          ],
+          [
+            7,
+            0,
+            7
+          ],
+          [
+            7,
+            1,
+            7
+          ],
+          [
+            7,
+            1,
+            8
+          ],
+          [
+            7,
+            6,
+            7
+          ],
+          [
+            7,
+            6,
+            8
+          ],
+          [
+            7,
+            7,
+            0
+          ],
+          [
+            7,
+            7,
+            1
+          ],
+          [
+            7,
+            7,
+            6
+          ],
+          [
+            7,
+            7,
+            7
+          ],
+          [
+            7,
+            7,
+            8
+          ],
+          [
+            7,
+            7,
+            13
+          ],
+          [
+            7,
+            7,
+            14
+          ],
+          [
+            7,
+            8,
+            6
+          ],
+          [
+            7,
+            8,
+            7
+          ],
+          [
+            7,
+            13,
+            6
+          ],
+          [
+            7,
+            13,
+            7
+          ],
+          [
+            7,
+            14,
+            7
+          ],
+          [
+            8,
+            6,
+            1
+          ],
+          [
+            8,
+            6,
+            2
+          ],
+          [
+            8,
+            6,
+            4
+          ],
+          [
+            8,
+            6,
+            5
+          ],
+          [
+            8,
+            6,
+            6
+          ],
+          [
+            8,
+            6,
+            7
+          ],
+          [
+            8,
+            6,
+            8
+          ],
+          [
+            8,
+            7,
+            1
+          ],
+          [
+            8,
+            7,
+            6
+          ],
+          [
+            8,
+            7,
+            7
+          ],
+          [
+            8,
+            8,
+            6
+          ],
+          [
+            8,
+            9,
+            6
+          ],
+          [
+            8,
+            10,
+            5
+          ],
+          [
+            8,
+            10,
+            6
+          ],
+          [
+            8,
+            11,
+            5
+          ],
+          [
+            8,
+            12,
+            5
+          ],
+          [
+            8,
+            12,
+            6
+          ],
+          [
+            8,
+            13,
+            6
+          ],
+          [
+            9,
+            6,
+            2
+          ],
+          [
+            9,
+            6,
+            3
+          ],
+          [
+            9,
+            6,
+            4
+          ],
+          [
+            9,
+            6,
+            8
+          ],
+          [
+            10,
+            5,
+            8
+          ],
+          [
+            10,
+            6,
+            8
+          ],
+          [
+            11,
+            5,
+            8
+          ],
+          [
+            12,
+            5,
+            8
+          ],
+          [
+            12,
+            6,
+            8
+          ],
+          [
+            13,
+            6,
+            7
+          ],
+          [
+            13,
+            6,
+            8
+          ],
+          [
+            13,
+            7,
+            7
+          ],
+          [
+            14,
+            7,
+            7
+          ]
+        ]
+      },
+      "bounds": {
+        "branches": 79,
+        "edges": 90,
+        "cycles": 12,
+        "rate_upper": "199/1000",
+        "dimension": "1 + log(79)/log(15)",
+        "dimension_milli_floor": 2613
+      },
+      "entropy": "log 79",
+      "rate": "199/1000",
+      "theorem": "Mixing suspension with Hausdorff dimension 1 + log(79)/log(15). Its second homology has infinite rank. The plot shows the central section."
+    },
+    {
+      "id": "lace-23",
+      "name": "Torn envelope",
+      "family": "lace",
+      "trial": 288,
+      "params": {
+        "m": 15,
+        "digits": [
+          [
+            0,
+            7,
+            7
+          ],
+          [
+            1,
+            7,
+            7
+          ],
+          [
+            1,
+            7,
+            8
+          ],
+          [
+            1,
+            8,
+            8
+          ],
+          [
+            1,
+            8,
+            9
+          ],
+          [
+            1,
+            9,
+            9
+          ],
+          [
+            1,
+            9,
+            10
+          ],
+          [
+            1,
+            9,
+            12
+          ],
+          [
+            1,
+            9,
+            13
+          ],
+          [
+            1,
+            10,
+            10
+          ],
+          [
+            1,
+            10,
+            11
+          ],
+          [
+            1,
+            10,
+            12
+          ],
+          [
+            2,
+            9,
+            13
+          ],
+          [
+            3,
+            9,
+            13
+          ],
+          [
+            4,
+            9,
+            13
+          ],
+          [
+            5,
+            2,
+            13
+          ],
+          [
+            5,
+            3,
+            13
+          ],
+          [
+            5,
+            4,
+            13
+          ],
+          [
+            5,
+            5,
+            13
+          ],
+          [
+            5,
+            6,
+            13
+          ],
+          [
+            5,
+            7,
+            13
+          ],
+          [
+            5,
+            8,
+            13
+          ],
+          [
+            5,
+            9,
+            13
+          ],
+          [
+            5,
+            10,
+            13
+          ],
+          [
+            5,
+            11,
+            12
+          ],
+          [
+            5,
+            11,
+            13
+          ],
+          [
+            5,
+            12,
+            12
+          ],
+          [
+            5,
+            13,
+            6
+          ],
+          [
+            5,
+            13,
+            7
+          ],
+          [
+            5,
+            13,
+            8
+          ],
+          [
+            5,
+            13,
+            9
+          ],
+          [
+            5,
+            13,
+            10
+          ],
+          [
+            5,
+            13,
+            11
+          ],
+          [
+            5,
+            13,
+            12
+          ],
+          [
+            6,
+            1,
+            8
+          ],
+          [
+            6,
+            1,
+            9
+          ],
+          [
+            6,
+            1,
+            10
+          ],
+          [
+            6,
+            1,
+            11
+          ],
+          [
+            6,
+            1,
+            12
+          ],
+          [
+            6,
+            1,
+            13
+          ],
+          [
+            6,
+            2,
+            7
+          ],
+          [
+            6,
+            2,
+            8
+          ],
+          [
+            6,
+            2,
+            13
+          ],
+          [
+            6,
+            4,
+            13
+          ],
+          [
+            6,
+            7,
+            13
+          ],
+          [
+            6,
+            8,
+            1
+          ],
+          [
+            6,
+            9,
+            1
+          ],
+          [
+            6,
+            10,
+            1
+          ],
+          [
+            6,
+            11,
+            1
+          ],
+          [
+            6,
+            12,
+            1
+          ],
+          [
+            6,
+            13,
+            1
+          ],
+          [
+            6,
+            13,
+            2
+          ],
+          [
+            6,
+            13,
+            3
+          ],
+          [
+            6,
+            13,
+            4
+          ],
+          [
+            6,
+            13,
+            5
+          ],
+          [
+            6,
+            13,
+            6
+          ],
+          [
+            7,
+            0,
+            7
+          ],
+          [
+            7,
+            1,
+            7
+          ],
+          [
+            7,
+            2,
+            7
+          ],
+          [
+            7,
+            3,
+            7
+          ],
+          [
+            7,
+            4,
+            7
+          ],
+          [
+            7,
+            4,
+            13
+          ],
+          [
+            7,
+            5,
+            7
+          ],
+          [
+            7,
+            6,
+            7
+          ],
+          [
+            7,
+            7,
+            0
+          ],
+          [
+            7,
+            7,
+            1
+          ],
+          [
+            7,
+            7,
+            7
+          ],
+          [
+            7,
+            7,
+            13
+          ],
+          [
+            7,
+            7,
+            14
+          ],
+          [
+            7,
+            8,
+            1
+          ],
+          [
+            7,
+            13,
+            6
+          ],
+          [
+            7,
+            13,
+            7
+          ],
+          [
+            7,
+            14,
+            7
+          ],
+          [
+            8,
+            4,
+            13
+          ],
+          [
+            9,
+            3,
+            13
+          ],
+          [
+            9,
+            4,
+            13
+          ],
+          [
+            10,
+            3,
+            13
+          ],
+          [
+            11,
+            3,
+            13
+          ],
+          [
+            12,
+            3,
+            11
+          ],
+          [
+            12,
+            3,
+            12
+          ],
+          [
+            12,
+            3,
+            13
+          ],
+          [
+            13,
+            3,
+            9
+          ],
+          [
+            13,
+            3,
+            10
+          ],
+          [
+            13,
+            3,
+            11
+          ],
+          [
+            13,
+            4,
+            9
+          ],
+          [
+            13,
+            5,
+            9
+          ],
+          [
+            13,
+            6,
+            7
+          ],
+          [
+            13,
+            6,
+            8
+          ],
+          [
+            13,
+            6,
+            9
+          ],
+          [
+            13,
+            7,
+            7
+          ],
+          [
+            14,
+            7,
+            7
+          ]
+        ]
+      },
+      "bounds": {
+        "branches": 91,
+        "edges": 90,
+        "cycles": 0,
+        "rate_upper": "206/1000",
+        "dimension": "1 + log(91)/log(15)",
+        "dimension_milli_floor": 2665
+      },
+      "entropy": "log 91",
+      "rate": "206/1000",
+      "theorem": "Mixing suspension with Hausdorff dimension 1 + log(91)/log(15). The whole attractor is contractible. The plot shows the central section."
+    },
+    {
+      "id": "lace-24",
+      "name": "Braided trident",
+      "family": "lace",
+      "trial": 36,
+      "params": {
+        "m": 15,
+        "digits": [
+          [
+            0,
+            7,
+            7
+          ],
+          [
+            1,
+            6,
+            6
+          ],
+          [
+            1,
+            7,
+            6
+          ],
+          [
+            1,
+            7,
+            7
+          ],
+          [
+            2,
+            5,
+            6
+          ],
+          [
+            2,
+            6,
+            6
+          ],
+          [
+            3,
+            5,
+            6
+          ],
+          [
+            4,
+            5,
+            6
+          ],
+          [
+            4,
+            6,
+            5
+          ],
+          [
+            4,
+            6,
+            6
+          ],
+          [
+            4,
+            6,
+            7
+          ],
+          [
+            4,
+            7,
+            7
+          ],
+          [
+            5,
+            4,
+            6
+          ],
+          [
+            5,
+            5,
+            6
+          ],
+          [
+            5,
+            6,
+            2
+          ],
+          [
+            5,
+            6,
+            3
+          ],
+          [
+            5,
+            6,
+            4
+          ],
+          [
+            5,
+            6,
+            5
+          ],
+          [
+            5,
+            7,
+            7
+          ],
+          [
+            6,
+            1,
+            6
+          ],
+          [
+            6,
+            1,
+            7
+          ],
+          [
+            6,
+            2,
+            5
+          ],
+          [
+            6,
+            2,
+            6
+          ],
+          [
+            6,
+            3,
+            5
+          ],
+          [
+            6,
+            4,
+            5
+          ],
+          [
+            6,
+            4,
+            6
+          ],
+          [
+            6,
+            5,
+            4
+          ],
+          [
+            6,
+            5,
+            5
+          ],
+          [
+            6,
+            6,
+            1
+          ],
+          [
+            6,
+            6,
+            2
+          ],
+          [
+            6,
+            6,
+            4
+          ],
+          [
+            6,
+            7,
+            4
+          ],
+          [
+            6,
+            7,
+            7
+          ],
+          [
+            7,
+            0,
+            7
+          ],
+          [
+            7,
+            1,
+            7
+          ],
+          [
+            7,
+            4,
+            6
+          ],
+          [
+            7,
+            4,
+            7
+          ],
+          [
+            7,
+            5,
+            7
+          ],
+          [
+            7,
+            6,
+            1
+          ],
+          [
+            7,
+            6,
+            7
+          ],
+          [
+            7,
+            7,
+            0
+          ],
+          [
+            7,
+            7,
+            1
+          ],
+          [
+            7,
+            7,
+            4
+          ],
+          [
+            7,
+            7,
+            5
+          ],
+          [
+            7,
+            7,
+            6
+          ],
+          [
+            7,
+            7,
+            7
+          ],
+          [
+            7,
+            7,
+            8
+          ],
+          [
+            7,
+            7,
+            9
+          ],
+          [
+            7,
+            7,
+            10
+          ],
+          [
+            7,
+            7,
+            13
+          ],
+          [
+            7,
+            7,
+            14
+          ],
+          [
+            7,
+            8,
+            7
+          ],
+          [
+            7,
+            8,
+            13
+          ],
+          [
+            7,
+            9,
+            7
+          ],
+          [
+            7,
+            10,
+            7
+          ],
+          [
+            7,
+            10,
+            8
+          ],
+          [
+            7,
+            13,
+            7
+          ],
+          [
+            7,
+            14,
+            7
+          ],
+          [
+            8,
+            7,
+            7
+          ],
+          [
+            8,
+            7,
+            10
+          ],
+          [
+            8,
+            8,
+            10
+          ],
+          [
+            8,
+            8,
+            12
+          ],
+          [
+            8,
+            8,
+            13
+          ],
+          [
+            8,
+            9,
+            9
+          ],
+          [
+            8,
+            9,
+            10
+          ],
+          [
+            8,
+            10,
+            8
+          ],
+          [
+            8,
+            10,
+            9
+          ],
+          [
+            8,
+            11,
+            9
+          ],
+          [
+            8,
+            12,
+            8
+          ],
+          [
+            8,
+            12,
+            9
+          ],
+          [
+            8,
+            13,
+            7
+          ],
+          [
+            8,
+            13,
+            8
+          ],
+          [
+            9,
+            7,
+            7
+          ],
+          [
+            9,
+            8,
+            9
+          ],
+          [
+            9,
+            8,
+            10
+          ],
+          [
+            9,
+            8,
+            11
+          ],
+          [
+            9,
+            8,
+            12
+          ],
+          [
+            9,
+            9,
+            8
+          ],
+          [
+            9,
+            10,
+            8
+          ],
+          [
+            10,
+            7,
+            7
+          ],
+          [
+            10,
+            8,
+            7
+          ],
+          [
+            10,
+            8,
+            8
+          ],
+          [
+            10,
+            8,
+            9
+          ],
+          [
+            10,
+            9,
+            8
+          ],
+          [
+            11,
+            9,
+            8
+          ],
+          [
+            12,
+            8,
+            8
+          ],
+          [
+            12,
+            9,
+            8
+          ],
+          [
+            13,
+            7,
+            7
+          ],
+          [
+            13,
+            7,
+            8
+          ],
+          [
+            13,
+            8,
+            8
+          ],
+          [
+            14,
+            7,
+            7
+          ]
+        ]
+      },
+      "bounds": {
+        "branches": 91,
+        "edges": 96,
+        "cycles": 6,
+        "rate_upper": "206/1000",
+        "dimension": "1 + log(91)/log(15)",
+        "dimension_milli_floor": 2665
+      },
+      "entropy": "log 91",
+      "rate": "206/1000",
+      "theorem": "Mixing suspension with Hausdorff dimension 1 + log(91)/log(15). Its second homology has infinite rank. The plot shows the central section."
+    }
+  ],
+  "counts": {
+    "solenoid": 384,
+    "graph": 192,
+    "lace": 1567
+  },
+  "alternates": [
+    "solenoid",
+    "graph",
+    "lace-07-0",
+    "lace-07-1",
+    "lace-09-0",
+    "lace-09-1",
+    "lace-11-0",
+    "lace-11-1",
+    "lace-13-0",
+    "lace-13-1",
+    "lace-15-0",
+    "lace-15-1"
+  ]
+}

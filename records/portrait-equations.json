@@ -544,6 +544,36 @@
       "text": "Angles are in radians modulo 2π. Each visit contributes one sample to the real and imaginary coordinates of Z.",
       "parameters": "Rotation increments (α, β) = (2π/100)(√2, √3). Both maps start at (u, v) = 2π(15485863, 32452843)/(2⁶¹ − 1). Each panel uses 2²⁴ consecutive states. The cat-map update is exact on this rational grid.",
       "source": "results/art_20261122/rosette/README.md"
+    },
+    "atlas-solenoid": {
+      "system": "Equal dimension, different solenoids",
+      "tex": "y=dx\\pmod{2\\pi},\\quad z'=A(y)e^{iB(x)}+\\tfrac{c}{100}e^{iky}+\\left(\\frac{1+(b/100)\\cos x}{d}\\right)^{3/2}e^{ijx}z.",
+      "text": "The disk centers form a rotating polygon. The proof gives the amplitude A and angle B. Both samples start at angle 2π · 161803399 / 1000000007 with z = 0.",
+      "parameters": "**Left · Case 7** (Toothed crown). **Right · Case 19** (Folded heart). Degree 11 with bias 0.91 on the left. Degree 31 with bias 0.29 on the right. [Exact settings and certificates](records/atlas.json)",
+      "source": "docs/atlas-solenoid.md",
+      "sources": [
+        "research/atlas/solenoid.py"
+      ]
+    },
+    "atlas-graph": {
+      "system": "Rough attracting tori",
+      "tex": "x'=Ax,\\qquad z'=C(x')+r(z-C(x))+e(1-r)\\sin(2\\pi u').",
+      "text": "The phase x = (u, v) evolves by A(u, v) = (v, tv − u) modulo 1. C sets the smooth profile. The exact record stores r and e as percentages. The initial phase has numerators 161803399 and 141421357 over 1000000007 with z = C(x).",
+      "parameters": "**Left · Case 4** (Clover valve). **Right · Case 17** (Thorn bow). Trace 6 and r = 9/25 on the left. Trace 19 and r = 8/25 on the right. [Exact settings and certificates](records/atlas.json)",
+      "source": "docs/atlas-graph.md",
+      "sources": [
+        "research/atlas/graph.py"
+      ]
+    },
+    "atlas-lace": {
+      "system": "Spatial sections of tent maps",
+      "tex": "t'=T_k(t),\\qquad Y'=\\frac{h(t')}{m}\\left(\\frac{Y}{h(t)}+D_i\\right),\\quad h(t)=(4t(1-t))^{1/4}.",
+      "text": "The phase runs over k full tent laps. The report defines the endpoint limits and the digit order. Each panel samples the section at t = 1/2 by address iteration from zero with seed 0x9e3779b9.",
+      "parameters": "**Left · Case 1** (Split frame). **Right · Case 2** (Box kite). Both maps have mesh 9 and 43 branches. The first contact graph has cycle rank 0 on the left and 3 on the right. [Exact settings and certificates](records/atlas.json)",
+      "source": "docs/atlas-lace.md",
+      "sources": [
+        "research/atlas/lace.py"
+      ]
     }
   }
 }

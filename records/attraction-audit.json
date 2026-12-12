@@ -1,0 +1,1596 @@
+{
+  "schema": 1,
+  "rows": [
+    {
+      "id": "icosahedral",
+      "title": "Icosahedral Gaussian flow",
+      "cases": [
+        {
+          "panels": [
+            "177",
+            "183"
+          ],
+          "attraction": "trapped",
+          "chaos": "open",
+          "result": "A compact global attractor of zero volume includes a stable central equilibrium. Both outer spirals show sustained numerical expansion.",
+          "gap": "The spirals may fail to attract on their own.",
+          "evidence": [
+            "docs/icosahedral-flow.md",
+            "docs/icosahedral-structure.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tetrahedral",
+      "title": "Tetrahedral Gaussian flow",
+      "cases": [
+        {
+          "panels": [
+            "421",
+            "565"
+          ],
+          "attraction": "trapped",
+          "chaos": "open",
+          "result": "Absorbing balls give a global attractor of zero volume. Small starts converge to the center.",
+          "gap": "A separate attracting set for the outer motion is unverified.",
+          "evidence": [
+            "docs/tetrahedral-flow.md",
+            "docs/tetrahedral-equilibria.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gaussian-vortex",
+      "title": "Localized Gaussian vortices",
+      "cases": [
+        {
+          "panels": [
+            "77"
+          ],
+          "attraction": "trapped",
+          "chaos": "open",
+          "result": "Confinement gives a compact global attractor of zero volume. A competing cycle appears numerically.",
+          "gap": "The three throats have no separate basin certificate.",
+          "evidence": [
+            "docs/gaussian-vortex.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "twist",
+      "title": "Dissipative three-axis twist map",
+      "cases": [
+        {
+          "panels": [
+            "1709",
+            "3254"
+          ],
+          "attraction": "trapped",
+          "chaos": "open",
+          "result": "Strict radial absorption and constant volume contraction give a compact global attractor of zero volume.",
+          "gap": "Case 1709 also shows regular motion. Neither expanding sample is isolated.",
+          "evidence": [
+            "docs/twist-geometry.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "raar",
+      "title": "RAAR between spatial circles",
+      "cases": [
+        {
+          "panels": [
+            "1051"
+          ],
+          "attraction": "trapped",
+          "chaos": "entropy",
+          "result": "A strict trap includes a fold and periodic orbits of every least period 49, 56, 63, … . Entropy exceeds 0.032496 per step.",
+          "gap": "Transitivity and density of the plotted orbit remain open.",
+          "evidence": [
+            "docs/raar-trapping.md",
+            "docs/raar-critical-membership.md",
+            "results/low_hanging_20261122/algorithms/README.md"
+          ]
+        },
+        {
+          "panels": [
+            "1483"
+          ],
+          "attraction": "open",
+          "chaos": "open",
+          "result": "The map has no fixed points. Leading expansion is numerical.",
+          "gap": "The Case 1051 windows do not certify this circle pair.",
+          "evidence": [
+            "docs/raar-structure.md",
+            "docs/raar-circles.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "raar-constellations",
+      "title": "RAAR with finite spatial point sets",
+      "cases": [
+        {
+          "panels": [
+            "1504",
+            "1725"
+          ],
+          "attraction": "open",
+          "chaos": "open",
+          "result": "Curved sheets retain positive leading growth across the 33 sampled starts.",
+          "gap": "Boundedness does not control ties or singular circle projections.",
+          "evidence": [
+            "docs/raar-constellations.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "soft-constellations",
+      "title": "Gaussian posterior mean and a circle",
+      "cases": [
+        {
+          "panels": [
+            "29"
+          ],
+          "attraction": "open",
+          "chaos": "open",
+          "result": "The two numerical lobes alternate.",
+          "gap": "No trapping certificate separates the orbit from the singular axis.",
+          "evidence": [
+            "docs/soft-constellations.md"
+          ]
+        },
+        {
+          "panels": [
+            "156"
+          ],
+          "attraction": "trapped",
+          "chaos": "entropy",
+          "result": "The connected attracting set contains periodic points of two unstable indices and has entropy at least log(2)/6.",
+          "gap": "How much of that set the ribbon visits is unknown.",
+          "evidence": [
+            "docs/soft-constellation-trapping.md",
+            "docs/soft-symbolic-dynamics/manuscript.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "soft-sphere",
+      "title": "Gaussian posterior mean and a sphere",
+      "cases": [
+        {
+          "panels": [
+            "155",
+            "251"
+          ],
+          "attraction": "open",
+          "chaos": "open",
+          "result": "Both retain expansion in long runs and higher precision. A radial estimate bounds regular trajectories.",
+          "gap": "The radial estimate does not exclude singular projection inputs.",
+          "evidence": [
+            "docs/soft-sphere/manuscript.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "canonical-sphere",
+      "title": "Canonical posterior maps: ribbon and spatial folds",
+      "cases": [
+        {
+          "panels": [
+            "163"
+          ],
+          "attraction": "open",
+          "chaos": "open",
+          "result": "The tetrahedral ribbon retains expansion in long runs.",
+          "gap": "The cubic trapping proof uses a different set of sites.",
+          "evidence": [
+            "docs/canonical-sphere/manuscript.md"
+          ]
+        },
+        {
+          "panels": [
+            "653"
+          ],
+          "attraction": "trapped",
+          "chaos": "open",
+          "result": "A strict cubic trap contains merging histories and a homoclinic return.",
+          "gap": "Neither positive entropy nor identification with the folded sheet follows.",
+          "evidence": [
+            "results/canonical-collision/README.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "product-alphabet",
+      "title": "Product-alphabet posterior maps",
+      "cases": [
+        {
+          "panels": [
+            "988"
+          ],
+          "attraction": "open",
+          "chaos": "separate",
+          "result": "An invariant core has positive entropy and fails Lyapunov stability. It cannot itself be a stable attractor.",
+          "gap": "Attraction of the larger four-wing shape remains open.",
+          "evidence": [
+            "docs/product-alphabet/manuscript.md",
+            "results/product-attractor-status/README.md"
+          ]
+        },
+        {
+          "panels": [
+            "489"
+          ],
+          "attraction": "open",
+          "chaos": "open",
+          "result": "The layered arches coexist numerically with fixed outcomes.",
+          "gap": "No trap for the arches is established.",
+          "evidence": [
+            "docs/product-alphabet/manuscript.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "product-irregular",
+      "title": "Nonuniform product posteriors",
+      "cases": [
+        {
+          "panels": [
+            "6"
+          ],
+          "attraction": "open",
+          "chaos": "open",
+          "result": "The folded shell persists across starts and higher precision.",
+          "gap": "The geometry and attraction of the shell remain unresolved.",
+          "evidence": [
+            "docs/product-alphabet/manuscript.md"
+          ]
+        },
+        {
+          "panels": [
+            "7"
+          ],
+          "attraction": "open",
+          "chaos": "open",
+          "result": "The sample twice leaves the enlarged portrait bounds in an extended run.",
+          "gap": "The plotted range cannot serve as a trapping proof.",
+          "evidence": [
+            "results/product-highorder/README.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "raar-constellation-columns",
+      "title": "Finite-point RAAR: fragmented columns and sheets",
+      "cases": [
+        {
+          "panels": [
+            "124",
+            "896"
+          ],
+          "attraction": "open",
+          "chaos": "open",
+          "result": "Columns and sheets retain positive leading growth across the 33 sampled starts.",
+          "gap": "Boundedness does not control ties or singular circle projections.",
+          "evidence": [
+            "docs/raar-constellations.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "raar-constellation-fans",
+      "title": "Finite-point RAAR: fans and sparse branches",
+      "cases": [
+        {
+          "panels": [
+            "611",
+            "1873"
+          ],
+          "attraction": "open",
+          "chaos": "open",
+          "result": "Fans and sparse branches retain positive leading growth across the 33 sampled starts.",
+          "gap": "Boundedness does not control ties or singular circle projections.",
+          "evidence": [
+            "docs/raar-constellations.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "anderson",
+      "title": "Scalar iteration with acceleration memory",
+      "cases": [
+        {
+          "panels": [
+            "54",
+            "449"
+          ],
+          "attraction": "trapped",
+          "chaos": "open",
+          "result": "The three-history maps have compact global attractors and a locally attracting diagonal root. The scalar iterations converge globally.",
+          "gap": "The irregular memory clouds may be transients.",
+          "evidence": [
+            "docs/attraction-extensions.md#anderson",
+            "docs/anderson-memory.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rk45",
+      "title": "RK45 step-size controller",
+      "cases": [
+        {
+          "panels": [
+            "335",
+            "448"
+          ],
+          "attraction": "open",
+          "chaos": "open",
+          "result": "The exact oscillator decays. Bounds for accepted solution values do not control the step proposal, which diverges at zero.",
+          "gap": "No compact global attractor on the unrestricted controller domain. Local trapping is open.",
+          "evidence": [
+            "docs/attraction-audit.md#limits-and-obstructions",
+            "docs/rk45-controller/manuscript.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rk23",
+      "title": "RK23 step-size controller",
+      "cases": [
+        {
+          "panels": [
+            "381",
+            "883"
+          ],
+          "attraction": "open",
+          "chaos": "open",
+          "result": "The exact oscillator decays. Bounds for accepted solution values do not control the step proposal, which diverges at zero.",
+          "gap": "No compact global attractor on the unrestricted controller domain. Local trapping is open.",
+          "evidence": [
+            "docs/attraction-audit.md#limits-and-obstructions",
+            "docs/rk23-controller/manuscript.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yogi-tanh",
+      "title": "Smooth Yogi memory",
+      "cases": [
+        {
+          "panels": [
+            "2850"
+          ],
+          "attraction": "open",
+          "chaos": "open",
+          "result": "One leading rate is positive in the autonomous run. The library cold start instead approaches the fixed line.",
+          "gap": "A compact attractor would have to avoid the fixed line.",
+          "evidence": [
+            "docs/attraction-audit.md#limits-and-obstructions",
+            "docs/yogi-tanh.md"
+          ]
+        },
+        {
+          "panels": [
+            "39"
+          ],
+          "attraction": "open",
+          "chaos": "open",
+          "result": "Two finite-time rates stay positive in this smooth optimizer regime.",
+          "gap": "Two expanding directions and local attraction remain unproved.",
+          "evidence": [
+            "docs/attraction-audit.md#limits-and-obstructions",
+            "docs/yogi-tanh.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sinkhorn-balanced",
+      "title": "Matrix scaling with unequal rates",
+      "cases": [
+        {
+          "panels": [
+            "150",
+            "987"
+          ],
+          "attraction": "open",
+          "chaos": "open",
+          "result": "Both row relaxation rates exceed two. Large row coordinates necessarily escape. Two measured exponents remain positive.",
+          "gap": "No compact global attractor exists. A local trap for the sampled bands remains open.",
+          "evidence": [
+            "docs/attraction-audit.md#limits-and-obstructions",
+            "docs/sinkhorn-unequal-rates.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yogi-arc",
+      "title": "Yogi parameter-plane candidate",
+      "cases": [
+        {
+          "panels": [
+            "670"
+          ],
+          "attraction": "open",
+          "chaos": "open",
+          "result": "Case 670 retains expansion through five million updates. Each forward orbit is bounded.",
+          "gap": "The fixed line precludes global compact attraction. A local trap is open.",
+          "evidence": [
+            "docs/attraction-audit.md#limits-and-obstructions",
+            "docs/scalar-optimizer-boundedness.md",
+            "docs/yogi-parameter-plane.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yogi",
+      "title": "Yogi memory",
+      "cases": [
+        {
+          "panels": [
+            "44",
+            "7590"
+          ],
+          "attraction": "open",
+          "chaos": "open",
+          "result": "Two distinct shapes persist in numerical checks. Each forward orbit is bounded.",
+          "gap": "The fixed line precludes global compact attraction. A local trap is open.",
+          "evidence": [
+            "docs/attraction-audit.md#limits-and-obstructions",
+            "docs/scalar-optimizer-boundedness.md",
+            "docs/yogi-geometry.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yogi-expansion",
+      "title": "Yogi: additional expanding regimes",
+      "cases": [
+        {
+          "panels": [
+            "4214",
+            "125"
+          ],
+          "attraction": "open",
+          "chaos": "open",
+          "result": "Two finite-time rates are positive in the selected runs. Each forward orbit is bounded.",
+          "gap": "The fixed line precludes global compact attraction. A local trap is open.",
+          "evidence": [
+            "docs/attraction-audit.md#limits-and-obstructions",
+            "docs/scalar-optimizer-boundedness.md",
+            "docs/yogi-parameter-plane.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adamax",
+      "title": "Adamax memory",
+      "cases": [
+        {
+          "panels": [
+            "847",
+            "4099"
+          ],
+          "attraction": "trapped",
+          "chaos": "open",
+          "result": "A connected compact global attractor lies on finitely many sheets of dimension at most two and contains an exact two-cycle.",
+          "gap": "The expanding subsets and the competing numerical cycles still lack separate attraction proofs.",
+          "evidence": [
+            "docs/attraction-audit.md#two-scalar-optimizers",
+            "docs/adamax-structure.md",
+            "docs/adamax-geometry.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adabelief",
+      "title": "AdaBelief memory",
+      "cases": [
+        {
+          "panels": [
+            "beta1 = 0.52, beta2 = 0.15"
+          ],
+          "attraction": "trapped",
+          "chaos": "open",
+          "result": "The autonomous map has a connected compact global attractor containing a fixed point and a two-cycle.",
+          "gap": "This bound does not isolate the branching component or classify the bias-corrected transient.",
+          "evidence": [
+            "docs/attraction-audit.md#two-scalar-optimizers",
+            "docs/adabelief-quadratic.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "motor-four",
+      "title": "Four motor rows",
+      "cases": [
+        {
+          "panels": [
+            "b = 1.500",
+            "b = 1.545"
+          ],
+          "attraction": "trapped",
+          "chaos": "open",
+          "result": "Every start off the stable plane approaches an equilibrium-free connected attractor of Hausdorff dimension at least 5.",
+          "gap": "A transition from the thin braid to the broad regime is inferred numerically. Chaos is open.",
+          "evidence": [
+            "docs/attraction-audit.md#motor-motion-away-from-rest",
+            "docs/motor-four-b-study.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "motor-five",
+      "title": "Five motor rows",
+      "cases": [
+        {
+          "panels": [
+            "Contrasts 1, 2, 3",
+            "Contrasts 1, 2, 4"
+          ],
+          "attraction": "trapped",
+          "chaos": "open",
+          "result": "Every start off the stable plane approaches an equilibrium-free connected attractor of Hausdorff dimension at least 7.",
+          "gap": "The two views are projections of one 14-dimensional trajectory. Chaos is open.",
+          "evidence": [
+            "docs/attraction-audit.md#motor-motion-away-from-rest",
+            "docs/motor-five-geometry.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "motor-three-asymmetric",
+      "title": "Three motor rows with unequal rates",
+      "cases": [
+        {
+          "panels": [
+            "2566"
+          ],
+          "attraction": "trapped",
+          "chaos": "open",
+          "result": "Every start off the stable plane approaches an equilibrium-free connected attractor of Hausdorff dimension at least 3.",
+          "gap": "The three cosine occupancies do not resolve the entire eight-dimensional set. Chaos is open.",
+          "evidence": [
+            "docs/attraction-audit.md#motor-motion-away-from-rest",
+            "docs/motor-asymmetry-geometry.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "motor-eight",
+      "title": "Eight motor rows: periodic and irregular motion",
+      "cases": [
+        {
+          "panels": [
+            "Periodic orbit"
+          ],
+          "attraction": "proved",
+          "chaos": "regular",
+          "result": "At the exact source parameters near Case 16 a five-cluster cycle attracts in all 22 transverse directions.",
+          "gap": "The certificate uses exact source constants. It gives a return period without proving minimality.",
+          "evidence": [
+            "docs/motor-five-cycle-certificate.md",
+            "docs/attraction-audit.md#motor-motion-away-from-rest"
+          ]
+        },
+        {
+          "panels": [
+            "Irregular trajectory"
+          ],
+          "attraction": "trapped",
+          "chaos": "open",
+          "result": "Lane 69 approaches an equilibrium-free set of Hausdorff dimension at least 13. Six measured exponents are positive.",
+          "gap": "No proof identifies a chaotic component or six asymptotic expanding directions.",
+          "evidence": [
+            "docs/attraction-audit.md#motor-motion-away-from-rest",
+            "docs/motor-activity-continuation.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "motor-three",
+      "title": "Three symmetric motor rows",
+      "cases": [
+        {
+          "panels": [
+            "783"
+          ],
+          "attraction": "trapped",
+          "chaos": "open",
+          "result": "Every start off the stable plane approaches an equilibrium-free connected attractor of Hausdorff dimension at least 3.",
+          "gap": "The measured leading rate is positive over the observation interval. Chaos is open.",
+          "evidence": [
+            "docs/attraction-audit.md#motor-motion-away-from-rest",
+            "docs/motor-rows-gpu-survey.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "motor-pair",
+      "title": "Motor-pair model",
+      "cases": [
+        {
+          "panels": [
+            "444"
+          ],
+          "attraction": "trapped",
+          "chaos": "open",
+          "result": "Every start off the stable plane approaches an equilibrium-free connected attractor of Hausdorff dimension at least 1.",
+          "gap": "Even the neutral rate is incompletely resolved numerically. Chaos is open.",
+          "evidence": [
+            "docs/attraction-audit.md#motor-motion-away-from-rest",
+            "docs/motor-pair-gpu-survey.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "synchronematic",
+      "title": "Synchronematic oscillators",
+      "cases": [
+        {
+          "panels": [
+            "Four particles"
+          ],
+          "attraction": "open",
+          "chaos": "open",
+          "result": "The seven reduced angular coordinates lie on a compact torus. The displayed collective observables need not embed it.",
+          "gap": "Compact phase space alone says nothing about attraction to a proper subset.",
+          "evidence": [
+            "docs/synchronematic-research.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lce-slider",
+      "title": "Light-driven elastomer slider",
+      "cases": [
+        {
+          "panels": [
+            "Relay model"
+          ],
+          "attraction": "open",
+          "chaos": "open",
+          "result": "A stable mechanical filter driven by a bounded light response gives an absorbing bound.",
+          "gap": "Grazing and switching regularity prevent inferring a continuous trapping map from boundedness.",
+          "evidence": [
+            "docs/lce-slider-research.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "two-strain",
+      "title": "Two-strain epidemic model",
+      "cases": [
+        {
+          "panels": [
+            "Physical fractions"
+          ],
+          "attraction": "trapped",
+          "chaos": "open",
+          "result": "The compact invariant population simplex gives a global attracting set relative to that simplex. It includes boundary equilibria.",
+          "gap": "Neither interior persistence nor a separate chaotic outbreak attractor follows.",
+          "evidence": [
+            "docs/attraction-audit.md#limits-and-obstructions",
+            "docs/two-strain-research.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "optical-relay",
+      "title": "Coupled optical operators",
+      "cases": [
+        {
+          "panels": [
+            "1026",
+            "3054"
+          ],
+          "attraction": "open",
+          "chaos": "open",
+          "result": "Stable filters bound the relay histories. Irregular motion is observed for a finite time.",
+          "gap": "Passage through all switching configurations is unverified. Capture remains possible.",
+          "evidence": [
+            "docs/coupled-operators-research.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "optical-smooth",
+      "title": "Smooth optical feedback",
+      "cases": [
+        {
+          "panels": [
+            "Irregular history"
+          ],
+          "attraction": "trapped",
+          "chaos": "open",
+          "result": "The smooth model has a compact global attractor. At width 0.04, 26 of 32 starts retain positive rates through 100,000 time units.",
+          "gap": "A separate irregular attractor has yet to be isolated.",
+          "evidence": [
+            "docs/attraction-audit.md#limits-and-obstructions",
+            "docs/optical-lifetime-extension.md"
+          ]
+        },
+        {
+          "panels": [
+            "Regular history"
+          ],
+          "attraction": "trapped",
+          "chaos": "open",
+          "result": "The same global attractor accommodates regular outcomes. Six cohort members show periodic capture.",
+          "gap": "The cycle closure and stability checks are numerical.",
+          "evidence": [
+            "docs/attraction-audit.md#limits-and-obstructions",
+            "docs/optical-lifetime-extension.md",
+            "docs/optical-cycle-continuation.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fastica",
+      "title": "Finite-sample FastICA",
+      "cases": [
+        {
+          "panels": [
+            "204",
+            "351"
+          ],
+          "attraction": "open",
+          "chaos": "open",
+          "result": "Leading tangent growth persists in high precision. Other starts in Case 351 reach regular motion.",
+          "gap": "The tripling theorem uses different constructed data.",
+          "evidence": [
+            "docs/fastica-dynamics.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fastica-tripling",
+      "title": "Structured-data FastICA",
+      "cases": [
+        {
+          "panels": [
+            "epsilon = 0.04"
+          ],
+          "attraction": "trapped",
+          "chaos": "entropy",
+          "result": "The attracting set factors onto the degree −3 circle map. Its entropy is at least log(3), even after antipodal identification.",
+          "gap": "Density of the plotted trajectory in the entire set is unproved.",
+          "evidence": [
+            "docs/fastica-tripling.md",
+            "docs/fastica-tripling-structure.md"
+          ]
+        },
+        {
+          "panels": [
+            "epsilon = 0.15"
+          ],
+          "attraction": "trapped",
+          "chaos": "entropy",
+          "result": "At coupling 3/20 a proper connected attracting set has entropy at least log(3), even after sign identification. Only four repellers escape its basin.",
+          "gap": "A tripling factor on this set is impossible. Density of the sampled orbit remains open.",
+          "evidence": [
+            "docs/atlas-fastica.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shapes-20261121-harmonic",
+      "title": "Six-loop rosette and six-sided spiral lattice",
+      "cases": [
+        {
+          "panels": [
+            "132",
+            "306"
+          ],
+          "attraction": "trapped",
+          "chaos": "open",
+          "result": "Damping and bounded forcing give a connected compact global attractor. Both sixfold shapes retain finite-time expansion.",
+          "gap": "No local trap isolates either irregular component.",
+          "evidence": [
+            "docs/attraction-extensions.md#bounded-flows-and-cavities",
+            "results/shape_search_20261121/flows/README.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shapes-20261121-torus",
+      "title": "Nested scrolls and ribbed fans",
+      "cases": [
+        {
+          "panels": [
+            "301027"
+          ],
+          "attraction": "open",
+          "chaos": "open",
+          "result": "Five million steps give leading growth near 0.113.",
+          "gap": "Singular projections and asymptotic attraction remain unresolved.",
+          "evidence": [
+            "results/shape_search_20261121/projection/README.md"
+          ]
+        },
+        {
+          "panels": [
+            "370279"
+          ],
+          "attraction": "open",
+          "chaos": "open",
+          "result": "An attracting fixed point is certified at the fan parameters.",
+          "gap": "The ribbed fans have no separate trapping certificate.",
+          "evidence": [
+            "results/shape_search_20261121/projection/README.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shapes-20261121-phase",
+      "title": "Three-phase curls and four-phase crescents",
+      "cases": [
+        {
+          "panels": [
+            "2603268",
+            "3203938"
+          ],
+          "attraction": "trapped",
+          "chaos": "open",
+          "result": "Rotations preserve the radius after the affine contraction. A compact global attractor follows.",
+          "gap": "Three and four observed phases need not count the components of a local attractor.",
+          "evidence": [
+            "docs/attraction-audit.md#limits-and-obstructions",
+            "results/shape_search_20261121/maps/README.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shapes-20261121-braids",
+      "title": "Different core knots at the same winding and determinant",
+      "cases": [
+        {
+          "panels": [
+            "56014",
+            "114425"
+          ],
+          "attraction": "proved",
+          "chaos": "proved",
+          "result": "Both trapped solenoids have entropy log(4). The first tube cores have distinct Alexander polynomial spans.",
+          "gap": "Different first cores alone do not classify the limiting embeddings.",
+          "evidence": [
+            "research/shape_search_20261121/braids/README.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shapes-20261121-rings",
+      "title": "Four-lobed and eight-lobed resonant flows",
+      "cases": [
+        {
+          "panels": [
+            "21253",
+            "20897"
+          ],
+          "attraction": "trapped",
+          "chaos": "open",
+          "result": "A connected attractor off the axis meets every azimuth and attracts every off-axis orbit.",
+          "gap": "Four and eight lobes describe sampled geometry. The asymptotic rates remain open.",
+          "evidence": [
+            "docs/attraction-extensions.md#angular-resonance",
+            "results/shape_search_20261121/flows/README.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shapes-20261121-hyper",
+      "title": "A domed shell and a stack of cusps",
+      "cases": [
+        {
+          "panels": [
+            "516308"
+          ],
+          "attraction": "open",
+          "chaos": "open",
+          "result": "The single-torus map also has a certified attracting fixed point.",
+          "gap": "Attraction of the shell and both numerical expansion rates remain open.",
+          "evidence": [
+            "results/shape_search_20261121/projection/README.md"
+          ]
+        },
+        {
+          "panels": [
+            "1291273"
+          ],
+          "attraction": "open",
+          "chaos": "open",
+          "result": "Two certified fixed points have respectively one and two unstable directions.",
+          "gap": "Neither saddle proves attraction to the cusp stack.",
+          "evidence": [
+            "results/shape_search_20261121/projection/README.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shapes-20261121-rotor",
+      "title": "Eye-shaped crest and folded plume in precession",
+      "cases": [
+        {
+          "panels": [
+            "52506",
+            "51256"
+          ],
+          "attraction": "trapped",
+          "chaos": "open",
+          "result": "Both precession flows admit compact global attractors. Some broader starts in Case 52506 settle numerically.",
+          "gap": "Attraction to the displayed irregular components is open.",
+          "evidence": [
+            "docs/attraction-extensions.md#bounded-flows-and-cavities",
+            "results/shape_search_20261121/flows/README.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shapes-20261121-recruits",
+      "title": "Folded recruitment bands and three expanding directions",
+      "cases": [
+        {
+          "panels": [
+            "1008712"
+          ],
+          "attraction": "trapped",
+          "chaos": "open",
+          "result": "A connected local attracting set surrounds the positive unit equilibrium, avoids it and attracts a neighborhood of the plotted start.",
+          "gap": "Density of the orbit and entropy of the folded ring remain open.",
+          "evidence": [
+            "docs/attraction-extensions.md#recruitment",
+            "research/shape_search_20261121/delay/README.md"
+          ]
+        },
+        {
+          "panels": [
+            "1025516"
+          ],
+          "attraction": "trapped",
+          "chaos": "entropy",
+          "result": "A connected attracting set has entropy above 0.17 nats per update. The three numerical expansion rates refer to finite observations.",
+          "gap": "The subsystem need not support the observed statistics.",
+          "evidence": [
+            "docs/attraction-extensions.md#recruitment",
+            "research/shape_search_20261121/delay/README.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shapes-20261121-pinched",
+      "title": "Quasiperiodic petals and a corrugated rim",
+      "cases": [
+        {
+          "panels": [
+            "156",
+            "1267"
+          ],
+          "attraction": "proved",
+          "chaos": "regular",
+          "result": "An invariant measurable graph attracts positive fibers over almost every base point. The largest typical exponent is zero.",
+          "gap": "The graph is discontinuous almost everywhere. The conclusion is measure-theoretic.",
+          "evidence": [
+            "research/shape_search_20261121/pinched/README.md"
+          ],
+          "attractionLabel": "Attracts almost every positive start",
+          "chaosLabel": "Zero typical exponent"
+        }
+      ]
+    },
+    {
+      "id": "shapes-20261121-knotted-band",
+      "title": "A periodic knot and a nearby chaotic band",
+      "cases": [
+        {
+          "panels": [
+            "28756"
+          ],
+          "attraction": "trapped",
+          "chaos": "open",
+          "result": "An axial sink and a global attracting set coexist with numerical evidence for a knotted cycle.",
+          "gap": "Stability and knot type of the smooth cycle are inferred from numerical data.",
+          "evidence": [
+            "docs/attraction-extensions.md#angular-resonance",
+            "results/shape_search_20261121/flows/README.md"
+          ]
+        },
+        {
+          "panels": [
+            "180844"
+          ],
+          "attraction": "trapped",
+          "chaos": "open",
+          "result": "An off-axis attractor contains the off-axis recurrent dynamics. Finite escape tests show long survival away from competing cycles.",
+          "gap": "An eighth distinct attractor for the irregular band remains open.",
+          "evidence": [
+            "docs/attraction-extensions.md#angular-resonance",
+            "results/shape_search_20261121/frontiers/flows/README.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shapes-20261121-links",
+      "title": "Interlocking triplets and quartets of periodic orbits",
+      "cases": [
+        {
+          "panels": [
+            "2479"
+          ],
+          "attraction": "trapped",
+          "chaos": "open",
+          "result": "A global attractor exists. Three polygonal cycles have absolute pairwise linking number 30.",
+          "gap": "Smooth cycle existence, stability and link type require rigorous enclosures.",
+          "evidence": [
+            "docs/attraction-extensions.md#bounded-flows-and-cavities",
+            "results/shape_search_20261121/flows/README.md"
+          ]
+        },
+        {
+          "panels": [
+            "26471"
+          ],
+          "attraction": "trapped",
+          "chaos": "open",
+          "result": "An off-axis attractor exists. Four polygonal cycles have absolute pairwise linking number six.",
+          "gap": "The individual smooth cycles are still numerical.",
+          "evidence": [
+            "docs/attraction-extensions.md#angular-resonance",
+            "results/shape_search_20261121/flows/README.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shapes-20261121-returns",
+      "title": "Helical chain and four curled fins",
+      "cases": [
+        {
+          "panels": [
+            "2189166",
+            "394727"
+          ],
+          "attraction": "open",
+          "chaos": "separate",
+          "result": "Binary shifts for iterates 295 and 104 respectively give entropy bounds log(2)/295 and log(2)/104.",
+          "gap": "Those expanding subsystems need not attract or belong to the observed clouds.",
+          "evidence": [
+            "results/shape_search_20261121/projection/snapback/README.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shapes-20261121-knots",
+      "title": "Two knotted limit cycles in cyclic harmonic flows",
+      "cases": [
+        {
+          "panels": [
+            "967",
+            "2160"
+          ],
+          "attraction": "trapped",
+          "chaos": "open",
+          "result": "Damping gives global attraction to a compact set. The two sampled knots have distinct Alexander polynomials.",
+          "gap": "The polygon invariants do not certify smooth limit cycles.",
+          "evidence": [
+            "docs/attraction-extensions.md#bounded-flows-and-cavities",
+            "results/shape_search_20261121/flows/README.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shapes-20261121-components",
+      "title": "Attracting sets with four and five components",
+      "cases": [
+        {
+          "panels": [
+            "2303801",
+            "2401313"
+          ],
+          "attraction": "trapped",
+          "chaos": "open",
+          "result": "Separated return boxes give exactly four and five connected components respectively. The four-component proof survives small coefficient changes.",
+          "gap": "Entropy and density of the displayed orbits remain unverified.",
+          "evidence": [
+            "results/shape_search_20261121/maps/README.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shapes-20261121-three",
+      "title": "Forked sail and horned cup",
+      "cases": [
+        {
+          "panels": [
+            "6616162",
+            "6583985"
+          ],
+          "attraction": "open",
+          "chaos": "open",
+          "result": "All 17 tested starts have three positive finite rates in each case.",
+          "gap": "The binary shift certificates for other parameter sets do not transfer.",
+          "evidence": [
+            "results/shape_search_20261121/projection/three/README.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shapes-20261121-brunnian",
+      "title": "Three coexisting solenoids with inseparable triple links",
+      "cases": [
+        {
+          "panels": [
+            "30300001",
+            "30300007"
+          ],
+          "attraction": "proved",
+          "chaos": "proved",
+          "result": "Each triple consists of three solenoidal attractors. No two alone are inseparable. The triples are ambiently inequivalent.",
+          "gap": "The claim concerns the prescribed embeddings, with separate basins for the three members.",
+          "evidence": [
+            "results/shape_search_20261121/extension/brunnian/README.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shapes-20261121-extension-gpu",
+      "title": "Twin density peaks and alternating spatial lobes",
+      "cases": [
+        {
+          "panels": [
+            "409700"
+          ],
+          "attraction": "open",
+          "chaos": "open",
+          "result": "The deformed projection admits an absorbing radial bound. Three numerical rates remain positive.",
+          "gap": "Neither a regular trapping domain nor hyperchaos follows.",
+          "evidence": [
+            "results/shape_search_20261121/extension/projection/README.md"
+          ]
+        },
+        {
+          "panels": [
+            "2298665"
+          ],
+          "attraction": "open",
+          "chaos": "open",
+          "result": "Alternation fails in longer runs. Five excursions produce 791 same-side pairs in 50 million iterations.",
+          "gap": "A separating plane for the short sample does not prove a two-cycle of lobes.",
+          "evidence": [
+            "results/shape_search_20261121/frontiers/projection/README.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shapes-20261121-extension-components",
+      "title": "Fourteen and twelve connected components",
+      "cases": [
+        {
+          "panels": [
+            "2000254",
+            "2302642"
+          ],
+          "attraction": "trapped",
+          "chaos": "open",
+          "result": "Exactly fourteen and twelve nondegenerate connected components are certified. The starts enter the traps at steps 57 and 284.",
+          "gap": "An entropy bound for these two sets remains open.",
+          "evidence": [
+            "results/shape_search_20261121/extension/maps/README.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shapes-20261121-cubic",
+      "title": "Triple links selected by a driven cubic",
+      "cases": [
+        {
+          "panels": [
+            "47087142",
+            "48000003"
+          ],
+          "attraction": "proved",
+          "chaos": "proved",
+          "result": "The degree-two map has a solenoid on each cubic sheet. The triples have distinct absolute core invariants one and three.",
+          "gap": "These are map results. The associated forced flow has different dynamics.",
+          "evidence": [
+            "results/shape_search_20261121/frontiers/cubic/README.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cubic-four-knot",
+      "title": "A four-period attracting torus knot",
+      "cases": [
+        {
+          "panels": [
+            "High-angle starting view",
+            "Low-angle starting view"
+          ],
+          "attraction": "proved",
+          "chaos": "regular",
+          "result": "Both views show a certified attracting (4, −5) torus knot. Its companion saddle has linking magnitude 20.",
+          "gap": "Only the attracting knot has a basin of the stated kind.",
+          "evidence": [
+            "results/cubic-elliptic-sites/torus-knot.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "forms-20261122-lattice",
+      "title": "A straight orbit on a fifteen-handle attractor",
+      "cases": [
+        {
+          "panels": [
+            "Fifteen handles per phase cell"
+          ],
+          "attraction": "proved",
+          "chaos": "proved",
+          "result": "The unit tangent bundle attracts locally and supports a uniformly hyperbolic geodesic flow.",
+          "gap": "The drawn position surface is a projection. The straight closed ray is unstable.",
+          "evidence": [
+            "results/wow_search_20261122/lattice/README.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "forms-20261122-boundary",
+      "title": "One boundary for fifteen Newton basins",
+      "cases": [
+        {
+          "panels": [
+            "6902"
+          ],
+          "attraction": "excluded",
+          "chaos": "separate",
+          "result": "Six roots and a nine-cycle attract. The shared Julia boundary cannot attract a neighborhood and has entropy at least log(6) per step.",
+          "gap": "The image shows basin labels. The fifteen outcomes refer to the ninth iterate.",
+          "evidence": [
+            "docs/attraction-audit.md#limits-and-obstructions",
+            "results/wow_search_20261122/boundary/README.md",
+            "results/attractor_followup_2/newton/README.md"
+          ]
+        }
+      ],
+      "images": [
+        "results/art_20261122/newton/nine-scale-newton-torus.png"
+      ]
+    },
+    {
+      "id": "forms-20261122-fan",
+      "title": "A scalloped fan from pulsed optical feedback",
+      "cases": [
+        {
+          "panels": [
+            "45941"
+          ],
+          "attraction": "trapped",
+          "chaos": "open",
+          "result": "Field and memory bounds give a compact global attracting set. Seventeen starts reproduce the fan numerically.",
+          "gap": "A separate fan attractor and chaos remain open.",
+          "evidence": [
+            "docs/attraction-extensions.md#bounded-flows-and-cavities",
+            "results/wow_search_20261122/orbit/README.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "forms-20261122-optical-basins",
+      "title": "Two detuning regimes at identical optical settings",
+      "cases": [
+        {
+          "panels": [
+            "Lower detuning",
+            "Higher detuning"
+          ],
+          "attraction": "trapped",
+          "chaos": "open",
+          "result": "Both Case 86780 histories approach the global attracting set. Interval enclosures separate finite trajectory segments.",
+          "gap": "Two disjoint asymptotic attractors are unproved.",
+          "evidence": [
+            "docs/attraction-extensions.md#bounded-flows-and-cavities",
+            "results/wow_search_20261122/orbit/README.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "forms-20261122-nested-crowns",
+      "title": "Two and four nested rings from one orbit",
+      "cases": [
+        {
+          "panels": [
+            "13745"
+          ],
+          "attraction": "trapped",
+          "chaos": "entropy",
+          "result": "Both rings have interior. The plotted seed enters at step two and never repeats. Entropy is at least log(2)/162.",
+          "gap": "The forward orbit need not sample the certified binary shift.",
+          "evidence": [
+            "results/attractor_followup_2/annuli/README.md",
+            "results/low_hanging_20261122/annuli/README.md"
+          ]
+        },
+        {
+          "panels": [
+            "5529"
+          ],
+          "attraction": "trapped",
+          "chaos": "open",
+          "result": "Four certified annular components follow the order 1, 3, 2, 4. The start enters the trap on step nine.",
+          "gap": "The two-ring entropy argument does not automatically apply.",
+          "evidence": [
+            "results/wow_search_20261122/symmetry/README.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "forms-20261122-odd-cycles",
+      "title": "Three and five nested rings force chaos in the gaps",
+      "cases": [
+        {
+          "panels": [
+            "205188",
+            "202080"
+          ],
+          "attraction": "trapped",
+          "chaos": "separate",
+          "result": "The local attractors have three and five components. Their permutations force positive entropy in the intervening gaps.",
+          "gap": "The gap itineraries do not prove positive entropy on the attracting bands.",
+          "evidence": [
+            "results/wow_search_20261122/symmetry/README.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "forms-20261122-planar-icons",
+      "title": "Three shapes from cyclic polynomial maps",
+      "cases": [
+        {
+          "panels": [
+            "1723",
+            "14725",
+            "11450"
+          ],
+          "attraction": "trapped",
+          "chaos": "entropy",
+          "result": "Each polynomial has a connected local attracting set surrounding zero. Entropy exceeds 0.072, 0.0086 and 0.003 per step respectively.",
+          "gap": "The plotted seeds are in the basins. Their limiting statistics remain open.",
+          "evidence": [
+            "docs/attraction-audit.md#three-planar-traps",
+            "results/wow_search_20261122/symmetry/README.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sevenfold-rosette",
+      "title": "One rosette drawn by two motions",
+      "cases": [
+        {
+          "panels": [
+            "Rigid rotation"
+          ],
+          "attraction": "comparison",
+          "chaos": "regular",
+          "result": "An irrational translation preserves torus area. Its projected rosette has zero driving exponent.",
+          "gap": "This is a distribution of observations, without a separate planar attracting set.",
+          "evidence": [
+            "results/art_20261122/rosette/README.md"
+          ]
+        },
+        {
+          "panels": [
+            "Cat map"
+          ],
+          "attraction": "comparison",
+          "chaos": "proved",
+          "result": "The hyperbolic cat map preserves area and produces the same stationary picture as the translation.",
+          "gap": "The chaotic torus dynamics do not imply planar attraction.",
+          "evidence": [
+            "results/art_20261122/rosette/README.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sinkhorn-route",
+      "title": "Two rotating cycles in a balanced matrix",
+      "images": [
+        "results/sinkhorn-route/basins.png"
+      ],
+      "cases": [
+        {
+          "panels": [
+            "Balanced state",
+            "Forward cycle",
+            "Reverse cycle"
+          ],
+          "attraction": "proved",
+          "chaos": "regular",
+          "result": "The anchored 3 × 3 iteration has a locally attracting balanced state and two distinct attracting three-cycles.",
+          "gap": "Pixel colors are finite classifications. No exhaustive basin partition follows.",
+          "evidence": [
+            "results/sinkhorn-route/README.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sinkhorn-choreography",
+      "title": "Counting attracting matrix cycles",
+      "images": [
+        "results/sinkhorn-choreography/visibility.png",
+        "results/sinkhorn-choreography/cycles.png"
+      ],
+      "cases": [
+        {
+          "panels": [
+            "Three groups",
+            "Four groups"
+          ],
+          "attraction": "proved",
+          "chaos": "regular",
+          "result": "At least 22,519,333,900 attracting three-cycles coexist on one 18 × 18 matrix.",
+          "gap": "Sampled basin frequencies need not reflect the count of distinct attractors.",
+          "evidence": [
+            "results/sinkhorn-choreography/README.md",
+            "results/sinkhorn-choreography/visibility.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "motor-symmetry-passages",
+      "title": "Three routes through eight orientations",
+      "images": [
+        "results/motor-symmetry-passages/motor-routes.png"
+      ],
+      "cases": [
+        {
+          "panels": [
+            "b = 1.5075",
+            "b = 1.515",
+            "b = 1.52"
+          ],
+          "attraction": "trapped",
+          "chaos": "open",
+          "result": "All three settings lie above onset for the four-row equations. An equilibrium-free attracting set exists at each.",
+          "gap": "The two-, three- and four-row permutations and cycle stability are numerical.",
+          "evidence": [
+            "docs/attraction-audit.md#motor-motion-away-from-rest",
+            "results/motor-symmetry-passages/README.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cubic-material-lines",
+      "title": "A material loop and the basin boundary",
+      "images": [
+        "results/cubic-material-lines/loop.webp"
+      ],
+      "cases": [
+        {
+          "panels": [
+            "Gain 0.03",
+            "Gain 0.34"
+          ],
+          "attraction": "comparison",
+          "chaos": "open",
+          "result": "Each gain has three attracting cycles. The material loop is a transported initial curve.",
+          "gap": "Finite crossing counts do not classify its limiting geometry.",
+          "evidence": [
+            "results/cubic-material-lines/README.md",
+            "results/shape_search_20261121/frontiers/cubic/README.md"
+          ]
+        },
+        {
+          "panels": [
+            "Boundary at gain 0.34"
+          ],
+          "attraction": "excluded",
+          "chaos": "separate",
+          "result": "A hyperbolic horseshoe lies on all three basin boundaries and has entropy log(9 + 4√5) per forcing period.",
+          "gap": "Arbitrarily close points converge to disjoint sinks, excluding neighborhood attraction.",
+          "evidence": [
+            "results/cubic-saddle-passages/hyperbolicity.md"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ikeda-memory",
+      "title": "Intensity memory in an Ikeda map",
+      "images": [
+        "docs/assets/ikeda-memory-triptych.webp"
+      ],
+      "cases": [
+        {
+          "panels": [
+            "Memory Scroll",
+            "Loop and fan",
+            "Braided ring"
+          ],
+          "attraction": "trapped",
+          "chaos": "entropy",
+          "result": "Each trapped set contains a mixing symbolic subsystem with entropy above log(1.1) per step, even under parameter changes of up to 10⁻⁷.",
+          "gap": "Whether the orbit samples the symbolic subsystem or defines a separate attractor remains open.",
+          "evidence": [
+            "docs/attraction-extensions.md#ikeda-memory",
+            "docs/ikeda-intensity-memory.md"
+          ]
+        },
+        {
+          "panels": [
+            "Cycles 6 and 288"
+          ],
+          "attraction": "proved",
+          "chaos": "regular",
+          "result": "At a different memory coefficient, 0.095346, two attracting cycles of least periods 6 and 288 coexist.",
+          "gap": "This certificate does not cover the illustrated irregular regimes or period 9,216.",
+          "evidence": [
+            "docs/ikeda-intensity-memory.md",
+            "research/ikeda-memory/certificate/verify-intervals.js"
+          ]
+        }
+      ]
+    }
+  ]
+}

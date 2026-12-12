@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "renderer_sha256": "e2ba72b934cd5b16fbebba8f02393281291733acc3ee00514e80185b10fc8714",
-  "catalog_sha256": "ac6d031e48d0713eee7e89d048d24dfbc7e252c7765d494d0e11e3c2bec2950d",
+  "catalog_sha256": "9f03a6a98f6c996cadd497a75b3ed08d9fc07d44f3c88090d43153198bb49af3",
   "size": [
     1920,
     1080
@@ -20,6 +20,81 @@
     "geometry": "Only empty histogram margins are removed, followed by square-bin aggregation or declared coordinate projections. No smoothing, image synthesis, anisotropic camera scaling or trajectory replication."
   },
   "rows": [
+    {
+      "id": "atlas-solenoid",
+      "file": "docs/assets/portraits/atlas-solenoid.png",
+      "sha256": "812ac488351f61d49a16099a090be2e42e17d156d2000c8e6ae898e24bce2272",
+      "panels": [
+        {
+          "input": {
+            "label": "7",
+            "source": "results/atlas/solenoid-07.npz",
+            "key": "histogram",
+            "mode": "histogram"
+          },
+          "input_sha256": "9f9f74bba99a76849f196f6916b853a66614e48a79bfbfecc8cb3d44d9fd42ae",
+          "original_shape": [
+            760,
+            760
+          ],
+          "original_count": 400000,
+          "nonempty_crop": [
+            [
+              121,
+              21
+            ],
+            [
+              635,
+              746
+            ]
+          ],
+          "empty_margin": 29,
+          "square_rebin_factor": 2,
+          "zero_padding": [
+            0,
+            1
+          ],
+          "rendered_count": 400000,
+          "log_saturation": 5.267858159063328,
+          "occupied_bins": 26780,
+          "display_label": "Case 7"
+        },
+        {
+          "input": {
+            "label": "19",
+            "source": "results/atlas/solenoid-19.npz",
+            "key": "histogram",
+            "mode": "histogram"
+          },
+          "input_sha256": "31f1b01e2d26cec8764711597734c71caf3212c03564abca62a522f814b7f502",
+          "original_shape": [
+            760,
+            760
+          ],
+          "original_count": 400000,
+          "nonempty_crop": [
+            [
+              171,
+              14
+            ],
+            [
+              697,
+              746
+            ]
+          ],
+          "empty_margin": 30,
+          "square_rebin_factor": 2,
+          "zero_padding": [
+            0,
+            0
+          ],
+          "rendered_count": 400000,
+          "log_saturation": 4.92186457049437,
+          "occupied_bins": 29483,
+          "display_label": "Case 19"
+        }
+      ]
+    },
     {
       "id": "icosahedral",
       "file": "docs/assets/portraits/icosahedral.png",
@@ -4592,6 +4667,156 @@
       ],
       "renderer_sha256": "e2ba72b934cd5b16fbebba8f02393281291733acc3ee00514e80185b10fc8714",
       "data_resolver_sha256": "20143ef31471576f9152388a9c069816bea4a701657ed1098bb5320c116f2ca1"
+    },
+    {
+      "id": "atlas-graph",
+      "file": "docs/assets/portraits/atlas-graph.png",
+      "sha256": "0878d3ad6ded399060f3cdc3e39debe58dd196cfdf5e58df2ace33f65845ff76",
+      "panels": [
+        {
+          "input": {
+            "label": "4",
+            "source": "results/atlas/graph-04.npz",
+            "key": "histogram",
+            "mode": "histogram"
+          },
+          "input_sha256": "0027c0ee2f3a82b96c0f8f5c60c8232ab75a37413b8676cb8c36e78a29a13b39",
+          "original_shape": [
+            760,
+            760
+          ],
+          "original_count": 400000,
+          "nonempty_crop": [
+            [
+              128,
+              14
+            ],
+            [
+              616,
+              683
+            ]
+          ],
+          "empty_margin": 27,
+          "square_rebin_factor": 1,
+          "zero_padding": [
+            0,
+            0
+          ],
+          "rendered_count": 400000,
+          "log_saturation": 3.7612001156935624,
+          "occupied_bins": 144550,
+          "display_label": "Case 4"
+        },
+        {
+          "input": {
+            "label": "17",
+            "source": "results/atlas/graph-17.npz",
+            "key": "histogram",
+            "mode": "histogram"
+          },
+          "input_sha256": "5e0a49763484293f7cccd6db20a6e2f060ed0a97705320262b054bcd626d597f",
+          "original_shape": [
+            760,
+            760
+          ],
+          "original_count": 400000,
+          "nonempty_crop": [
+            [
+              135,
+              14
+            ],
+            [
+              598,
+              713
+            ]
+          ],
+          "empty_margin": 28,
+          "square_rebin_factor": 1,
+          "zero_padding": [
+            0,
+            0
+          ],
+          "rendered_count": 400000,
+          "log_saturation": 3.970291913552122,
+          "occupied_bins": 108481,
+          "display_label": "Case 17"
+        }
+      ]
+    },
+    {
+      "id": "atlas-lace",
+      "file": "docs/assets/portraits/atlas-lace.png",
+      "sha256": "35b64fe260418cef74e6b8f106f71cb65acbc808da2fb1a0c3716c40c7f0fced",
+      "panels": [
+        {
+          "input": {
+            "label": "1",
+            "source": "results/atlas/lace-01.npz",
+            "key": "histogram",
+            "mode": "histogram"
+          },
+          "input_sha256": "95d96738c4b3934be87da54e8bfa99b7ba4a23038c7dd1210db1a78905cd2831",
+          "original_shape": [
+            760,
+            760
+          ],
+          "original_count": 400000,
+          "nonempty_crop": [
+            [
+              14,
+              89
+            ],
+            [
+              746,
+              670
+            ]
+          ],
+          "empty_margin": 30,
+          "square_rebin_factor": 2,
+          "zero_padding": [
+            0,
+            1
+          ],
+          "rendered_count": 400000,
+          "log_saturation": 4.219507705176107,
+          "occupied_bins": 24470,
+          "display_label": "Case 1"
+        },
+        {
+          "input": {
+            "label": "2",
+            "source": "results/atlas/lace-02.npz",
+            "key": "histogram",
+            "mode": "histogram"
+          },
+          "input_sha256": "122df663d2e076a45d6e5c373d85a59c3505a740fa50d0e6627cdfe300f6007f",
+          "original_shape": [
+            760,
+            760
+          ],
+          "original_count": 400000,
+          "nonempty_crop": [
+            [
+              14,
+              95
+            ],
+            [
+              738,
+              665
+            ]
+          ],
+          "empty_margin": 29,
+          "square_rebin_factor": 2,
+          "zero_padding": [
+            0,
+            0
+          ],
+          "rendered_count": 400000,
+          "log_saturation": 4.299935777805266,
+          "occupied_bins": 24608,
+          "display_label": "Case 2"
+        }
+      ]
     }
   ],
   "data_resolver_sha256": "20143ef31471576f9152388a9c069816bea4a701657ed1098bb5320c116f2ca1"

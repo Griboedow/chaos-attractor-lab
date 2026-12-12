@@ -1,13 +1,16 @@
 # Chaos Attractor Lab
 
-I’m hunting for attractor shapes nobody has seen before, and for other odd things chaotic systems can do. When [a single orbit draws two rings](#two-and-four-nested-rings-from-one-orbit), I want to know what makes it jump from one to the other.
+Can two chaotic attractors agree on every periodic point count, have the same dimension and entropy, and still differ by infinitely many holes? [Moving a single cube](docs/atlas-lace.md#one-cube-is-enough) gives such a pair.
 
-I run this experiment from my phone through Codex, using the most capable models available at the time of each commit. I do it for fun. If I turn up a little new mathematics or give someone else an idea to chase, I’ll be happy. My work here is [MIT-licensed](LICENSE).
+[Explore the shapes in 3D](https://griboedow.github.io/research/chaos-attractor-lab/#explore) · [Check a proof](docs/atlas-formal.md) · [Look up an earlier portrait](docs/attraction-audit.md#case-index)
+
+I hunt for unexpected shapes in dynamical systems. I run these experiments from my phone with Codex, using the most capable models available at the time of each commit. I do it for fun. The code and notes are [MIT-licensed](LICENSE).
 
 ## Contents
 
-- **New portraits** · [The Memory Scroll: three shapes in an Ikeda map with intensity memory](docs/ikeda-intensity-memory.md)
-
+- **Attractors with proofs** · [Three families and 72 selected examples](docs/atlas.md) · [Equal dimensions](#twenty-four-solenoids-of-the-same-dimension) · [Rough tori and fractal sections](#rough-tori-and-fractal-sections)
+- **Earlier results revisited** · [Which pictures really attract?](docs/attraction-audit.md) · [Three planar traps](docs/attraction-audit.md#three-planar-traps) · [Recruitment and angular flows](docs/attraction-extensions.md) · [Motor motion away from rest](docs/attraction-audit.md#motor-motion-away-from-rest)
+- **Optical memory** · [The Memory Scroll and two related shapes](docs/ikeda-intensity-memory.md) · [Symbolic dynamics at all three settings](docs/attraction-extensions.md#ikeda-memory)
 - **2026-11-23** · [An attracting torus knot](#an-attracting-torus-knot-in-a-forced-cubic) · [Chaos where three basins meet](#a-loop-between-three-attracting-cycles) · [22.5 billion cycles in one matrix](#how-many-cycles-can-one-matrix-attract) · [Mirror spirals](#two-rotating-cycles-in-a-balanced-matrix) · [Motor rows trading places](#three-routes-through-eight-motor-orientations)
 - **Shape searches** · [Rings, basins and optical fans](docs/chaotic-forms-20261122.md) · [Knots, links and spatial maps](docs/shape-search-20261121.md) · [Further portraits](#further-portraits)
 - **Follow-up proofs** · [Periodic orbits and ring entropy](results/low_hanging_20261122/README.md) · [Fifteen outcomes on a line and unbounded growth per lap](results/attractor_followup_2/README.md)
@@ -15,7 +18,49 @@ I run this experiment from my phone through Codex, using the most capable models
 - **By system** · [Constructed flows](#constructed-flows) · [Numerical algorithms](#numerical-algorithms) · [Molecular motors](#molecular-motor-dynamics) · [Constructed data](#constructed-data)
 - **Reports and data** · [Research index](#research-index) · [Articles](docs/README.md) · [Reproduction](docs/reproduction.md) · [Data and certificates](results/README.md)
 
+**What counts as an attractor?** An attracting set may include a chaotic subsystem, several cycles and other orbits. A finite orbit need not cover that entire set. The [case register](docs/attraction-audit.md#case-index) states what attracts, what has positive entropy and what remains open for each earlier study.
+
 Each portrait gives its system, equation and parameters. A **Case** number identifies a saved parameter set within its study. The [ring search](results/wow_search_20261122/symmetry/README.md#screening-and-independent-checks) shows how the parameter sets were sampled and shortlisted. Panels list their settings from left to right. Rotations show a fixed point cloud at constant scale. A **certificate** proves the stated property. Measured growth rates describe finite trajectories.
+
+## Attractors with proofs
+
+[Three searches](docs/atlas.md) produced 2,143 distinct parameter sets. At least **471 geometries** remain distinct even under changes of coordinates with bounded distortion in both directions. All 72 selected examples are pairwise nonconjugate. [How to tell the shapes apart](docs/atlas.md#how-many-shapes-are-different) · [Recheck the results](docs/reproduction.md#verify-the-attractor-atlas)
+
+### Twenty-four solenoids of the same dimension
+
+Every transverse disk cuts a Cantor set. The small disks have unequal radii, but the sum of their two-thirds powers is always one. This fixes Hausdorff dimension at **5/3**. The winding degrees still distinguish 24 different topological spaces. Each attracts a neighborhood, mixes and has dense periodic points.
+
+![Toothed crown and Folded heart rotating at fixed scale](docs/assets/portraits/atlas-solenoid.webp)
+
+<!-- drawing-date -->
+*First recorded portrait: **2026-12-12**.*
+<!-- /drawing-date -->
+
+![Two mixing solenoids of degrees 11 and 31](docs/assets/portraits/atlas-solenoid.png)
+
+<!-- drawing-date -->
+*Drawn: **2026-12-12**.*
+<!-- /drawing-date -->
+
+<!-- portrait-equation atlas-solenoid -->
+
+**Equal dimension, different solenoids**
+
+```math
+y=dx\pmod{2\pi},\quad z'=A(y)e^{iB(x)}+\tfrac{c}{100}e^{iky}+\left(\frac{1+(b/100)\cos x}{d}\right)^{3/2}e^{ijx}z.
+```
+
+The disk centers form a rotating polygon. The proof gives the amplitude A and angle B. Both samples start at angle 2π · 161803399 / 1000000007 with z = 0. [Model and parameters](docs/atlas-solenoid.md) · [Solenoid](research/atlas/solenoid.py)
+
+**Parameters used for this portrait**
+
+**Left · Case 7** (Toothed crown). **Right · Case 19** (Folded heart). Degree 11 with bias 0.91 on the left. Degree 31 with bias 0.29 on the right. [Exact settings and certificates](records/atlas.json)
+
+<!-- /portrait-equation -->
+
+For the two static portraits the exact 400,000-point samples lie within Hausdorff distances 0.052 and 0.037 of the full sets, respectively, before rounding and projection. The animation uses 5,000 states per panel.
+
+[Geometric proof](docs/atlas-solenoid.md) · [Coverage bound](docs/atlas-solenoid.md#how-much-of-the-attractor-the-sample-covers) · [Arithmetic and Lean](docs/atlas-formal.md) · [All three families](docs/atlas.md)
 
 ## Constructed flows
 
@@ -892,7 +937,7 @@ Physical coordinates (X0, X1, s0) of the 23D model; common scale.
 
 ### Structured-data FastICA
 
-On a constructed 720-row dataset, the attracting set of standard cubic FastICA maps onto a circle. Each iteration triples the angle on that circle. For coupling from 0 to 1/25, the attracting set has entropy at least `log(3)` per iteration, including after identifying opposite weight vectors. The left panel lies in that proved range. The right panel is a numerical comparison.
+Both panels of cubic FastICA on a constructed 720-row dataset have attracting sets of entropy at least `log(3)` per step, even after identifying opposite weight vectors. For 0 ≤ ε ≤ 0.04, including the left panel, the dynamics on the set project continuously onto the degree −3 circle map. For 0.147 ≤ ε ≤ 0.25, including ε = 0.15 on the right, [three branches give the bound](docs/atlas-fastica.md) and the connected attracting set admits no such projection. From 0.18 through 0.25 it also contains four sinks on the sphere. How much of either set the sampled orbit visits is open.
 
 ![Structured-data FastICA: rotating projections](docs/assets/portraits/fastica-tripling.webp)
 
@@ -1936,7 +1981,65 @@ Take the light field from one run and the cavity memory from another. All 256 pa
 
 ## Further portraits
 
-[Constructed systems](#constructed-systems) · [Algorithms](#algorithmic-dynamics) · [Physical and biological models](#physical-and-biological-models) · [Spatial maps and flows](#spatial-maps-and-flows) · [Planar rings](#two-and-four-nested-rings-from-one-orbit)
+[Rough tori and fractal sections](#rough-tori-and-fractal-sections) · [Constructed systems](#constructed-systems) · [Algorithms](#algorithmic-dynamics) · [Physical and biological models](#physical-and-biological-models) · [Spatial maps and flows](#spatial-maps-and-flows) · [Planar rings](#two-and-four-nested-rings-from-one-orbit)
+
+### Rough tori and fractal sections
+
+#### The ripple a grid can miss
+
+A smooth and a rough attracting torus can give exactly the same orbits above any prescribed rational grid. These two examples show rough tori. Each is topologically a torus, with box dimension strictly above two.
+
+![Clover valve and Thorn bow, two rough attracting surfaces](docs/assets/portraits/atlas-graph.png)
+
+<!-- drawing-date -->
+*Drawn: **2026-12-12**.*
+<!-- /drawing-date -->
+
+<!-- portrait-equation atlas-graph -->
+
+**Rough attracting tori**
+
+```math
+x'=Ax,\qquad z'=C(x')+r(z-C(x))+e(1-r)\sin(2\pi u').
+```
+
+The phase x = (u, v) evolves by A(u, v) = (v, tv − u) modulo 1. C sets the smooth profile. The exact record stores r and e as percentages. The initial phase has numerators 161803399 and 141421357 over 1000000007 with z = C(x). [Model and parameters](docs/atlas-graph.md) · [Graph](research/atlas/graph.py)
+
+**Parameters used for this portrait**
+
+**Left · Case 4** (Clover valve). **Right · Case 17** (Thorn bow). Trace 6 and r = 9/25 on the left. Trace 19 and r = 8/25 on the right. [Exact settings and certificates](records/atlas.json)
+
+<!-- /portrait-equation -->
+
+[Graph, dimension proof and the invisible ripple](docs/atlas-graph.md) · [Compare all traces](docs/atlas.md#rough-tori)
+
+#### Same counts, different holes
+
+One attracting set is contractible. The other has infinitely many independent two-dimensional homology classes. The two have the same entropy, Hausdorff dimension and periodic point counts. The pictures show a central section of each four-dimensional system.
+
+![Split frame and Box kite, central sections through the two attractors](docs/assets/portraits/atlas-lace.png)
+
+<!-- drawing-date -->
+*Drawn: **2026-12-12**.*
+<!-- /drawing-date -->
+
+<!-- portrait-equation atlas-lace -->
+
+**Spatial sections of tent maps**
+
+```math
+t'=T_k(t),\qquad Y'=\frac{h(t')}{m}\left(\frac{Y}{h(t)}+D_i\right),\quad h(t)=(4t(1-t))^{1/4}.
+```
+
+The phase runs over k full tent laps. The report defines the endpoint limits and the digit order. Each panel samples the section at t = 1/2 by address iteration from zero with seed 0x9e3779b9. [Model and parameters](docs/atlas-lace.md) · [Lace](research/atlas/lace.py)
+
+**Parameters used for this portrait**
+
+**Left · Case 1** (Split frame). **Right · Case 2** (Box kite). Both maps have mesh 9 and 43 branches. The first contact graph has cycle rank 0 on the left and 3 on the right. [Exact settings and certificates](records/atlas.json)
+
+<!-- /portrait-equation -->
+
+[Topology and the one-cube construction](docs/atlas-lace.md) · [Twelve matched pairs](docs/atlas.md#fractal-sections)
 
 ### Constructed systems
 
@@ -2905,7 +3008,7 @@ Full three-dimensional trajectories in a rigid camera. [Equations, controls and 
 
 #### Folded recruitment bands and three expanding directions
 
-Three successive abundances of a delayed scalar recurrence form a banded ring at left. At right a broader distribution has positive growth in all three tangent directions over two million iterations.
+In Case 1008712 a connected attracting set surrounds an excluded equilibrium and meets every ray from it. In Case 1025516 twelve verified return routes give entropy above 0.17 nats per update on the attracting set. The three positive growth rates in the right panel are finite-time observations. [Proofs at the pictured parameters](docs/attraction-extensions.md#recruitment)
 
 ![Folded recruitment bands and three expanding directions](docs/assets/portraits/shapes-20261121-recruits.png)
 
@@ -3281,7 +3384,7 @@ Case 202080 `(20, 2.396712339599099, -4.318038192105558, -0.04008208259940147, 0
 
 #### Three shapes from cyclic polynomial maps
 
-A central four-cornered web, an eight-sided hollow frame, and three chains of loops each arise from one uninterrupted trajectory in the complex plane. The forms and leading expansion are numerical findings.
+A central four-cornered web, an eight-sided hollow frame, and three chains of loops each arise from one uninterrupted trajectory in the complex plane. Each start lies in the basin of a connected attracting set that surrounds zero and has positive topological entropy. The exact support of each sampled orbit remains open. [Grid traps and verified return crossings](docs/attraction-audit.md#three-planar-traps)
 
 ![Three shapes from cyclic polynomial maps](docs/assets/portraits/forms-20261122-planar-icons.png)
 
@@ -3359,6 +3462,8 @@ Each dot moves toward its next recorded position. Halfway there, the rigid rotat
 [Shape searches](#shape-search-reports) · [Constructed flows and maps](#constructed-flows-and-maps) · [Algorithms](#numerical-algorithms-1) · [Molecular motors](#molecular-motors) · [Physical and biological models](#other-physical-and-biological-models) · [Negative and incomplete results](#negative-incomplete-and-excluded-searches)
 
 ### Shape search reports
+
+[Proofs for three constructed families](docs/atlas.md) · [Earlier case register](docs/attraction-audit.md) · [New trapping and entropy results](docs/attraction-extensions.md) · [Verification commands](docs/reproduction.md#verify-the-attractor-atlas)
 
 | Study | Findings and evidence |
 | --- | --- |

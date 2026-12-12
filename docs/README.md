@@ -4,6 +4,9 @@ The [main page](../README.md) pairs each portrait with its equations and paramet
 
 | Start with | What you will find |
 | --- | --- |
+| [Attractors with proofs](atlas.md) | Compare three families, the exact parameters and their individual certificates. |
+| [Earlier case register](attraction-audit.md) | Check what attracts, where chaos is established and which identifications remain open. |
+| [Attraction and mixing in Lean](atlas-formal.md) | Replay the abstract proof and arithmetic checks. |
 | [Four studies from 2026-11-22](chaotic-forms-20261122.md) | A point alternating between rings, a fan in an optical cavity, fifteen Newton basins with one boundary, and a straight orbit on a chaotic surface. |
 | [Spatial search from 2026-11-21](shape-search-20261121.md) | Knotted periodic orbits, linked attractors and maps with several connected components. |
 | [Reproduce a result](reproduction.md) | A first certificate to check, instructions for individual studies and the software used. |
@@ -32,7 +35,7 @@ RAAR stands for relaxed averaged alternating reflections. The first six rows cov
 
 ## Studies with shorter reports
 
-- **Structured-data FastICA.** A constructed data set gives an attracting set with angle tripling as a factor. The follow-ups distinguish the map near this set from a solenoid embedding and show why a proposed second inverse branch falls outside the set. [Proof and numerical tests](fastica-tripling.md) · [Geometry](fastica-tripling-structure.md) · [Rejected branch](fastica-preimage-rejection.md)
+- **Structured-data FastICA.** A constructed data set gives an attracting set with the degree −3 circle map as a factor. The follow-ups distinguish the map near this set from a solenoid embedding and show why a proposed second inverse branch falls outside the set. [Proof and numerical tests](fastica-tripling.md) · [Geometry](fastica-tripling-structure.md) · [Rejected branch](fastica-preimage-rejection.md) · [Positive entropy without a tripling factor at larger coupling](atlas-fastica.md)
 - **Hydrogel filaments.** An independent solver reproduced the planar controls. Spatial runs exposed a coarse-mesh artifact and two close-contact outcomes in thinner rods. Refinement revealed slow drift behind apparent growth. [Eight planar cases](hydrogel-planar-controls.md) · [Spatial controls](hydrogel-spatial-controls.md) · [Thinner rods](hydrogel-spatial-controls.md#circular-section-symmetry-and-thinner-filaments) · [Drift and refinement](hydrogel-variational-checks.md)
 - **Sinkhorn matrix scaling.** Long continuations of a 576-input screen exposed transient growth. Of 4,864 rectangular and unequal-rate inputs, two candidates retained irregular motion over 106 million steps. Chaotic attraction remains open. [First screen and absorbing bounds](sinkhorn-screen.md) · [Unequal-rate results and precision tests](sinkhorn-unequal-rates.md)
 

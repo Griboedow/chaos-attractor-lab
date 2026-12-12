@@ -3,6 +3,44 @@
   "scope": "Current presentation portraits, rendered from archived counts or numerical states. Original figures and numerical packets are not overwritten.",
   "rows": [
     {
+      "id": "atlas-solenoid",
+      "title": "Equal dimension, different solenoids",
+      "group": "Exact constructions",
+      "report": "docs/atlas-solenoid.md",
+      "source_portrait": "docs/assets/portraits/atlas-solenoid.png",
+      "description": "Mixing and attraction are proved for both parameter sets.",
+      "panels": [
+        {
+          "label": "7",
+          "source": "results/atlas/solenoid-07.npz",
+          "key": "histogram",
+          "mode": "histogram"
+        },
+        {
+          "label": "19",
+          "source": "results/atlas/solenoid-19.npz",
+          "key": "histogram",
+          "mode": "histogram"
+        }
+      ],
+      "coordinates": "Orthographic view of the embedded state.",
+      "featured": true,
+      "animation_panels": [
+        {
+          "source": "results/atlas/solenoid-07.npz",
+          "metadata_source": "results/atlas/solenoid-07.json",
+          "key": "states",
+          "last_count": 5000
+        },
+        {
+          "source": "results/atlas/solenoid-19.npz",
+          "metadata_source": "results/atlas/solenoid-19.json",
+          "key": "states",
+          "last_count": 5000
+        }
+      ]
+    },
+    {
       "id": "icosahedral",
       "title": "Icosahedral Gaussian flow",
       "group": "Constructed systems",
@@ -2103,6 +2141,52 @@
           "mode": "histogram"
         }
       ]
+    },
+    {
+      "id": "atlas-graph",
+      "title": "Rough attracting tori",
+      "group": "Exact constructions",
+      "report": "docs/atlas-graph.md",
+      "source_portrait": "docs/assets/portraits/atlas-graph.png",
+      "description": "Mixing and attraction are proved for both parameter sets.",
+      "panels": [
+        {
+          "label": "4",
+          "source": "results/atlas/graph-04.npz",
+          "key": "histogram",
+          "mode": "histogram"
+        },
+        {
+          "label": "17",
+          "source": "results/atlas/graph-17.npz",
+          "key": "histogram",
+          "mode": "histogram"
+        }
+      ],
+      "coordinates": "Orthographic view of the embedded state."
+    },
+    {
+      "id": "atlas-lace",
+      "title": "Spatial sections of tent maps",
+      "group": "Exact constructions",
+      "report": "docs/atlas-lace.md",
+      "source_portrait": "docs/assets/portraits/atlas-lace.png",
+      "description": "Mixing and attraction are proved for both parameter sets.",
+      "panels": [
+        {
+          "label": "1",
+          "source": "results/atlas/lace-01.npz",
+          "key": "histogram",
+          "mode": "histogram"
+        },
+        {
+          "label": "2",
+          "source": "results/atlas/lace-02.npz",
+          "key": "histogram",
+          "mode": "histogram"
+        }
+      ],
+      "coordinates": "Orthographic view of the central section."
     }
   ]
 }

@@ -8,6 +8,12 @@ the same field parameters converged to a fixed point in six tested runs;
 with memory enabled, that fixed point is numerically unstable and the
 sampled orbits form the ring.
 
+For **all three pictured settings**, a [symbolic coding proof](attraction-extensions.md#ikeda-memory)
+constructs a mixing subsystem inside the attracting set with entropy
+above log(1.1) per step. It persists under simultaneous parameter
+changes of up to 0.0000001 in each coefficient. Whether a typical orbit
+on the visible ribbons visits this subsystem is open.
+
 At a separate setting, an [interval certificate](#interval-certificate-six-and-288-coexist)
 verifies that attracting cycles of minimal periods 6 and 288 coexist
 for the same exact parameters. A [numerical extension](#five-more-numerical-doublings-to-9216)
@@ -20,7 +26,15 @@ shows that all seven are unstable at the certified 6/288 coexistence setting.
 
 ![Memory Scroll: a big loop folds into several layered ribbons. At right, the same sample viewed from another angle.](assets/ikeda-memory-scroll.webp)
 
+<!-- drawing-date -->
+*First recorded portrait: **2026-12-06**.*
+<!-- /drawing-date -->
+
 ![The Memory Scroll, a loop and fan, and a braided ring at three parameter sets.](assets/ikeda-memory-triptych.webp)
+
+<!-- drawing-date -->
+*First recorded portrait: **2026-12-06**.*
+<!-- /drawing-date -->
 
 Each shape uses 220,000 consecutive iterates from the origin after 20,000
 warm-up steps. No curves connect the dots. Color is stored intensity. Each
@@ -324,6 +338,10 @@ u sin 28°) at the same scale. Only the time changes, not the parameters.
 
 ![The origin orbit at r=0.105 draws a layered loop before settling onto six points in the same projection.](assets/ikeda-cloud-six.webp)
 
+<!-- drawing-date -->
+*First recorded portrait: **2026-12-06**.*
+<!-- /drawing-date -->
+
 The repeat criterion is a sup-norm difference below 10⁻⁸ between states
 six steps apart for 600 consecutive comparisons. At r = 0.105, 11 of
 12 runs meet this criterion and end on the same six positions up to cyclic
@@ -420,6 +438,10 @@ same scale. A screen that looks for period six alone misses the orange
 orbit and can mistake an already settled trajectory for a long transient.
 
 ![Two cycles in the xy plane, with the six orange triplets near the six blue phases. Two speckled outcome grids show the same starting states in 53-bit and 64-bit arithmetic.](assets/ikeda-six-eighteen.webp)
+
+<!-- drawing-date -->
+*First recorded portrait: **2026-12-07**.*
+<!-- /drawing-date -->
 
 At 75 decimal digits, Newton refinement gives return residuals below
 2 × 10⁻⁷⁴ and maximum return-multiplier moduli of 0.9523608011 and

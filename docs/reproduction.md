@@ -2,6 +2,21 @@
 
 Run commands from the repository root. Each study records its own equations, parameters, initial states and software versions. Use an external output directory or a disposable checkout for scripts that write to fixed paths.
 
+## Verify the attractor atlas
+
+The [parameter search](atlas.md#reproduction) and its certificate checks require no original trajectories. Use Python 3.12. The last command also requires NumPy and SciPy.
+
+```sh
+python research/atlas/check.py
+python research/atlas/extensions.py
+python research/atlas/ikeda.py
+python research/atlas/fastica.py
+python tools/attraction_audit.py
+python tools/verify_planar_icons.py
+```
+
+[Lean environment and proof](atlas-formal.md#reproduction) · [Earlier cases and scope](attraction-audit.md) · [Proofs at the archived parameters](attraction-extensions.md)
+
 ## Check the two-ring attractor
 
 Case 13745 has two annuli that map strictly into each other. To repeat the interval proof, use a Python 3.11 virtual environment and the certificate committed with the study. The verifier runs on a CPU and reads the exact coefficients from the repository.

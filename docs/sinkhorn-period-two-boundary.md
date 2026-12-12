@@ -15,7 +15,7 @@ For any positive column rate, the column equation now requires G(x,z) = y at eac
 Subtract and add the two equations to obtain
 
 ```math
-s=\operatorname{arsinh}\!\left(\tfrac75\sinh t\right),\qquad
+s=\mathrm{arsinh}\!\left(\tfrac75\sinh t\right),\qquad
 k=21\cosh t-15\cosh s
 =\frac{216}{21\cosh t+15\cosh s},\qquad
 E=\frac{84+2k}{120-4k}.
@@ -105,7 +105,7 @@ Let the rows be (A,B), (C,0), (0,D) with A, B, C, D > 0, and use the kernel's ow
 At α = 2 and any β > 0, put a = C(B+D), b = D(A+C), and take t ≥ 0. The complete finite family is (H ± t,J ± s,y), where
 
 ```math
-s=\operatorname{arsinh}((a/b)\sinh t),\quad
+s=\mathrm{arsinh}((a/b)\sinh t),\quad
 k=\frac{a^2-b^2}{a\cosh t+b\cosh s},\quad
 E=\frac{A(B+D)(A+B+k)}{B(A+C)(A+B)-Bk}.
 ```
@@ -124,14 +124,14 @@ For **0 < α < 2 and 0 < β ≤ 2** there is no distinct finite two-cycle for an
 For β = 19/10, the sign test for the trace can be established exactly in the variable k of the integer example:
 
 ```math
-\operatorname{tr}(DF^2)+0.81=\frac{28Q(k)}{44100 L(k)},\quad
+\mathrm{tr}(DF^2)+0.81=\frac{28Q(k)}{44100 L(k)},\quad
 Q(k)=361k^5+6498k^4-542898k^3-1290384k^2+325146312k-1763596800,
 ```
 
 where L = 311040+51120k−240k²−20k³. To derive it, put h = exp(H) = 24/(30−k), q = H′ = (42+k)/72, and S± = 2+3h exp(±t). The row derivative with respect to y is the vector v = (2q,2(q−1)). The scaled column gradient at each member is g± = β(1−2/S±,−1+20E/(7S±)), using G = y there. The Jacobian of one full iterate uses g at its image, with blocks (−I,v; −g,1−β+g·v). Multiplying these two matrices gives
 
 ```math
-\operatorname{tr}(DF^2)=3-2\beta+\beta^2
+\mathrm{tr}(DF^2)=3-2\beta+\beta^2
 \left(1-\frac{2C_0}{S_+}\right)\left(1-\frac{2C_0}{S_-}\right),
 \quad C_0=2q+(1-q)20E/7=(42+k)/21 .
 ```

@@ -4,7 +4,7 @@ The standard one-unit cubic FastICA update admits an explicit finite-data
 construction with a compact attracting set of topological entropy at least
 `log(3)` per iteration. The statement holds for every `0 <= epsilon <= 1/25`.
 It follows from exact moment identities, a strict trapping tube and an explicit
-continuous factor map onto angle tripling. It does not depend on a finite-time
+continuous factor map onto the degree −3 circle map. It does not depend on a finite-time
 Lyapunov estimate.
 
 The observations are deliberately constructed and whitened; an identifiable
@@ -200,6 +200,12 @@ argument proves a factor, not a conjugacy or a solenoid classification.
 
 ## Numerical observations
 
+A [second trapping argument](atlas-fastica.md) covers the last two rows below.
+For `0.147 ≤ epsilon ≤ 0.25` it proves an entropy lower bound of `log(3)`
+on a connected attracting set with no angle-tripling factor. At `epsilon=0.205`
+this set also contains four sinks on the sphere. The tangent spectra
+remain numerical observations in all four rows.
+
 The pilot tested all 80 values `epsilon=k/200`, `k=1,...,80`, from the
 normalized vector `(0.83,0.29,-0.13,0.11)`. After 5,000 warmup steps,
 36 values had positive leading tangent growth in every one of five
@@ -211,8 +217,8 @@ observed steps, with an analytic tangent Jacobian and three-vector QR.
 | --- | --- | --- |
 | 0.04 | `(1.096236, -3.170598, -3.575291)` | Inside the analytically certified parameter interval |
 | 0.10 | `(1.010586, -1.229833, -1.870958)` | Numerical observation outside that interval |
-| 0.15 | `(0.594634, -0.670846, -1.416793)` | Numerical observation outside that interval |
-| 0.205 | `(0.168501, -0.489381, -1.481652)` | Numerical observation outside that interval |
+| 0.15 | `(0.594634, -0.670846, -1.416793)` | Second trapping theorem applies. Spectrum numerical. |
+| 0.205 | `(0.168501, -0.489381, -1.481652)` | Second trapping theorem applies. Spectrum numerical. |
 
 Every 500,000-step window had positive leading growth in all four runs.
 For each of `epsilon=0.04` and `0.15`, all 128 fresh starts passed the
